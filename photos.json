@@ -12,24 +12,28 @@
   ]
  },
  "brazil-tamarin": {
-  "title": "File:Leontopithecus chrysomelas - Wilhelma 01.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Leontopithecus_chrysomelas_-_Wilhelma_01.jpg/500px-Leontopithecus_chrysomelas_-_Wilhelma_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Leontopithecus_chrysomelas_-_Wilhelma_01.jpg",
-  "by": "H. Zell",
-  "license": "CC BY-SA 3.0",
-  "key": "Golden lion tamarin portrait#auto",
+  "title": "File:Golden lion tamarin portrait3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Golden_lion_tamarin_portrait3.jpg/500px-Golden_lion_tamarin_portrait3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_lion_tamarin_portrait3.jpg",
+  "by": "Jeroen Kransen",
+  "license": "CC BY-SA 2.0",
+  "key": "Leontopithecus rosalia#auto",
   "focus": [
-   0.3,
-   0.4
+   0.42,
+   0.38
   ]
  },
  "place-everest": {
-  "title": "File:Aerial View of Peaks of Khumbu, Ngozumpa Glacier and Gokyo Lakes.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aerial_View_of_Peaks_of_Khumbu%2C_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg/500px-Aerial_View_of_Peaks_of_Khumbu%2C_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Peaks_of_Khumbu,_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg",
-  "by": "Megaurab09",
-  "license": "CC BY-SA 4.0",
-  "key": "Mount Everest Sagarmatha National Park Nepal#3"
+  "title": "File:Everest, Himalayas.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/500px-Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg",
+  "by": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "key": "Mount Everest from Kala Patthar#auto",
+  "focus": [
+   0.48,
+   0.32
+  ]
  },
  "place-lencois": {
   "title": "File:Lençóis Maranhenses 2018.jpg",
@@ -64,12 +68,16 @@
   "key": "Saiga tatarica antelope#1"
  },
  "place-machu-picchu": {
-  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 50.JPG",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_50.JPG/500px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_50.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_50.JPG",
-  "by": "Diego Delso",
-  "license": "CC BY-SA 4.0",
-  "key": "Machu Picchu Peru#6"
+  "title": "File:218 View from Inca Trail to Sun Gate Machu Picchu Peru 2486 (14977553069).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg/500px-218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_(14977553069).jpg",
+  "by": "bobistraveling",
+  "license": "CC BY 2.0",
+  "key": "Machu Picchu Huayna Picchu view#auto",
+  "focus": [
+   0.6,
+   0.45
+  ]
  },
  "place-tsingy": {
   "title": "File:Tsingy de Bemaraha, Madagascar.jpg",
@@ -80,12 +88,16 @@
   "key": "Tsingy de Bemaraha Madagascar#1"
  },
  "costarica-forest": {
-  "title": "File:Ziplining through rainforest in San Ramon, Costa Rica.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ziplining_through_rainforest_in_San_Ramon%2C_Costa_Rica.jpg/500px-Ziplining_through_rainforest_in_San_Ramon%2C_Costa_Rica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Ziplining_through_rainforest_in_San_Ramon,_Costa_Rica.jpg",
-  "by": "Bigmacthealmanac",
+  "title": "File:Arenal volcano (70785p) (cropped).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/500px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg",
+  "by": "Rhododendrites",
   "license": "CC BY-SA 4.0",
-  "key": "Costa Rica rainforest Monteverde cloud forest#4"
+  "key": "Arenal Volcano Costa Rica#auto",
+  "focus": [
+   0.5,
+   0.4
+  ]
  },
  "place-ha-long": {
   "title": "File:Halong Bay in Vietnam.jpg",
@@ -96,12 +108,16 @@
   "key": "Ha Long Bay Vietnam#1"
  },
  "oman-oryx": {
-  "title": "File:ZooZürich - Oryx leucoryx 2.JPG",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG/500px-ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG",
-  "by": "Albinfo",
+  "title": "File:Arabian oryx (oryx leucoryx).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Arabian_oryx_%28oryx_leucoryx%29.jpg/500px-Arabian_oryx_%28oryx_leucoryx%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+  "by": "Charles J. Sharp",
   "license": "CC BY-SA 3.0",
-  "key": "Arabian oryx Oryx leucoryx desert#3"
+  "key": "File:Arabian oryx (oryx leucoryx).jpg",
+  "focus": [
+   0.65,
+   0.35
+  ]
  },
  "india-trachoma": {
   "title": "File:Kerala backwaters, Houseboats, India.jpg",
@@ -176,15 +192,15 @@
   ]
  },
  "bangladesh-boats": {
-  "title": "File:River is dying.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/River_is_dying.jpg/500px-River_is_dying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
-  "by": "Asker Ibne Firoz",
+  "title": "File:Wooden Boats on the Buriganga.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Wooden_Boats_on_the_Buriganga.jpg/500px-Wooden_Boats_on_the_Buriganga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Wooden_Boats_on_the_Buriganga.jpg",
+  "by": "Amdadphoto",
   "license": "CC BY-SA 4.0",
-  "key": "Bangladesh river boat village#auto",
+  "key": "wooden boat river Bangladesh#auto",
   "focus": [
-   0.42,
-   0.51
+   0.51,
+   0.48
   ]
  },
  "place-komodo": {
@@ -413,6 +429,78 @@
   "focus": [
    0.51,
    0.55
+  ]
+ },
+ "niger-trees": {
+  "title": "File:Niger, Barkiawal Béri (04), vue aérienne avec RN25.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Niger%2C_Barkiawal_B%C3%A9ri_%2804%29%2C_vue_a%C3%A9rienne_avec_RN25.jpg/500px-Niger%2C_Barkiawal_B%C3%A9ri_%2804%29%2C_vue_a%C3%A9rienne_avec_RN25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Niger,_Barkiawal_B%C3%A9ri_(04),_vue_a%C3%A9rienne_avec_RN25.jpg",
+  "by": "Vincent van Zeijst",
+  "license": "CC BY-SA 4.0",
+  "key": "Niger landscape trees#auto",
+  "focus": [
+   0.51,
+   0.42
+  ]
+ },
+ "vietnam-cave": {
+  "title": "File:Son Doong Cave DB (3).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Son_Doong_Cave_DB_%283%29.jpg/500px-Son_Doong_Cave_DB_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(3).jpg",
+  "by": "Dave Bunnell",
+  "license": "CC BY-SA 4.0",
+  "key": "Son Doong#auto",
+  "focus": [
+   0.76,
+   0.71
+  ]
+ },
+ "place-okavango": {
+  "title": "File:Antílopes lechwes (Kobus leche), vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 27.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ant%C3%ADlopes_lechwes_%28Kobus_leche%29%2C_vista_a%C3%A9rea_del_delta_del_Okavango%2C_Botsuana%2C_2018-08-01%2C_DD_27.jpg/500px-Ant%C3%ADlopes_lechwes_%28Kobus_leche%29%2C_vista_a%C3%A9rea_del_delta_del_Okavango%2C_Botsuana%2C_2018-08-01%2C_DD_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ant%C3%ADlopes_lechwes_(Kobus_leche),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_27.jpg",
+  "by": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "key": "Okavango Delta#auto",
+  "focus": [
+   0.55,
+   0.57
+  ]
+ },
+ "place-wulingyuan": {
+  "title": "File:1 tianzishan wulingyuan zhangjiajie 2012.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/500px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+  "by": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "key": "Zhangjiajie#auto",
+  "focus": [
+   0.23,
+   0.42
+  ]
+ },
+ "timorleste-malaria": {
+  "title": "File:Jaco 3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaco_3.jpg/500px-Jaco_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaco_3.jpg",
+  "by": "Natália Carrascalão Antunes",
+  "license": "CC BY-SA 3.0",
+  "key": "Timor-Leste beach#auto",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "fiji-trachoma": {
+  "title": "File:Mamanuca island.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mamanuca_island.jpg/500px-Mamanuca_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Mamanuca_island.jpg",
+  "by": "Isderion",
+  "license": "CC BY-SA 3.0 de",
+  "key": "Fiji beach#auto",
+  "focus": [
+   0.48,
+   0.5
   ]
  }
 }
