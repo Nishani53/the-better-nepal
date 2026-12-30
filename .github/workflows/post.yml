@@ -1,0 +1,57 @@
+name: 2 Post the stories
+
+# Two posts a day:
+#   about 6 pm in Nepal   (afternoon in Africa, morning in Latin America)
+#   about 7 am in Nepal   (morning in Asia, evening in Latin America)
+# The other times are backups: they do nothing if that story is already up.
+on:
+  schedule:
+    - cron: "23 12 * * *"
+    - cron: "23 14 * * *"
+    - cron: "23 16 * * *"
+    - cron: "23 1 * * *"
+    - cron: "23 3 * * *"
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Post
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POSTING: ${{ vars.POSTING }}
+          POSTS_A_DAY: ${{ vars.POSTS_A_DAY }}
+        run: python robot.py post
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted.json; for f in auto.json rejected.json places.json; do [ -f $f ] && git add $f; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted a story"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable post.yml -R "$GITHUB_REPOSITORY"
