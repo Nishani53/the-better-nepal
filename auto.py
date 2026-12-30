@@ -1,13 +1,14 @@
 """New stories without anyone's help: one amazing place after another, for years.
 
-1. The list of places comes from Wikidata (waterfalls, lakes, islands, parks, World Heritage sites...).
+1. The list of places is in seeds.json: about 1,500 waterfalls, lakes, islands, parks, World Heritage sites...
+   When Wikidata answers, "python auto.py list" adds more in places.json.
 2. The facts come from that place's Wikipedia article. Places with war, religion, disputes or disasters in the text are skipped.
 3. Gemini chooses the best photo and writes a short caption, using only that article. The program then checks it:
    every number and every "largest" or "oldest" must be in the article. If the check fails, or there is no Gemini key,
    plain sentences from the article are used instead.
 4. The poster is made and posted at once. Only the words are kept here, so the repository stays small.
 
-    python auto.py list          refresh the list of places
+    python auto.py list          look for more places
     python auto.py samples [n]   make sample posters in samples/ (nothing is posted)
 """
 from __future__ import annotations
@@ -48,22 +49,22 @@ FINE = {"best", "forest", "west", "rest", "guest", "honest", "interest", "harves
 
 def refresh(now: datetime) -> list[dict]:
     """A few thousand places in developing countries that have an article and a photo."""
-    known, places = robot.load("countries.json", {}), {}
+    known, places, fails = robot.load("countries.json", {}), {}, 0
     for kind, q in KINDS.items():
         what = f"wdt:P31 wd:{q}" if q else "wdt:P1435 wd:Q9259"
         query = f"""SELECT ?item ?iso ?image ?links ?article WHERE {{
           ?item {what}; wdt:P17 ?c; wdt:P18 ?image; wikibase:sitelinks ?links. FILTER(?links >= {14 if kind in ('mountain', 'island', 'lake') else 8})
           ?c wdt:P297 ?iso. ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>. }}"""
-        for attempt in range(3):
-            try:
-                r = requests.get(SPARQL, params={"query": query, "format": "json"}, headers=robot.UA, timeout=90)
-                r.raise_for_status()
-                rows = r.json()["results"]["bindings"]
+        rows = []
+        try:
+            r = requests.get(SPARQL, params={"query": query, "format": "json"}, headers=robot.UA, timeout=70)
+            r.raise_for_status()
+            rows, fails = r.json()["results"]["bindings"], 0
+        except (requests.RequestException, ValueError) as e:
+            fails += 1
+            print(f"  Wikidata, {kind}: {type(e).__name__} {getattr(e.response, 'status_code', '') if isinstance(e, requests.RequestException) else ''}")
+            if fails == 2:                     # it is having a bad day: the shipped list is enough
                 break
-            except (requests.RequestException, ValueError) as e:
-                print(f"  {kind}: {str(e)[:90]}")
-                rows = []
-                time.sleep(15)
         for b in rows:
             i = b["item"]["value"].rsplit("/", 1)[1]
             x = places.setdefault(i, {"id": i, "kind": kind, "iso": set(), "links": int(b["links"]["value"]),
@@ -83,21 +84,39 @@ def refresh(now: datetime) -> list[dict]:
 
 
 def places(now: datetime) -> list[dict]:
-    d = robot.load("places.json", {})
-    if not d or now - datetime.fromisoformat(d["made"]) > timedelta(days=120):
-        return refresh(now) or d.get("places", [])
-    return d["places"]
+    """The shipped list, plus whatever Wikidata added."""
+    out = [{"id": s.get("wd") or re.sub(r"\W+", "-", s["name"].lower()).strip("-"), "kind": s["kind"], "iso": s["iso"], "links": s["rank"],
+            "article": "" if s.get("wd") else s["name"], "name": s["name"], "wd": s.get("wd", "")} for s in robot.load("seeds.json", [])]
+    out = list({x["id"]: x for x in reversed(out)}.values())[::-1]
+    have = {re.sub(r"\W", "", x["name"].lower()) for x in out} | {x["wd"] for x in out}
+    for x in robot.load("places.json", {}).get("places", []):
+        if x["id"] not in have and re.sub(r"\W", "", short_name(x["article"]).lower()) not in have:
+            out.append({**x, "name": short_name(x["article"]), "wd": x["id"], "links": min(70, x["links"])})
+    return out
 
 
 # ---------- the facts ----------
 
-def article(title: str) -> dict:
-    r = requests.get(WIKI, headers=robot.UA, timeout=60, params={"action": "query", "format": "json", "prop": "extracts|description|info", "exintro": 1,
-                                                               "explaintext": 1, "inprop": "url", "redirects": 1, "titles": title})
-    r.raise_for_status()
-    p = next(iter(r.json()["query"]["pages"].values()))
-    text = re.sub(r"\s*\([^()]*\)", "", re.sub(r"\([^()]*\)", "", p.get("extract", "")))
-    return {"text": re.sub(r"\s+", " ", re.sub(r"\s+([,.;])", r"\1", text)).strip(), "about": p.get("description", ""), "url": p.get("fullurl", "")}
+def title_of(wd: str) -> str:
+    """The name of the English Wikipedia article for a Wikidata number."""
+    d = robot.wiki_get("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "format": "json", "ids": wd, "props": "sitelinks", "sitefilter": "enwiki"}).json()
+    return ((d.get("entities") or {}).get(wd, {}).get("sitelinks") or {}).get("enwiki", {}).get("title", "")
+
+
+def article(title: str) -> dict | None:
+    ask = {"action": "query", "format": "json", "prop": "extracts|description|info|pageimages|pageprops", "exintro": 1, "explaintext": 1, "inprop": "url",
+           "piprop": "name", "ppprop": "disambiguation|wikibase_item", "redirects": 1}
+    p = next(iter(robot.wiki_get(WIKI, {**ask, "titles": title}).json()["query"]["pages"].values()))
+    if "missing" in p or not p.get("extract"):                 # another spelling: take the best search result
+        hit = (robot.wiki_get(WIKI, {"action": "query", "format": "json", "list": "search", "srsearch": title, "srlimit": 1}).json().get("query") or {}).get("search") or []
+        if not hit:
+            return None
+        p = next(iter(robot.wiki_get(WIKI, {**ask, "titles": hit[0]["title"]}).json()["query"]["pages"].values()))
+    if "disambiguation" in p.get("pageprops", {}) or not p.get("extract"):
+        return None
+    text = re.sub(r"\s*\([^()]*\)", "", re.sub(r"\([^()]*\)", "", p["extract"]))
+    return {"title": p["title"], "text": re.sub(r"\s+", " ", re.sub(r"\s+([,.;])", r"\1", text)).strip(), "about": p.get("description", ""), "url": p.get("fullurl", ""),
+            "image": "File:" + p["pageimage"].replace("_", " ") if p.get("pageimage") else "", "wd": p.get("pageprops", {}).get("wikibase_item", "")}
 
 
 def short_name(title: str) -> str:
@@ -177,10 +196,14 @@ def model(key: str) -> str:
 
 
 def ask(name: str, country: str, kind: str, facts: str, pics: list[Image.Image]) -> dict | None:
+    return call(PROMPT.format(name=name, country=country, kind=kind, facts=facts[:3500], n=len(pics)), pics, SCHEMA, .7)
+
+
+def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> dict | None:
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         return None
-    parts = [{"text": PROMPT.format(name=name, country=country, kind=kind, facts=facts[:3500], n=len(pics))}]
+    parts = [{"text": prompt}]
     for n, im in enumerate(pics, 1):
         b = io.BytesIO()
         im.save(b, "JPEG", quality=80)
@@ -189,16 +212,33 @@ def ask(name: str, country: str, kind: str, facts: str, pics: list[Image.Image])
         try:
             r = requests.post(f"{GEMINI}/models/{model(key)}:generateContent", headers={"x-goog-api-key": key}, timeout=90,
                               json={"contents": [{"role": "user", "parts": parts}],
-                                    "generationConfig": {"temperature": .7, "responseMimeType": "application/json", "responseSchema": SCHEMA}})
+                                    "generationConfig": {"temperature": warmth, "responseMimeType": "application/json", "responseSchema": schema}})
             if r.status_code in (429, 500, 502, 503) and attempt < 2:
+                print(f"  Gemini says {r.status_code}: waiting")
                 time.sleep(30)
                 continue
-            r.raise_for_status()
+            if r.status_code != 200:
+                print(f"  Gemini says {r.status_code}: {r.text[:200]}")
+                return None
             return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
         except (requests.RequestException, KeyError, IndexError, ValueError, TypeError) as e:
             print(f"  Gemini: {type(e).__name__}")          # never print the address: be careful with keys
             time.sleep(5)
     return None
+
+
+def choose(subject: str, country: str, pics: list[Image.Image]) -> tuple[int, list | None]:
+    """Which photo makes the best poster? (number, where the subject is)"""
+    if len(pics) > 1:
+        got = call(f"""These {len(pics)} photos are numbered from 1. Choose the best one for a tall Facebook poster about {country}.
+Subject: {subject}
+It must clearly show the subject, be sharp, bright and colorful, and make people stop scrolling. An animal should be wild-looking, with its whole head visible, and no cage or fence.
+Avoid maps, signs, text, black-and-white or very dark photos, and close, recognizable faces of people.
+Answer in JSON: photo (its number), x and y (where the main subject is, 0 to 100, left to right and top to bottom).""", pics,
+                   {"type": "OBJECT", "properties": {k: {"type": "INTEGER"} for k in ("photo", "x", "y")}, "required": ["photo", "x", "y"]}, .2)
+        if got and 1 <= int(got.get("photo") or 0) <= len(pics):
+            return int(got["photo"]), [min(1, max(0, int(got[k]) / 100)) for k in ("x", "y")]
+    return 1, None
 
 
 # ---------- photos ----------
@@ -211,14 +251,13 @@ def colorful(im: Image.Image) -> float:
     return float((rg.std() ** 2 + yb.std() ** 2) ** .5 + .3 * (rg.mean() ** 2 + yb.mean() ** 2) ** .5 + .15 * a.std())
 
 
-def photos_for(x: dict, country: str) -> list[dict]:
-    name = short_name(x["article"])
+def photos_for(name: str, image: str, country: str) -> list[dict]:
     key = max(re.findall(r"\w+", name), key=len).lower()
     out = []
     for c in robot.search(f"{name} {country}{robot.PRIZED}", 5):       # photos that photographers voted for
         if key in c["title"].lower():
             out.append(c)
-    main = robot.one(x["image"])
+    main = robot.one(image) if image else None
     for c in ([main] if main else []) + robot.search(f'"{name}"', 5):
         if c["title"] not in {o["title"] for o in out} and (c is main or key in c["title"].lower()):
             out.append(c)
@@ -227,24 +266,33 @@ def photos_for(x: dict, country: str) -> list[dict]:
 
 # ---------- one new story ----------
 
+ALSO = {"TR": ["Turkey", "Turkish"], "CV": ["Cape Verde"], "CD": ["Congo"], "CG": ["Congo"], "CI": ["Côte d'Ivoire"], "KR": ["Korea"], "TL": ["East Timor"], "SZ": ["Swaziland"], "GM": ["Gambia"], "CN": ["Chinese"], "MM": ["Burma"]}
+
+
 def build(x: dict, rnd: random.Random):
     """(story, photo, credit), or a reason why this place is not used."""
     land = robot.load("countries.json", {})[x["iso"]]
-    a = article(x["article"])
-    name = short_name(x["article"])
+    title = title_of(x["wd"]) if x["wd"] and not x["article"] else x["article"]
+    a = article(title) if title else None
+    if not a:
+        return "no article"
+    name = short_name(a["title"])
+    if not any(w.lower() in f"{a['text']} {a['about']}".lower() for w in [land["name"], *ALSO.get(x["iso"], [])]):
+        return f"the article does not name {land['name']}"
+    if any(re.sub(r"\W", "", name.lower()) == re.sub(r"\W", "", s["number"].lower()) for s in robot.load("auto.json", []) + robot.load("stories.json", [])):
+        return "already shown under another name"
     if len(a["text"]) < 150 or not a["url"]:
         return "article too short"
     if m := BAD.search(f"{a['about']} {a['text']}"):
         return f"not for this page ({m.group(0)})"
     if len(name) > 26 or not re.search(r"[A-Za-z]", name):
         return "name too long"
-    found = photos_for(x, land["name"])
+    found = photos_for(name, a["image"], land["name"])
     if not found:
         return "no free photo"
     small = []
     for c in found:
         small.append(robot.fetch(c["image"]))
-        time.sleep(.5)
     got = ask(name, land["name"], x["kind"], a["text"], small)
     focus, by_ai = [.5, .5], False
     if got:
@@ -282,14 +330,15 @@ def build(x: dict, rnd: random.Random):
 def order(now: datetime, rnd: random.Random) -> list[dict]:
     """Famous places a little earlier, a new country each time, not the same kind twice in a row."""
     done = robot.load("auto.json", [])
-    used = {s["id"] for s in done} | set(robot.load("rejected.json", {}))
+    when = {i: p["time"] for i, p in robot.load("posted.json", {}).items()}
+    used = {s["id"] for s in done if now - datetime.fromisoformat(when.get(s["id"], now.isoformat())) < timedelta(days=420)} | set(robot.load("rejected.json", {}))
     latest = [s["country"] for s in done[-14:]]
     kinds = [s.get("kind") for s in done[-2:]]
     lands = robot.load("countries.json", {})
     hand = [re.sub(r"\W", "", s["number"].lower()) for s in robot.load("stories.json", []) if s["topic"] == "place"]
     pool = []
     for x in places(now):
-        if f"auto-{x['id']}" in used or any(h in re.sub(r"\W", "", x["article"].lower()) for h in hand):
+        if f"auto-{x['id']}" in used or any(h in re.sub(r"\W", "", x["name"].lower()) for h in hand):
             continue
         c = lands[x["iso"]]["name"]
         pool.append((x["links"] * rnd.uniform(.35, 1) * (.02 if c in latest else 1) * (.3 if x["kind"] in kinds else 1), x["id"], x))
@@ -304,14 +353,17 @@ def new_story(now: datetime | None = None, tries: int = 14):
     for x in order(now, rnd)[:tries]:
         try:
             got = build(x, rnd)
+        except robot.Busy as e:
+            print(f"  {e}")
+            break
         except Exception as e:  # noqa: BLE001  (network trouble: not the place's fault, so it stays in the list)
-            print(f"  {x['article']}: {type(e).__name__}")
+            print(f"  {x['name']}: {type(e).__name__}")
             trouble += 1
             if trouble > 4:
                 break
             continue
         if isinstance(got, str):
-            print(f"  skipped {x['article']}: {got}")
+            print(f"  skipped {x['name']}: {got}")
             bad[f"auto-{x['id']}"] = got[:60]
             continue
         result = got
@@ -342,4 +394,4 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["samples"]:
         samples(int(sys.argv[2]) if len(sys.argv) > 2 else 12)
     else:
-        print(len(refresh(datetime.now(timezone.utc))), "places")
+        print(len(refresh(datetime.now(timezone.utc))), "places from Wikidata;", len(places(datetime.now(timezone.utc))), "in all")

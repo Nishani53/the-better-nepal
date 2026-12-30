@@ -14,7 +14,6 @@
   "photo": {
    "search": "Bengal tiger Chitwan National Park Nepal"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -32,7 +31,6 @@
   "photo": {
    "search": "Angel Falls Salto Angel"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -48,9 +46,8 @@
   "source": "U.S. Fish and Wildlife Service",
   "source_url": "https://www.fws.gov/press-release/2014-10/successful-conservation-efforts-result-reclassification-rare-pakistani",
   "photo": {
-   "search": "Markhor Capra falconeri male"
+   "search": "Markhor male horns"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -68,7 +65,6 @@
   "photo": {
    "search": "Victoria Falls Zambezi rainbow aerial"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -84,9 +80,8 @@
   "source": "Golden Lion Tamarin Association, via AP",
   "source_url": "https://phys.org/news/2023-08-brazil-endangered-golden-monkeys-recovered.pdf",
   "photo": {
-   "search": "Golden lion tamarin Leontopithecus rosalia"
+   "search": "Golden lion tamarin portrait"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -102,9 +97,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/20-10-2024-egypt-is-certified-malaria-free-by-who",
   "photo": {
-   "search": "Nile river Aswan felucca"
+   "search": "Nile Aswan felucca"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -122,8 +116,8 @@
   "photo": {
    "search": "Mount Everest Sagarmatha National Park Nepal"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 3
  },
  {
   "id": "bangladesh-boats",
@@ -138,9 +132,8 @@
   "source": "Reuters",
   "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-schools-in-boats-keep-learning-afloat",
   "photo": {
-   "search": "floating school boat Bangladesh Shidhulai"
+   "search": "Bangladesh river boat village"
   },
-  "pick": 1,
   "topic": "people"
  },
  {
@@ -158,7 +151,6 @@
   "photo": {
    "search": "Komodo dragon Varanus komodoensis"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -174,9 +166,8 @@
   "source": "National Geographic",
   "source_url": "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
   "photo": {
-   "search": "Niger Maradi millet field trees parkland"
+   "search": "Niger village trees Sahel"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -194,7 +185,6 @@
   "photo": {
    "search": "Sidi Bou Said Tunisia blue white"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -212,7 +202,6 @@
   "photo": {
    "search": "Batad rice terraces Ifugao"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -230,7 +219,6 @@
   "photo": {
    "search": "Mi Teleférico La Paz cable car"
   },
-  "pick": 1,
   "topic": "ideas"
  },
  {
@@ -248,8 +236,8 @@
   "photo": {
    "search": "Lençóis Maranhenses lagoons dunes"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 1
  },
  {
   "id": "rwanda-drones",
@@ -266,8 +254,8 @@
   "photo": {
    "search": "Zipline drone Rwanda"
   },
-  "pick": 1,
-  "topic": "ideas"
+  "topic": "ideas",
+  "pick": 1
  },
  {
   "id": "srilanka-malaria",
@@ -284,8 +272,8 @@
   "photo": {
    "search": "Sri Lanka tea plantation Nuwara Eliya"
   },
-  "pick": 1,
-  "topic": "health"
+  "topic": "health",
+  "pick": 1
  },
  {
   "id": "place-namib",
@@ -302,7 +290,6 @@
   "photo": {
    "search": "Sossusvlei dunes Namib"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -320,8 +307,8 @@
   "photo": {
    "search": "Saiga tatarica antelope"
   },
-  "pick": 1,
-  "topic": "nature"
+  "topic": "nature",
+  "pick": 1
  },
  {
   "id": "place-cappadocia",
@@ -338,7 +325,6 @@
   "photo": {
    "search": "Cappadocia Göreme fairy chimneys balloons"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -356,7 +342,6 @@
   "photo": {
    "search": "Nepal hills forest village Kaski"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -374,7 +359,6 @@
   "photo": {
    "search": "baobab Senegal landscape"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -392,8 +376,8 @@
   "photo": {
    "search": "Machu Picchu Peru"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 6
  },
  {
   "id": "paraguay-orchestra",
@@ -410,7 +394,6 @@
   "photo": {
    "search": "Recycled Orchestra Cateura instruments"
   },
-  "pick": 1,
   "topic": "people"
  },
  {
@@ -428,7 +411,6 @@
   "photo": {
    "search": "flamingos Lake Bogoria Kenya"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -446,7 +428,6 @@
   "photo": {
    "search": "Hang Son Doong cave"
   },
-  "pick": 1,
   "topic": "people"
  },
  {
@@ -464,7 +445,6 @@
   "photo": {
    "search": "Santo Antão Cape Verde mountains coast"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -482,8 +462,8 @@
   "photo": {
    "search": "Tsingy de Bemaraha Madagascar"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 1
  },
  {
   "id": "costarica-forest",
@@ -500,8 +480,8 @@
   "photo": {
    "search": "Costa Rica rainforest Monteverde cloud forest"
   },
-  "pick": 1,
-  "topic": "nature"
+  "topic": "nature",
+  "pick": 4
  },
  {
   "id": "place-kaziranga",
@@ -518,7 +498,6 @@
   "photo": {
    "search": "Indian rhinoceros Kaziranga"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -536,7 +515,6 @@
   "photo": {
    "search": "APOPO HeroRAT giant pouched rat"
   },
-  "pick": 1,
   "topic": "people"
  },
  {
@@ -552,9 +530,8 @@
   "source": "National Geographic",
   "source_url": "https://www.nationalgeographic.com/travel/destinations/oceania/palau/passport-stamp-ecotourism-pledge/",
   "photo": {
-   "search": "Palau Rock Islands aerial"
+   "search": "Rock Islands Palau"
   },
-  "pick": 1,
   "topic": "ideas"
  },
  {
@@ -572,8 +549,8 @@
   "photo": {
    "search": "Ha Long Bay Vietnam"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 1
  },
  {
   "id": "oman-oryx",
@@ -590,8 +567,8 @@
   "photo": {
    "search": "Arabian oryx Oryx leucoryx desert"
   },
-  "pick": 1,
-  "topic": "nature"
+  "topic": "nature",
+  "pick": 3
  },
  {
   "id": "place-okavango",
@@ -608,7 +585,6 @@
   "photo": {
    "search": "Okavango Delta aerial elephants"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -626,8 +602,8 @@
   "photo": {
    "search": "Kerala backwaters houseboat"
   },
-  "pick": 1,
-  "topic": "health"
+  "topic": "health",
+  "pick": 1
  },
  {
   "id": "place-socotra",
@@ -644,7 +620,6 @@
   "photo": {
    "search": "Dragon blood tree Socotra Dracaena cinnabari"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -662,7 +637,6 @@
   "photo": {
    "search": "Kakum National Park canopy walkway Ghana"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -680,7 +654,6 @@
   "photo": {
    "search": "Jamaican iguana Cyclura collei"
   },
-  "pick": 1,
   "topic": "nature",
   "source_short": "Oryx journal"
  },
@@ -699,7 +672,6 @@
   "photo": {
    "search": "Wulingyuan Zhangjiajie pillars mist"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -717,7 +689,6 @@
   "photo": {
    "search": "Timor-Leste Jaco island beach"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -733,9 +704,8 @@
   "source": "World Bank",
   "source_url": "https://blogs.worldbank.org/en/climatechange/dragons-data-and-clouds-bhutans-journey-carbon-markets-technology-and-resilient",
   "photo": {
-   "search": "Bhutan forest valley mountains"
+   "search": "Phobjikha valley Bhutan"
   },
-  "pick": 1,
   "topic": "nature"
  },
  {
@@ -753,8 +723,8 @@
   "photo": {
    "search": "Mountain gorilla Bwindi"
   },
-  "pick": 1,
-  "topic": "place"
+  "topic": "place",
+  "pick": 1
  },
  {
   "id": "fiji-trachoma",
@@ -771,7 +741,6 @@
   "photo": {
    "search": "Fiji island Yasawa beach"
   },
-  "pick": 1,
   "topic": "health"
  },
  {
@@ -789,7 +758,6 @@
   "photo": {
    "search": "Galápagos giant tortoise"
   },
-  "pick": 1,
   "topic": "place"
  },
  {
@@ -805,9 +773,8 @@
   "source": "World Economic Forum",
   "source_url": "https://www.weforum.org/stories/2024/01/nature-positive-cities-tackle-extreme-heat/",
   "photo": {
-   "search": "Medellín Colombia green trees city"
+   "search": "Medellín Colombia panorama"
   },
-  "pick": 1,
   "topic": "ideas"
  },
  {
@@ -825,7 +792,7 @@
   "photo": {
    "search": "Santa Ana volcano El Salvador crater lake"
   },
-  "pick": 1,
-  "topic": "health"
+  "topic": "health",
+  "pick": 1
  }
 ]

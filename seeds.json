@@ -1,0 +1,10114 @@
+[
+{
+"name": "Iguazu Falls",
+"iso": "AR",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kaieteur Falls",
+"iso": "GY",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Gocta Cataracts",
+"iso": "PE",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Yumbilla Falls",
+"iso": "PE",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Blue Nile Falls",
+"iso": "ET",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kalambo Falls",
+"iso": "TZ",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Tugela Falls",
+"iso": "ZA",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Maletsunyane Falls",
+"iso": "LS",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Murchison Falls",
+"iso": "UG",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Sipi Falls",
+"iso": "UG",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kalandula Falls",
+"iso": "AO",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Lobé Waterfalls",
+"iso": "CM",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Wli waterfalls",
+"iso": "GH",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Ouzoud Falls",
+"iso": "MA",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Jog Falls",
+"iso": "IN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Athirappilly Falls",
+"iso": "IN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Nohkalikai Falls",
+"iso": "IN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Dudhsagar Falls",
+"iso": "IN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Bambarakanda Falls",
+"iso": "LK",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Diyaluma Falls",
+"iso": "LK",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Ban Gioc–Detian Falls",
+"iso": "VN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kuang Si Falls",
+"iso": "LA",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Khone Phapheng Falls",
+"iso": "LA",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Erawan National Park",
+"iso": "TH",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Thi Lo Su Waterfall",
+"iso": "TH",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Tumpak Sewu",
+"iso": "ID",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Sipisopiso",
+"iso": "ID",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Tinuy-an Falls",
+"iso": "PH",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kawasan Falls",
+"iso": "PH",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Huangguoshu Waterfall",
+"iso": "CN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Agua Azul",
+"iso": "MX",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Tamul Waterfall",
+"iso": "MX",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Tequendama Falls",
+"iso": "CO",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Pailón del Diablo",
+"iso": "EC",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Yuruaní River",
+"iso": "VE",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Caracol Falls",
+"iso": "BR",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Fumaça Waterfall",
+"iso": "BR",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Petrohué Waterfalls",
+"iso": "CL",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "La Fortuna Waterfall",
+"iso": "CR",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Semuc Champey",
+"iso": "GT",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Trafalgar Falls",
+"iso": "DM",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Sopoaga Falls",
+"iso": "WS",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kinkon falls",
+"iso": "GN",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Chamarel Falls",
+"iso": "MU",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Arslanbob",
+"iso": "KG",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Ngonye Falls",
+"iso": "ZM",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Kundalila Falls",
+"iso": "ZM",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Manchewe Falls",
+"iso": "MW",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Hyatung Falls",
+"iso": "NP",
+"kind": "waterfall",
+"rank": 90
+},
+{
+"name": "Lake Titicaca",
+"iso": "PE",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Laguna Colorada",
+"iso": "BO",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Laguna Verde (Bolivia)",
+"iso": "BO",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Uyuni",
+"iso": "BO",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Atitlán",
+"iso": "GT",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Nicaragua",
+"iso": "NI",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Quilotoa",
+"iso": "EC",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Laguna de Guatavita",
+"iso": "CO",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "General Carrera Lake",
+"iso": "CL",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Perito Moreno Glacier",
+"iso": "AR",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Nahuel Huapi",
+"iso": "AR",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Malawi",
+"iso": "MW",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Natron",
+"iso": "TZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Tanganyika",
+"iso": "TZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Turkana",
+"iso": "KE",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Nakuru",
+"iso": "KE",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Danakil Depression",
+"iso": "ET",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Retba",
+"iso": "SN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Bunyonyi",
+"iso": "UG",
+"kind": "lake",
+"rank": 90,
+"wd": "Q1010056"
+},
+{
+"name": "Lake Kivu",
+"iso": "RW",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Issyk-Kul",
+"iso": "KG",
+"kind": "lake",
+"rank": 90,
+"wd": "Q42191"
+},
+{
+"name": "Song-Köl",
+"iso": "KG",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Ala-Kul",
+"iso": "KG",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Iskanderkul",
+"iso": "TJ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Karakul (Tajikistan)",
+"iso": "TJ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Kaindy",
+"iso": "KZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Kolsai Lakes",
+"iso": "KZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Big Almaty Lake",
+"iso": "KZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Khövsgöl",
+"iso": "MN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Qinghai Lake",
+"iso": "CN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Jiuzhaigou",
+"iso": "CN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Kanas Lake",
+"iso": "CN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Dal Lake",
+"iso": "IN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Loktak Lake",
+"iso": "IN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Chilika Lake",
+"iso": "IN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Phewa Lake",
+"iso": "NP",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Rara Lake",
+"iso": "NP",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Tilicho Lake",
+"iso": "NP",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Gokyo Lakes",
+"iso": "NP",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Attabad Lake",
+"iso": "PK",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Saiful Muluk",
+"iso": "PK",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Satpara Lake",
+"iso": "PK",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Sevan",
+"iso": "AM",
+"kind": "lake",
+"rank": 90,
+"wd": "Q181932"
+},
+{
+"name": "Lake Van",
+"iso": "TR",
+"kind": "lake",
+"rank": 90,
+"wd": "Q126307"
+},
+{
+"name": "Lake Salda",
+"iso": "TR",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Pamukkale",
+"iso": "TR",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Toba",
+"iso": "ID",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Kelimutu",
+"iso": "ID",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Kayangan Lake",
+"iso": "PH",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Ba Bể Lake",
+"iso": "VN",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Inle Lake",
+"iso": "MM",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Tonlé Sap",
+"iso": "KH",
+"kind": "lake",
+"rank": 90,
+"wd": "Q199938"
+},
+{
+"name": "Jellyfish Lake",
+"iso": "PW",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Ichkeul",
+"iso": "DZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Bacalar",
+"iso": "MX",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Hierve el Agua",
+"iso": "MX",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Urmia",
+"iso": "IR",
+"kind": "lake",
+"rank": 90,
+"wd": "Q199551"
+},
+{
+"name": "Charvak Lake",
+"iso": "UZ",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Ritsa",
+"iso": "GE",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Volta",
+"iso": "GH",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Lake Bosumtwi",
+"iso": "GH",
+"kind": "lake",
+"rank": 90
+},
+{
+"name": "Phi Phi Islands",
+"iso": "TH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Similan Islands",
+"iso": "TH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Ko Tao",
+"iso": "TH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Phú Quốc",
+"iso": "VN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Côn Sơn Island",
+"iso": "VN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Palawan",
+"iso": "PH",
+"kind": "island",
+"rank": 90,
+"wd": "Q1061269"
+},
+{
+"name": "Boracay",
+"iso": "PH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Siargao",
+"iso": "PH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Coron, Palawan",
+"iso": "PH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Batanes",
+"iso": "PH",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Raja Ampat Islands",
+"iso": "ID",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Bali",
+"iso": "ID",
+"kind": "island",
+"rank": 90,
+"wd": "Q4648"
+},
+{
+"name": "Lombok",
+"iso": "ID",
+"kind": "island",
+"rank": 90,
+"wd": "Q7564"
+},
+{
+"name": "Nusa Penida",
+"iso": "ID",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Belitung",
+"iso": "ID",
+"kind": "island",
+"rank": 90,
+"wd": "Q334771"
+},
+{
+"name": "Wakatobi National Park",
+"iso": "ID",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Langkawi",
+"iso": "MY",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Sipadan",
+"iso": "MY",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Tioman Island",
+"iso": "MY",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Havelock Island",
+"iso": "IN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Lakshadweep",
+"iso": "IN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Majuli",
+"iso": "IN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "St. Martin's Island",
+"iso": "BD",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Maafushi",
+"iso": "MV",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "La Digue",
+"iso": "SC",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Praslin",
+"iso": "SC",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Mahé, Seychelles",
+"iso": "SC",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Le Morne Brabant",
+"iso": "MU",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Rodrigues",
+"iso": "MU",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Nosy Be",
+"iso": "MG",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Île Sainte-Marie",
+"iso": "MG",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Zanzibar",
+"iso": "TZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Mafia Island",
+"iso": "TZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Pemba Island",
+"iso": "TZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Lamu Island",
+"iso": "KE",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Bazaruto Archipelago",
+"iso": "MZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Quirimbas Islands",
+"iso": "MZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Mohéli",
+"iso": "KM",
+"kind": "island",
+"rank": 90,
+"wd": "Q27222296"
+},
+{
+"name": "Príncipe",
+"iso": "ST",
+"kind": "island",
+"rank": 90,
+"wd": "Q210636"
+},
+{
+"name": "Fogo, Cape Verde",
+"iso": "CV",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Santo Antão, Cape Verde",
+"iso": "CV",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Sal, Cape Verde",
+"iso": "CV",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Fernando de Noronha",
+"iso": "BR",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Ilha Grande",
+"iso": "BR",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Ilhabela",
+"iso": "BR",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Chiloé Island",
+"iso": "CL",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Easter Island",
+"iso": "CL",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "San Andrés (island)",
+"iso": "CO",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Providencia Island",
+"iso": "CO",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Roatán",
+"iso": "HN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Ambergris Caye",
+"iso": "BZ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "San Blas Islands",
+"iso": "PA",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Bocas del Toro Archipelago",
+"iso": "PA",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Ometepe",
+"iso": "NI",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Isla Holbox",
+"iso": "MX",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Cozumel",
+"iso": "MX",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Isla Mujeres",
+"iso": "MX",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Cayo Coco",
+"iso": "CU",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Saona Island",
+"iso": "DO",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Exuma",
+"iso": "BS",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Carriacou",
+"iso": "GD",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Tobago",
+"iso": "TT",
+"kind": "island",
+"rank": 90,
+"wd": "Q185111"
+},
+{
+"name": "Yasawa Islands",
+"iso": "FJ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Mamanuca Islands",
+"iso": "FJ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Taveuni",
+"iso": "FJ",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Upolu",
+"iso": "WS",
+"kind": "island",
+"rank": 90,
+"wd": "Q274569"
+},
+{
+"name": "Vavaʻu",
+"iso": "TO",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Espiritu Santo",
+"iso": "VU",
+"kind": "island",
+"rank": 90,
+"wd": "Q337524"
+},
+{
+"name": "Marovo Lagoon",
+"iso": "SB",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Rock Islands",
+"iso": "PW",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Kiritimati",
+"iso": "KI",
+"kind": "island",
+"rank": 90,
+"wd": "Q193331"
+},
+{
+"name": "Trobriand Islands",
+"iso": "PG",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Yakushima",
+"iso": "JP",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Miyako Island",
+"iso": "JP",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Jeju Island",
+"iso": "KR",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Weizhou Island",
+"iso": "CN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Mirissa",
+"iso": "LK",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Djerba",
+"iso": "TN",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Giftun Islands",
+"iso": "EG",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "Masirah Island",
+"iso": "OM",
+"kind": "island",
+"rank": 90
+},
+{
+"name": "El Nido, Palawan",
+"iso": "PH",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Unawatuna",
+"iso": "LK",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Railay Beach",
+"iso": "TH",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Maya Bay",
+"iso": "TH",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Pink Beach",
+"iso": "ID",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Ngapali Beach",
+"iso": "MM",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Cox's Bazar Beach",
+"iso": "BD",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Radhanagar Beach",
+"iso": "IN",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Varkala Beach",
+"iso": "IN",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Anse Source d'Argent",
+"iso": "SC",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Diani Beach",
+"iso": "KE",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Nungwi",
+"iso": "TZ",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Tofo",
+"iso": "MZ",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Boulders Beach",
+"iso": "ZA",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Tarkwa Bay Beach",
+"iso": "NG",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Saly",
+"iso": "SN",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Jericoacoara",
+"iso": "BR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Porto de Galinhas",
+"iso": "BR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Lopes Mendes",
+"iso": "BR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Tulum",
+"iso": "MX",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Hidden Beach",
+"iso": "MX",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Varadero",
+"iso": "CU",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Punta Cana",
+"iso": "DO",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Seven Mile Beach, Jamaica",
+"iso": "JM",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Bathsheba, Barbados",
+"iso": "BB",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Manuel Antonio National Park",
+"iso": "CR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Tayrona National Natural Park",
+"iso": "CO",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Máncora",
+"iso": "PE",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Punta del Este",
+"iso": "UY",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Península Valdés",
+"iso": "AR",
+"kind": "beach",
+"rank": 90,
+"wd": "Q213237"
+},
+{
+"name": "Ras al-Jinz",
+"iso": "OM",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Ölüdeniz",
+"iso": "TR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Kaputaş Beach",
+"iso": "TR",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Pigeon Rocks",
+"iso": "LB",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Mỹ Khê Beach",
+"iso": "VN",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Perhentian Islands",
+"iso": "MY",
+"kind": "beach",
+"rank": 90
+},
+{
+"name": "Colca Canyon",
+"iso": "PE",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Cotahuasi Canyon",
+"iso": "PE",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Fish River Canyon",
+"iso": "NA",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Blyde River Canyon",
+"iso": "ZA",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Copper Canyon",
+"iso": "MX",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Sumidero Canyon",
+"iso": "MX",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Charyn Canyon",
+"iso": "KZ",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Tiger Leaping Gorge",
+"iso": "CN",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Zhangye National Geopark",
+"iso": "CN",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Gandikota",
+"iso": "IN",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Kali Gandaki Gorge",
+"iso": "NP",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Hà Giang province",
+"iso": "VN",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Talampaya National Park",
+"iso": "AR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Quebrada de Humahuaca",
+"iso": "AR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Ischigualasto Provincial Park",
+"iso": "AR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Todgha Gorge",
+"iso": "MA",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Dades Gorges",
+"iso": "MA",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Wadi Shab",
+"iso": "OM",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Jebel Shams",
+"iso": "OM",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Wadi Mujib",
+"iso": "JO",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Wadi Rum",
+"iso": "JO",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Edge of the World",
+"iso": "SA",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "White Desert National Park",
+"iso": "EG",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Skazka Canyon",
+"iso": "KG",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Aydar Lake",
+"iso": "UZ",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Saklıkent National Park",
+"iso": "TR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Martvili Canyon",
+"iso": "GE",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Okatse Canyon",
+"iso": "GE",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Garni Gorge",
+"iso": "AM",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Chicamocha Canyon",
+"iso": "CO",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Caño Cristales",
+"iso": "CO",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Itaimbezinho",
+"iso": "BR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Chapada Diamantina",
+"iso": "BR",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Sani Pass",
+"iso": "LS",
+"kind": "canyon",
+"rank": 90
+},
+{
+"name": "Ama Dablam",
+"iso": "NP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Machapuchare",
+"iso": "NP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Annapurna",
+"iso": "NP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Langtang National Park",
+"iso": "NP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Manaslu",
+"iso": "NP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Fairy Meadows National Park",
+"iso": "PK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Rakaposhi",
+"iso": "PK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Passu",
+"iso": "PK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Valley of Flowers National Park",
+"iso": "IN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Kangchenjunga",
+"iso": "IN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Munnar",
+"iso": "IN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Gangkhar Puensum",
+"iso": "BT",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Huangshan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Siguniang",
+"iso": "CN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Longji Rice Terraces",
+"iso": "CN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Fuji",
+"iso": "JP",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Seoraksan",
+"iso": "KR",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Vinicunca",
+"iso": "PE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Huascarán National Park",
+"iso": "PE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Alpamayo",
+"iso": "PE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Illimani",
+"iso": "BO",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Chimborazo",
+"iso": "EC",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q14081"
+},
+{
+"name": "Cotopaxi",
+"iso": "EC",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Cocora Valley",
+"iso": "CO",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Torres del Paine National Park",
+"iso": "CL",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Fitz Roy",
+"iso": "AR",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Aconcagua",
+"iso": "AR",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Sugarloaf Mountain",
+"iso": "BR",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Roraima",
+"iso": "VE",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q4777"
+},
+{
+"name": "Cerro Chirripó",
+"iso": "CR",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q252362"
+},
+{
+"name": "Acatenango",
+"iso": "GT",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Popocatépetl",
+"iso": "MX",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Pico de Orizaba",
+"iso": "MX",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q238147"
+},
+{
+"name": "Mount Kilimanjaro",
+"iso": "TZ",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q7296"
+},
+{
+"name": "Mount Kenya",
+"iso": "KE",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q172070"
+},
+{
+"name": "Rwenzori Mountains",
+"iso": "UG",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Simien Mountains National Park",
+"iso": "ET",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Table Mountain",
+"iso": "ZA",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Drakensberg",
+"iso": "ZA",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Toubkal",
+"iso": "MA",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Chefchaouen",
+"iso": "MA",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Tassili n'Ajjer",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Hoggar Mountains",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Hand of Fatima",
+"iso": "ML",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mulanje Massif",
+"iso": "MW",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Ala Archa National Park",
+"iso": "KG",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Fann Mountains",
+"iso": "TJ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Pamir Mountains",
+"iso": "TJ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Chimgan",
+"iso": "UZ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Damavand",
+"iso": "IR",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q40758"
+},
+{
+"name": "Kazbek",
+"iso": "GE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Ushguli",
+"iso": "GE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Svaneti",
+"iso": "GE",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Khinalug",
+"iso": "AZ",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Aragats",
+"iso": "AM",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Nemrut",
+"iso": "TR",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Rinjani",
+"iso": "ID",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Bromo",
+"iso": "ID",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Kinabalu",
+"iso": "MY",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Fansipan",
+"iso": "VN",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q123782"
+},
+{
+"name": "Sa Pa",
+"iso": "VN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Doi Inthanon",
+"iso": "TH",
+"kind": "mountain",
+"rank": 90,
+"wd": "Q1140075"
+},
+{
+"name": "Chocolate Hills",
+"iso": "PH",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mayon",
+"iso": "PH",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Sigiriya",
+"iso": "LK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Horton Plains National Park",
+"iso": "LK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Ella, Sri Lanka",
+"iso": "LK",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Mount Hagen",
+"iso": "PG",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Khustain Nuruu National Park",
+"iso": "MN",
+"kind": "mountain",
+"rank": 90
+},
+{
+"name": "Salar de Uyuni",
+"iso": "BO",
+"kind": "desert",
+"rank": 90,
+"wd": "Q76122"
+},
+{
+"name": "Atacama Desert",
+"iso": "CL",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Huacachina",
+"iso": "PE",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Gobi Desert",
+"iso": "MN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Khongoryn Els",
+"iso": "MN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Rann of Kutch",
+"iso": "IN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Thar Desert",
+"iso": "IN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Katpana Desert",
+"iso": "PK",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Merzouga",
+"iso": "MA",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Chott el Djerid",
+"iso": "TN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Ténéré",
+"iso": "NE",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Ennedi Plateau",
+"iso": "TD",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Deadvlei",
+"iso": "NA",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Kolmanskop",
+"iso": "NA",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Spitzkoppe",
+"iso": "NA",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Makgadikgadi Pan",
+"iso": "BW",
+"kind": "desert",
+"rank": 90,
+"wd": "Q533041"
+},
+{
+"name": "Siwa Oasis",
+"iso": "EG",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Wahiba Sands",
+"iso": "OM",
+"kind": "desert",
+"rank": 90,
+"wd": "Q1810329"
+},
+{
+"name": "Liwa Oasis",
+"iso": "AE",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Darvaza gas crater",
+"iso": "TM",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Badain Jaran Desert",
+"iso": "CN",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Richat Structure",
+"iso": "MR",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Dasht-e Lut",
+"iso": "IR",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Iona National Park",
+"iso": "AO",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Salinas Grandes",
+"iso": "AR",
+"kind": "desert",
+"rank": 90
+},
+{
+"name": "Serengeti National Park",
+"iso": "TZ",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Ngorongoro Conservation Area",
+"iso": "TZ",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Maasai Mara",
+"iso": "KE",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Amboseli National Park",
+"iso": "KE",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Hell's Gate National Park",
+"iso": "KE",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Kruger National Park",
+"iso": "ZA",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Chobe National Park",
+"iso": "BW",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Etosha National Park",
+"iso": "NA",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Hwange National Park",
+"iso": "ZW",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Matobo National Park",
+"iso": "ZW",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "South Luangwa National Park",
+"iso": "ZM",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Kafue National Park",
+"iso": "ZM",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Gorongosa National Park",
+"iso": "MZ",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Volcanoes National Park",
+"iso": "RW",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Nyungwe Forest",
+"iso": "RW",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Queen Elizabeth National Park",
+"iso": "UG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Loango National Park",
+"iso": "GA",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Odzala-Kokoua National Park",
+"iso": "CG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Waza National Park",
+"iso": "CM",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Niokolo-Koba National Park",
+"iso": "SN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Pendjari National Park",
+"iso": "BJ",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Mole National Park",
+"iso": "GH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Kakum National Park",
+"iso": "GH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Isalo National Park",
+"iso": "MG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Andasibe-Mantadia National Park",
+"iso": "MG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Avenue of the Baobabs",
+"iso": "MG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Ranomafana National Park",
+"iso": "MG",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Jim Corbett National Park",
+"iso": "IN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Ranthambore National Park",
+"iso": "IN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Hemis National Park",
+"iso": "IN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Sundarbans National Park",
+"iso": "IN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Sundarbans",
+"iso": "BD",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Chitwan National Park",
+"iso": "NP",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Bardiya National Park",
+"iso": "NP",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Yala National Park",
+"iso": "LK",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tanjung Puting",
+"iso": "ID",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Ujung Kulon National Park",
+"iso": "ID",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Taman Negara",
+"iso": "MY",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Gunung Mulu National Park",
+"iso": "MY",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Khao Sok National Park",
+"iso": "TH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Phang Nga Bay",
+"iso": "TH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Khao Yai National Park",
+"iso": "TH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Phong Nha-Kẻ Bàng National Park",
+"iso": "VN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tràng An Scenic Landscape Complex",
+"iso": "VN",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tubbataha Reef",
+"iso": "PH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Puerto Princesa Subterranean River National Park",
+"iso": "PH",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Pantanal",
+"iso": "BR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Chapada dos Veadeiros National Park",
+"iso": "BR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tijuca National Park",
+"iso": "BR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Manú National Park",
+"iso": "PE",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tambopata National Reserve",
+"iso": "PE",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Yasuní National Park",
+"iso": "EC",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Madidi National Park",
+"iso": "BO",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Los Glaciares National Park",
+"iso": "AR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tierra del Fuego National Park",
+"iso": "AR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Lauca National Park",
+"iso": "CL",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Corcovado National Park (Costa Rica)",
+"iso": "CR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tortuguero National Park",
+"iso": "CR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Monteverde Cloud Forest Reserve",
+"iso": "CR",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Darién National Park",
+"iso": "PA",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Sian Ka'an",
+"iso": "MX",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Monarch Butterfly Biosphere Reserve",
+"iso": "MX",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Great Blue Hole",
+"iso": "BZ",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Los Haitises National Park",
+"iso": "DO",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Bale Mountains National Park",
+"iso": "ET",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Tiwai Island",
+"iso": "SL",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Garamba National Park",
+"iso": "CD",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Kamikōchi",
+"iso": "JP",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Arashiyama",
+"iso": "JP",
+"kind": "national park",
+"rank": 90
+},
+{
+"name": "Paradise Cave",
+"iso": "VN",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Cave of the Crystals",
+"iso": "MX",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Cenote",
+"iso": "MX",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Ik Kil",
+"iso": "MX",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Actun Tunichil Muknal",
+"iso": "BZ",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Jeita Grotto",
+"iso": "LB",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Prometheus Cave",
+"iso": "GE",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Tham Phraya Nakhon",
+"iso": "TH",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Clearwater Cave",
+"iso": "MY",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Deer Cave",
+"iso": "MY",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Jomblang Cave",
+"iso": "ID",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Majlis al Jinn",
+"iso": "OM",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Reed Flute Cave",
+"iso": "CN",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Cango Caves",
+"iso": "ZA",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Meghalaya",
+"iso": "IN",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Gruta do Lago Azul",
+"iso": "BR",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Bellamar caves",
+"iso": "CU",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Phnom Sampov",
+"iso": "KH",
+"kind": "cave",
+"rank": 90
+},
+{
+"name": "Rainbow Mountain",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Nazca lines",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Moray (Inca ruin)",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Maras, Peru",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Petra",
+"iso": "JO",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Hampi",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Hawa Mahal",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Amber Fort",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Jaisalmer Fort",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Living root bridge",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Persepolis",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Naqsh-e Jahan Square",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Registan",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Khiva",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Aït Benhaddou",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Djenné",
+"iso": "ML",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Chichen Itza",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Guanajuato City",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Teotihuacan",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Tikal",
+"iso": "GT",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Antigua Guatemala",
+"iso": "GT",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Old Havana",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Trinidad, Cuba",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Cartagena, Colombia",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Guatapé",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Ouro Preto",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Pelourinho",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Colonia del Sacramento",
+"iso": "UY",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Hội An",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Luang Prabang",
+"iso": "LA",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "George Town, Penang",
+"iso": "MY",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Great Wall of China",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Fenghuang County",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Lijiang",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Honghe Hani Rice Terraces",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Shirakawa-gō and Gokayama",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Himeji Castle",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Changdeokgung",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Vigan",
+"iso": "PH",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Tegallalang",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Safranbolu",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Ephesus",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Great Zimbabwe",
+"iso": "ZW",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Bo-Kaap",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Stone Town",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Lamu",
+"iso": "KE",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Bhaktapur",
+"iso": "NP",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Ghandruk",
+"iso": "NP",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Bandipur",
+"iso": "NP",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Badshahi",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Lahore Fort",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Panam Nagar",
+"iso": "BD",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Galle Fort",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 90
+},
+{
+"name": "Galapagos Islands",
+"iso": "EC",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Ichkeul National Park",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Simien National Park",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Djoudj National Bird Sanctuary",
+"iso": "SN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Virunga National Park",
+"iso": "CD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tikal National Park",
+"iso": "GT",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Sagarmatha National Park",
+"iso": "NP",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Kahuzi-Biega National Park",
+"iso": "CD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Nimba Strict Nature Reserve",
+"iso": "CI",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Darien National Park",
+"iso": "PA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Aldabra Atoll",
+"iso": "SC",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tai National Park",
+"iso": "CI",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Rio Platano Biosphere Reserve",
+"iso": "HN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Selous Game Reserve",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Comoe National Park",
+"iso": "CI",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Sangay National Park",
+"iso": "EC",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Vallee de Mai Nature Reserve",
+"iso": "SC",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Historic Sanctuary of Machu Picchu",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Salonga National Park",
+"iso": "CD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Lake Malawi National Park",
+"iso": "MW",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mana Pools National Park, Sapi and Chewore Safari Areas",
+"iso": "ZW",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Iguazu National Park",
+"iso": "AR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Huascaran National Park",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Nanda Devi and Valley of Flowers National Parks",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Kaziranga National Park",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Manas Wildlife Sanctuary",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Keoladeo National Park",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Iguacu National Park",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Gireme National Park and the Rock Sites of Cappadocia",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Manu National Park",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Kilimanjaro National Park",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Sinharaja Forest Reserve",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Dja Faunal Reserve",
+"iso": "CM",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Taishan",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Manovo-Gounda St Floris National Park",
+"iso": "CF",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Hierapolis-Pamukkale",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tsingy de Bemaraha Strict Nature Reserve",
+"iso": "MG",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Banc d'Arguin National Park",
+"iso": "MR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Cliff of Bandiagara (Land of the Dogons)",
+"iso": "ML",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Huangshan",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Rio Abiseo National Park",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Whale Sanctuary of El Vizcaino",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Air and Tenere Natural Reserves",
+"iso": "NE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Dong Phayayen-Khao Yai Forest Complex",
+"iso": "TH",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Thungyai-Huai Kha Khaeng Wildlife Sanctuaries",
+"iso": "TH",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Komodo National Park",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Jiuzhaigou Valley Scenic and Historic Interest Area",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Huanglong Scenic and Historic Interest Area",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Wulingyuan Scenic and Historic Interest Area",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tubbataha Reefs Natural Park",
+"iso": "PH",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Shirakami-Sanchi",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Ha Long Bay",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Bwindi Impenetrable National Park",
+"iso": "UG",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Rwenzori Mountains National Park",
+"iso": "UG",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Canaima National Park",
+"iso": "VE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Los Katios National Park",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Okapi Wildlife Reserve",
+"iso": "CD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "W National Park of Niger",
+"iso": "NE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Belize Barrier Reef Reserve System",
+"iso": "BZ",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "The Sundarbans",
+"iso": "BD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Kenya National Park/Natural Forest",
+"iso": "KE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Lake Turkana National Parks",
+"iso": "KE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Morne Trois Pitons National Park",
+"iso": "DM",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Cocos Island National Park",
+"iso": "CR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Alejandro de Humboldt National Park",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "East Rennell",
+"iso": "SB",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Desembarco del Granma National Park",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Discovery Coast Atlantic Forest Reserves",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Atlantic Forest South-East Reserves",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Wuyi",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "iSimangaliso Wetland Park",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Area de Conservacion Guanacaste",
+"iso": "CR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Peninsula Valdes",
+"iso": "AR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Phong Nha-Ke Bang National Park",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Lorentz National Park",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Ischigualasto / Talampaya Natural Parks",
+"iso": "AR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Noel Kempff Mercado National Park",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Central Amazon Conservation Complex",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Pantanal Conservation Area",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Brazilian Atlantic Islands: Fernando de Noronha and Atol das Rocas Reserves",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Cape Floral Region Protected Areas",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Kinabalu Park",
+"iso": "MY",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Central Suriname Nature Reserve",
+"iso": "SR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Cerrado Protected Areas: Chapada dos Veadeiros and Emas National Parks",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Kenya Lake System in the Great Rift Valley",
+"iso": "KE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Ancient Maya City and Protected Tropical Forests of Calakmul, Campeche",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Three Parallel Rivers of Yunnan Protected Areas",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Saryarka - Steppe and Lakes of Northern Kazakhstan",
+"iso": "KZ",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Coiba National Park and its Special Zone of Marine Protection",
+"iso": "PA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Ecosystem and Relict Cultural Landscape of Lope-Okanda",
+"iso": "GA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Pitons Management Area",
+"iso": "LC",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Vredefort Dome",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tropical Rainforest Heritage of Sumatra",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Islands and Protected Areas of the Gulf of California",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Wadi Al-Hitan (Whale Valley)",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Shiretoko",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Central Highlands of Sri Lanka",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Sichuan Giant Panda Sanctuaries - Wolong, Mt Siguniang and Jiajin Mountains",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Malpelo Fauna and Flora Sanctuary",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "South China Karst",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Tajik National Park (Mountains of the Pamirs)",
+"iso": "TJ",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Rainforests of the Atsinanana",
+"iso": "MG",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Socotra Archipelago",
+"iso": "YE",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Jeju Volcanic Island and Lava Tubes",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Sanqingshan National Park",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Phoenix Islands Protected Area",
+"iso": "KI",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "China Danxia",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Western Ghats",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55,
+"wd": "Q4527"
+},
+{
+"name": "Ogasawara Islands",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Wadi Rum Protected Area",
+"iso": "JO",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Rock Islands Southern Lagoon",
+"iso": "PW",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Chengjiang Fossil Site",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Lakes of Ounianga",
+"iso": "TD",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Mount Hamiguitan Range Wildlife Sanctuary",
+"iso": "PH",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Great Himalayan National Park Conservation Area",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "El Pinacate and Gran Desierto de Altar Biosphere Reserve",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Namib Sand Sea",
+"iso": "NA",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Okavango Delta",
+"iso": "BW",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Trang An Landscape Complex",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 55
+},
+{
+"name": "Lake Tana",
+"iso": "ET",
+"kind": "lake",
+"rank": 36.0,
+"wd": "Q116685"
+},
+{
+"name": "Salto Angel",
+"iso": "VE",
+"kind": "waterfall",
+"rank": 34.0,
+"wd": "Q80299"
+},
+{
+"name": "Lago Llanquihue",
+"iso": "CL",
+"kind": "lake",
+"rank": 32.0,
+"wd": "Q826464"
+},
+{
+"name": "Hongze Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 32.0,
+"wd": "Q31845950"
+},
+{
+"name": "Khövsgöl Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 32.0,
+"wd": "Q192215"
+},
+{
+"name": "Qinghai Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 32.0,
+"wd": "Q201294"
+},
+{
+"name": "Lake Razazah",
+"iso": "IQ",
+"kind": "lake",
+"rank": 32.0,
+"wd": "Q2007652"
+},
+{
+"name": "Hulun Nuur",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q537374"
+},
+{
+"name": "Lake Bangweulu",
+"iso": "ZM",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q673169"
+},
+{
+"name": "Tai Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q140712"
+},
+{
+"name": "Nam Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q651294"
+},
+{
+"name": "Bosten Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q611206"
+},
+{
+"name": "Poyang Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q207690"
+},
+{
+"name": "Long Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q6673852"
+},
+{
+"name": "Liangzi Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q7374197"
+},
+{
+"name": "Siling Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q1404973"
+},
+{
+"name": "Har Us Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q1323267"
+},
+{
+"name": "Lago Enriquillo",
+"iso": "DO",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q1464758"
+},
+{
+"name": "Alakol",
+"iso": "KZ",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q310547"
+},
+{
+"name": "Mar Chiquita",
+"iso": "AR",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q21837060"
+},
+{
+"name": "Lake Tuz",
+"iso": "TR",
+"kind": "lake",
+"rank": 30.0,
+"wd": "Q211823"
+},
+{
+"name": "Madagascar",
+"iso": "MG",
+"kind": "island",
+"rank": 28.0,
+"wd": "Q7463928"
+},
+{
+"name": "Kiribati",
+"iso": "KI",
+"kind": "group of islands",
+"rank": 28.0,
+"wd": "Q710"
+},
+{
+"name": "Line Islands",
+"iso": "KI",
+"kind": "group of islands",
+"rank": 28.0,
+"wd": "Q234796"
+},
+{
+"name": "Philippines",
+"iso": "PH",
+"kind": "group of islands",
+"rank": 28.0,
+"wd": "Q928"
+},
+{
+"name": "Lago de Izabal",
+"iso": "GT",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q138637"
+},
+{
+"name": "Lago de Chapala",
+"iso": "MX",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q318350"
+},
+{
+"name": "Lago de Managua",
+"iso": "NI",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q21052208"
+},
+{
+"name": "Lake Balkhash",
+"iso": "KZ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q134485"
+},
+{
+"name": "Ayakkum Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q631714"
+},
+{
+"name": "Lake Kyoga",
+"iso": "UG",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q124978"
+},
+{
+"name": "Lake Rukwa",
+"iso": "TZ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q1143935"
+},
+{
+"name": "Ngoring Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q847864"
+},
+{
+"name": "Gaoyou Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q630331"
+},
+{
+"name": "Danau Toba",
+"iso": "ID",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q183360"
+},
+{
+"name": "Gyaring Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q4128895"
+},
+{
+"name": "Langa Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q628327"
+},
+{
+"name": "Mapam Yumco",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q233627"
+},
+{
+"name": "Lake Manyara",
+"iso": "TZ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q577148"
+},
+{
+"name": "Lago Ranco",
+"iso": "CL",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q1800398"
+},
+{
+"name": "Lago Viedma",
+"iso": "AR",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q918713"
+},
+{
+"name": "Lac Tumba",
+"iso": "CD",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q1324212"
+},
+{
+"name": "Ngangla Ringeo",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q4761833"
+},
+{
+"name": "Tangra Yumco",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q659377"
+},
+{
+"name": "Siletitengiz Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q4244492"
+},
+{
+"name": "Yamzho Yumco",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q939604"
+},
+{
+"name": "Shijiu Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q7374652"
+},
+{
+"name": "Hong Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q5895614"
+},
+{
+"name": "Chao Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q1062495"
+},
+{
+"name": "Weishan Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q839287"
+},
+{
+"name": "Puma Yumco",
+"iso": "CN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q6477446"
+},
+{
+"name": "Lake Abaya",
+"iso": "ET",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q304933"
+},
+{
+"name": "Lake Hammar",
+"iso": "IQ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q2668029"
+},
+{
+"name": "Khyargas Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q1125601"
+},
+{
+"name": "Lake Assal",
+"iso": "DJ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q81239"
+},
+{
+"name": "North Aral Sea",
+"iso": "KZ",
+"kind": "lake",
+"rank": 28.0,
+"wd": "Q3358037"
+},
+{
+"name": "Sri Lanka",
+"iso": "LK",
+"kind": "island",
+"rank": 26.0,
+"wd": "Q4526612"
+},
+{
+"name": "Sumatra",
+"iso": "ID",
+"kind": "island",
+"rank": 26.0,
+"wd": "Q3492"
+},
+{
+"name": "Honshü",
+"iso": "JP",
+"kind": "island",
+"rank": 26.0,
+"wd": "Q13989"
+},
+{
+"name": "Kunlun Mountains",
+"iso": "CN",
+"kind": "mountain",
+"rank": 26.0,
+"wd": "Q187871"
+},
+{
+"name": "Deccan Plateau",
+"iso": "IN",
+"kind": "mountain",
+"rank": 26.0,
+"wd": "Q169966"
+},
+{
+"name": "Betpaqdala Desert",
+"iso": "KZ",
+"kind": "desert",
+"rank": 26.0,
+"wd": "Q1359850"
+},
+{
+"name": "Caatingas",
+"iso": "BR",
+"kind": "desert",
+"rank": 26.0,
+"wd": "Q375816"
+},
+{
+"name": "Andaman Islands",
+"iso": "IN",
+"kind": "group of islands",
+"rank": 26.0,
+"wd": "Q186233"
+},
+{
+"name": "Nicobar Islands",
+"iso": "IN",
+"kind": "group of islands",
+"rank": 26.0,
+"wd": "Q157286"
+},
+{
+"name": "Moluccas",
+"iso": "ID",
+"kind": "group of islands",
+"rank": 26.0,
+"wd": "Q3827"
+},
+{
+"name": "Lago Colhué Huapí",
+"iso": "AR",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q21842912"
+},
+{
+"name": "Biwa Ko",
+"iso": "JP",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q200239"
+},
+{
+"name": "Reg Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q978800"
+},
+{
+"name": "Tengiz Köli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q931708"
+},
+{
+"name": "Qusmuryn Köli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q2454806"
+},
+{
+"name": "Barsakelmes Lake",
+"iso": "KZ",
+"kind": "lake",
+"rank": 26.0,
+"wd": "Q28750379"
+},
+{
+"name": "Bahía de Campeche",
+"iso": "MX",
+"kind": "bay",
+"rank": 26.0,
+"wd": "Q61304"
+},
+{
+"name": "Muztag Feng",
+"iso": "CN",
+"kind": "mountain",
+"rank": 26.0,
+"wd": "Q1560829"
+},
+{
+"name": "Kailash",
+"iso": "CN",
+"kind": "mountain",
+"rank": 26.0,
+"wd": "Q229107"
+},
+{
+"name": "Cerro Aconcagua",
+"iso": "AR",
+"kind": "mountain",
+"rank": 26.0,
+"wd": "Q39739"
+},
+{
+"name": "City of Quito",
+"iso": "EC",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Lower Valley of the Awash",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tiya",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Aksum",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Lower Valley of the Omo",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fasil Ghebbi, Gondar Region",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Damascus",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Aleppo",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Bosra",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Site of Palmyra",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Island of Goree",
+"iso": "SN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+"iso": "GH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Asante Traditional Buildings",
+"iso": "GH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Tunis",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Carthage",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Amphitheatre of El Jem",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Memphis and its Necropolis - the Pyramid Fields from Giza to Dahshur",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient Thebes with its Necropolis",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Nubian Monuments from Abu Simbel to Philae",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Cairo",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Abu Mena",
+"iso": "EG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Al Qal'a of Beni Hammad",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tchogha Zanbil",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Meidan Emam, Esfahan",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Towns of Djenne",
+"iso": "ML",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Timbuktu",
+"iso": "ML",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kathmandu Valley",
+"iso": "NP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Ouro Preto",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Maya Site of Copan",
+"iso": "HN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo",
+"iso": "PA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Ruins at Moenjodaro",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Taxila",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historical Monuments at Makli, Thatta",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Park and Ruins of Quirigua",
+"iso": "GT",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Fez",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fort and Shalamar Gardens in Lahore",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Stone Town of Zanzibar",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "National History Park - Citadel, Sans Souci, Ramiers",
+"iso": "HT",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Leptis Magna",
+"iso": "LY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Sabratha",
+"iso": "LY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "M'Zab Valley",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of the Town of Olinda",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Cyrene",
+"iso": "LY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Djemila",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Walled City of Shibam",
+"iso": "YE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tipasa",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Timgad",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Polonnaruwa",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Sigiriya",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Havana and its Fortification System",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley",
+"iso": "AF",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Minaret and Archaeological Remains of Jam",
+"iso": "AF",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Red Fort Complex",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Qutb Minar and its Monuments, Delhi",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Group of Monuments at Pattadakal",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Khajuraho Group of Monuments",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Group of Monuments at Hampi",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ajanta Caves",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ellora Caves",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Elephanta Caves",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hill Forts of Rajasthan",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Group of Monuments at Mahabalipuram",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Agra Fort",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Taj Mahal",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fatehpur Sikri",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "City of Cuzco",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Samarra Archaeological City",
+"iso": "IQ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hatra",
+"iso": "IQ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Port, Fortresses and Group of Monuments, Cartagena",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rock-Art Sites of Tadrart Acacus",
+"iso": "LY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Anjar",
+"iso": "LB",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Baalbek",
+"iso": "LB",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Byblos",
+"iso": "LB",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tyre",
+"iso": "LB",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Matobo Hills",
+"iso": "ZW",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Salvador de Bahia",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Royal Palaces of Abomey",
+"iso": "BJ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Quseir Amra",
+"iso": "JO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Chavin (Archaeological Site)",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Marrakesh",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Punic Town of Kerkuane and its Necropolis",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Areas of Istanbul",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Town of Ghadames",
+"iso": "LY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Great Zimbabwe National Monument",
+"iso": "ZW",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Khami Ruins National Monument",
+"iso": "ZW",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Chan Chan Archaeological Zone",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hattusha: the Hittite Capital",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old City of Sana'a",
+"iso": "YE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pre-Hispanic City and National Park of Palenque",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Mexico City and Xochimilco",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pre-Hispanic City of Teotihuacan",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Oaxaca and Archaeological Site of Monte Alban",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Puebla",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "City of Potosi",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Bahla Fort",
+"iso": "OM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
+"iso": "OM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "The Great Wall",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mogao Caves",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mausoleum of the First Qin Emperor",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ksar of Ait-Ben-Haddou",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Brasilia",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Nemrut Dag",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Peking Man Site at Zhoukoudian",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Town of Galle and its Fortifications",
+"iso": "LK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Trinidad and the Valley de los Ingenios",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Chongoni Rock-Art Area",
+"iso": "MW",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Town of Luang Prabang",
+"iso": "LA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Vat Phou and Associated Ancient Settlements within the Champasak Cultural Landscape",
+"iso": "LA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Guanajuato and Adjacent Mines",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pre-Hispanic City of Chichen-Itza",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Xanthos-Letoon",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Sousse",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kairouan",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Lima",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Vigan",
+"iso": "PH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Jesuit Missions of the Chiquitos",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Itchan Kala",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Zone of Paquime, Casas Grandes",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kasbah of Algiers",
+"iso": "DZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic City of Sucre",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Sukhothai and Associated Historic Towns",
+"iso": "TH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ban Chiang Archaeological Site",
+"iso": "TH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic City of Ayutthaya",
+"iso": "TH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Morelia",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rohtas Fort",
+"iso": "PK",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Sangiran Early Man Site",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Island of Mozambique",
+"iso": "MZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Bukhara",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Samarkand - Crossroad of Cultures",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Serra da Capivara National Park",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Zabid",
+"iso": "YE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ruins of Leon Viejo",
+"iso": "NI",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "City of Safranbolu",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "El Tajin, Pre-Hispanic City",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Coro and its Port",
+"iso": "VE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Himeji-jo",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Angkor",
+"iso": "KH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Joya de Ceren Archaeological Site",
+"iso": "SV",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Zacatecas",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Complex of Hue Monuments",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Lines and Geoglyphs of Nasca and Pampas de Jumana",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient Building Complex in the Wudang Mountains",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Ensemble of the Potala Palace, Lhasa",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historical Monuments of Mtskheta",
+"iso": "GE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Upper Svaneti",
+"iso": "GE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rock Paintings of the Sierra de San Francisco",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rapa Nui National Park",
+"iso": "CL",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rice Terraces of the Philippine Cordilleras",
+"iso": "PH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Villages of Shirakawa-go and Gokayama",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Santa Cruz de Mompox",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "National Archeological Park of Tierradentro",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "San Agustin Archaeological Park",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Quarter of the City of Colonia del Sacramento",
+"iso": "UY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+"iso": "MR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Essaouira (formerly Mogador)",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kunta Kinteh Island and Related Sites",
+"iso": "GM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hiroshima Peace Memorial (Genbaku Dome)",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Lushan National Park",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Panama Viejo and Historic District of Panama",
+"iso": "PA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pre-Hispanic Town of Uxmal",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Monuments Zone of Queretaro",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic City of Meknes",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Dougga / Thugga",
+"iso": "TN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Old Town of Lijiang",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient City of Ping Yao",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Classical Gardens of Suzhou",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hospicio Cabanas, Guadalajara",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Changdeokgung Palace Complex",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hwaseong Fortress",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Sao Luis",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Volubilis",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Medina of Tetouan (formerly known as Titawin)",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Vinales Valley",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "San Pedro de la Roca Castle, Santiago de Cuba",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Site of Troy",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Monuments Zone of Tlacotalpan",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Santa Ana de los Rios de Cuenca",
+"iso": "EC",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Monuments of Ancient Nara",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Summer Palace, an Imperial Garden in Beijing",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fuerte de Samaipata",
+"iso": "BO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Shakhrisyabz",
+"iso": "UZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "State Historical and Cultural Park ?Ancient Merv?",
+"iso": "TM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kuk Early Agricultural Site",
+"iso": "PG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of the Town of Diamantina",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Fortified Town of Campeche",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Brimstone Hill Fortress National Park",
+"iso": "KN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Dazu Rock Carvings",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fossil Hominid Sites of South Africa",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Robben Island",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rani-ki-Vav (the Queen's Stepwell) at Patan, Gujarat",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rock Shelters of Bhimbetka",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cueva de las Manos, Rio Pinturas",
+"iso": "AR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Sukur Cultural Landscape",
+"iso": "NG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Monuments Zone of Xochicalco",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Inner City of Paramaribo",
+"iso": "SR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mountain Railways of India",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus)",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Hoi An Ancient Town",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "My Son Sanctuary",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Royal Hill of Ambohimanga",
+"iso": "MG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Walled City of Baku with the Shirvanshah's Palace and Maiden Tower",
+"iso": "AZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Quarter of the Seaport City of Valparaiso",
+"iso": "CL",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gyeongju Historic Areas",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gochang, Hwasun and Ganghwa Dolmen Sites",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ciudad Universitaria de Caracas",
+"iso": "VE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of the Town of Goias",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Jesuit Block and Estancias of Cordoba",
+"iso": "AR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mount Qingcheng and the Dujiangyan Irrigation System",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient Villages in Southern Anhui - Xidi and Hongcun",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Longmen Grottoes",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Landscape of the First Coffee Plantations in the South-East of Cuba",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Land of Frankincense",
+"iso": "OM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historical Centre of the City of Arequipa",
+"iso": "PE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tsodilo",
+"iso": "BW",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Yungang Grottoes",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Lamu Old Town",
+"iso": "KE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Portuguese City of Mazagan (El Jadida)",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gebel Barkal and the Sites of the Napatan Region",
+"iso": "SD",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gobustan Rock Art Cultural Landscape",
+"iso": "AZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Takht-e Soleyman",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Franciscan Missions in the Sierra Gorda of Queretaro",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Orkhon Valley Cultural Landscape",
+"iso": "MN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Um er-Rasas (Kastrom Mefa'a)",
+"iso": "JO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mapungubwe Cultural Landscape",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Champaner-Pavagadh Archaeological Park",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mausoleum of Khoja Ahmed Yasawi",
+"iso": "KZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pasargadae",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Macao",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cultural Landscape of Honghe Hani Rice Terraces",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kaiping Diaolou and Villages",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Fujian Tulou",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Yin Xu",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Coffee Cultural Landscape of Colombia",
+"iso": "CO",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ashur (Qal'at Sherqat)",
+"iso": "IQ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Luis Barragan House and Studio",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Koutammakou, the Land of the Batammariba",
+"iso": "TG",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Proto-urban Site of Sarazm",
+"iso": "TJ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Petroglyphs within the Archaeological Landscape of Tamgaly",
+"iso": "KZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Humberstone and Santa Laura Saltpeter Works",
+"iso": "CL",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kondoa Rock-Art Sites",
+"iso": "TZ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Soltaniyeh",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Harar Jugol, the Fortified Historic Town",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Qal'at al-Bahrain - Ancient Harbour and Capital of Dilmun",
+"iso": "BH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy",
+"iso": "ID",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Kunya-Urgench",
+"iso": "TM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Urban Historic Centre of Cienfuegos",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Aflaj Irrigation Systems of Oman",
+"iso": "OM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Bam and its Cultural Landscape",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Agave Landscape and Ancient Industrial Facilities of Tequila",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Sewell Mining Town",
+"iso": "CL",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Bisotun",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Melaka and George Town, Historic Cities of the Straits of Malacca",
+"iso": "MY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ruins of Loropeni",
+"iso": "BF",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Aapravasi Ghat",
+"iso": "MU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Crac des Chevaliers and Qal'at Salah El-Din",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Parthian Fortresses of Nisa",
+"iso": "TM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Central University City Campus of the Universidad Nacional Autonoma de Mexico (UNAM)",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Twyfelfontein or /Ui-//aes",
+"iso": "NA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Le Morne Cultural Landscape",
+"iso": "MU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Armenian Monastic Ensembles of Iran",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Richtersveld Cultural and Botanical Landscape",
+"iso": "ZA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Agadez",
+"iso": "NE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Centre of Camaguey",
+"iso": "CU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Sao Francisco Square in the Town of Sao Cristovao",
+"iso": "BR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Mount Wutai",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Chief Roi Mata's Domain",
+"iso": "VU",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Al-Hijr Archaeological Site (Madain Salih)",
+"iso": "SA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Monuments of Dengfeng in 'The Centre of Heaven and Earth'",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cidade Velha, Historic Centre of Ribeira Grande",
+"iso": "CV",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Shushtar Historical Hydraulic System",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Town of Grand-Bassam",
+"iso": "CI",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Villages of Korea: Hahoe and Yangdong",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "At-Turaif District in ad-Dir'iyah",
+"iso": "SA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Konso Cultural Landscape",
+"iso": "ET",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "West Lake Cultural Landscape of Hangzhou",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Sites of the Island of Meroe",
+"iso": "SD",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "The Jantar Mantar, Jaipur",
+"iso": "IN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)",
+"iso": "AE",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tabriz Historic Bazaar Complex",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Ancient Villages of Northern Syria",
+"iso": "SY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Camino Real de Tierra Adentro",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Prehistoric Caves of Yagul and Mitla in the Central Valley of Oaxaca",
+"iso": "MX",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Citadel of the Ho Dynasty",
+"iso": "VN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Saloum Delta",
+"iso": "SN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Jeddah, the Gate to Makkah",
+"iso": "SA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pearling, Testimony of an Island Economy",
+"iso": "BH",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "The Persian Garden",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Historic Bridgetown and its Garrison",
+"iso": "BB",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Petroglyphic Complexes of the Mongolian Altai",
+"iso": "MN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Site of Xanadu",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Archaeological Heritage of the Lenggong Valley",
+"iso": "MY",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Masjed-e Jame of Isfahan",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Gonbad-e Qabus",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Levuka Historical Port Town",
+"iso": "FJ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Rabat, Modern Capital and Historic City: a Shared Heritage",
+"iso": "MA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Al Zubarah Archaeological Site",
+"iso": "QA",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Neolithic Site of Catalhoyuk",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Bassari Country: Bassari, Fula and Bedik Cultural Landscapes",
+"iso": "SN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Golestan Palace",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Erbil Citadel",
+"iso": "IQ",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Namhansanseong",
+"iso": "KR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "The Grand Canal",
+"iso": "CN",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pyu Ancient Cities",
+"iso": "MM",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Tomioka Silk Mill and Related Sites",
+"iso": "JP",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Bursa and Cumalikizik: the Birth of the Ottoman Empire",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Precolumbian Chiefdom Settlements with Stone Spheres of the Diquis",
+"iso": "CR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Shahr-i Sokhta",
+"iso": "IR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Pergamon and its Multi-Layered Cultural Landscape",
+"iso": "TR",
+"kind": "world heritage",
+"rank": 25
+},
+{
+"name": "Great Nicobar",
+"iso": "IN",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q219774"
+},
+{
+"name": "S. Andaman",
+"iso": "IN",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q1473243"
+},
+{
+"name": "Middle Andaman",
+"iso": "IN",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q222853"
+},
+{
+"name": "N. Andaman",
+"iso": "IN",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q2000510"
+},
+{
+"name": "Sulawesi",
+"iso": "ID",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q3812"
+},
+{
+"name": "Java",
+"iso": "ID",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q3757"
+},
+{
+"name": "Mindanao",
+"iso": "PH",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q124873"
+},
+{
+"name": "Luzon",
+"iso": "PH",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q125384"
+},
+{
+"name": "Kyüshü",
+"iso": "JP",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q13987"
+},
+{
+"name": "Shikoku",
+"iso": "JP",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q13991"
+},
+{
+"name": "Hokkaidö",
+"iso": "JP",
+"kind": "island",
+"rank": 24.0,
+"wd": "Q35581"
+},
+{
+"name": "Haut Atlas",
+"iso": "MA",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q584279"
+},
+{
+"name": "Ahaggar Mts.",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q23836082"
+},
+{
+"name": "Aïr Mts.",
+"iso": "NE",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q170383"
+},
+{
+"name": "Quilian Mountains",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1072879"
+},
+{
+"name": "Dabie Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1156557"
+},
+{
+"name": "Nan Ling Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1195285"
+},
+{
+"name": "Eastern Ghats",
+"iso": "IN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q465055"
+},
+{
+"name": "Vindhya Range",
+"iso": "IN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q271435"
+},
+{
+"name": "Wuyi Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q207692"
+},
+{
+"name": "Altun Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q682334"
+},
+{
+"name": "Elburz Mts.",
+"iso": "IR",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q484725"
+},
+{
+"name": "Sierra Madre del Sur",
+"iso": "MX",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1029702"
+},
+{
+"name": "Sierra Madre Occidental",
+"iso": "MX",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1124584"
+},
+{
+"name": "Niger Delta",
+"iso": "NG",
+"kind": "national park",
+"rank": 24.0,
+"wd": "Q29412"
+},
+{
+"name": "Amazon Delta",
+"iso": "BR",
+"kind": "national park",
+"rank": 24.0,
+"wd": "Q10264912"
+},
+{
+"name": "Cà Mau Point",
+"iso": "VN",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q1394226"
+},
+{
+"name": "Baja California",
+"iso": "MX",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q178543"
+},
+{
+"name": "Shandong Pen.",
+"iso": "CN",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q858306"
+},
+{
+"name": "Planalto Central",
+"iso": "BR",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q118899"
+},
+{
+"name": "Western Desert",
+"iso": "EG",
+"kind": "desert",
+"rank": 24.0,
+"wd": "Q14314106"
+},
+{
+"name": "Marshall Islands",
+"iso": "MH",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q709"
+},
+{
+"name": "Ryükyü Islands",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q10905515"
+},
+{
+"name": "Bismarck Archipelago",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q154628"
+},
+{
+"name": "Bougainville",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q201766"
+},
+{
+"name": "Guadalcanal",
+"iso": "SB",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q192767"
+},
+{
+"name": "Isabela",
+"iso": "EC",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q83639"
+},
+{
+"name": "Viti Levu",
+"iso": "FJ",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q208198"
+},
+{
+"name": "Seychelles",
+"iso": "SC",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q1042"
+},
+{
+"name": "New Britain",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 24.0,
+"wd": "Q59771"
+},
+{
+"name": "Beyşehir",
+"iso": "TR",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q369923"
+},
+{
+"name": "Dood-Tsagaan Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q2721959"
+},
+{
+"name": "Lake Débo",
+"iso": "ML",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q1270436"
+},
+{
+"name": "Lago de  Erepecu",
+"iso": "BR",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q22024948"
+},
+{
+"name": "Ulansuhai Nur",
+"iso": "CN",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q7374641"
+},
+{
+"name": "Dongting Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q216083"
+},
+{
+"name": "Ge Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q5529425"
+},
+{
+"name": "Lake Sasykkol",
+"iso": "KZ",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q2039551"
+},
+{
+"name": "Lake Kwania",
+"iso": "UG",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q487953"
+},
+{
+"name": "Har Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q1445991"
+},
+{
+"name": "Lago Poopó",
+"iso": "BO",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q464945"
+},
+{
+"name": "Lake Chamo",
+"iso": "ET",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q1060962"
+},
+{
+"name": "Lake Eyasi",
+"iso": "TZ",
+"kind": "lake",
+"rank": 24.0,
+"wd": "Q1291135"
+},
+{
+"name": "Gees Gwardafuy",
+"iso": "SO",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q1145030"
+},
+{
+"name": "Cabo San Lucas",
+"iso": "MX",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q1020776"
+},
+{
+"name": "Cape of Good Hope",
+"iso": "ZA",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q4092"
+},
+{
+"name": "Cape Palmas",
+"iso": "CI",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q1034489"
+},
+{
+"name": "Cape Verde",
+"iso": "SN",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q216889"
+},
+{
+"name": "Cap Bon",
+"iso": "TN",
+"kind": "beach",
+"rank": 24.0,
+"wd": "Q849879"
+},
+{
+"name": "Gongga Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q1537157"
+},
+{
+"name": "Dhaulagiri",
+"iso": "NP",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q165440"
+},
+{
+"name": "Nganglong Kangri",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q4062402"
+},
+{
+"name": "Geladandong",
+"iso": "CN",
+"kind": "mountain",
+"rank": 24.0,
+"wd": "Q5530346"
+},
+{
+"name": "Hainan",
+"iso": "CN",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q1081204"
+},
+{
+"name": "Isla de Chiloé",
+"iso": "CL",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q504449"
+},
+{
+"name": "Ceram",
+"iso": "ID",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q185532"
+},
+{
+"name": "Halmahera",
+"iso": "ID",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q201398"
+},
+{
+"name": "Bohol",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q6497558"
+},
+{
+"name": "Negros",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q212777"
+},
+{
+"name": "Leyte",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q211377"
+},
+{
+"name": "Samar",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q219737"
+},
+{
+"name": "Panay",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q332359"
+},
+{
+"name": "Mindoro",
+"iso": "PH",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q211800"
+},
+{
+"name": "Jamaica",
+"iso": "JM",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q27508031"
+},
+{
+"name": "Trinidad",
+"iso": "TT",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q128323"
+},
+{
+"name": "Cuba",
+"iso": "CU",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q586657"
+},
+{
+"name": "Nile Delta",
+"iso": "EG",
+"kind": "national park",
+"rank": 22.0,
+"wd": "Q179528"
+},
+{
+"name": "Irrawaddy Delta",
+"iso": "MM",
+"kind": "national park",
+"rank": 22.0,
+"wd": "Q3705234"
+},
+{
+"name": "Malabar Coast",
+"iso": "IN",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q473181"
+},
+{
+"name": "Coromandel Coast",
+"iso": "IN",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q182561"
+},
+{
+"name": "Anti Atlas",
+"iso": "MA",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q574853"
+},
+{
+"name": "Serra do Mar",
+"iso": "BR",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q559784"
+},
+{
+"name": "Serra Geral",
+"iso": "BR",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q22041906"
+},
+{
+"name": "Serra da Mantiqueira",
+"iso": "BR",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q22071997"
+},
+{
+"name": "Hangayn Mts.",
+"iso": "MN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q747843"
+},
+{
+"name": "Taihang Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q284226"
+},
+{
+"name": "Lüliang Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1538623"
+},
+{
+"name": "Qinling Mountains",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q863798"
+},
+{
+"name": "Dalou Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1158071"
+},
+{
+"name": "Arakan Yoma",
+"iso": "MM",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q625425"
+},
+{
+"name": "Satpura Range",
+"iso": "IN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1145416"
+},
+{
+"name": "Borohoro Mts.",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q9177711"
+},
+{
+"name": "Khasi Hills",
+"iso": "IN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q3182012"
+},
+{
+"name": "Hadhramaut",
+"iso": "YE",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1517159"
+},
+{
+"name": "Grand Erg Occidental",
+"iso": "DZ",
+"kind": "desert",
+"rank": 22.0,
+"wd": "Q1537020"
+},
+{
+"name": "Mu Us Desert",
+"iso": "CN",
+"kind": "desert",
+"rank": 22.0,
+"wd": "Q1670841"
+},
+{
+"name": "Taklimakan Desert",
+"iso": "CN",
+"kind": "desert",
+"rank": 22.0,
+"wd": "Q132956"
+},
+{
+"name": "Lut Desert",
+"iso": "IR",
+"kind": "desert",
+"rank": 22.0,
+"wd": "Q767128"
+},
+{
+"name": "Liaodong Pen.",
+"iso": "CN",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q326917"
+},
+{
+"name": "Kathiawar Pen.",
+"iso": "IN",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q1408929"
+},
+{
+"name": "Leizhou Pen.",
+"iso": "CN",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q875712"
+},
+{
+"name": "Bié Plateau",
+"iso": "AO",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q776345"
+},
+{
+"name": "Loess Plateau",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q293730"
+},
+{
+"name": "Yangtze Gorges",
+"iso": "CN",
+"kind": "canyon",
+"rank": 22.0,
+"wd": "Q673287"
+},
+{
+"name": "Valle Longitudinal",
+"iso": "CL",
+"kind": "canyon",
+"rank": 22.0,
+"wd": "Q1031793"
+},
+{
+"name": "Fiji",
+"iso": "FJ",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q712"
+},
+{
+"name": "Ratak Chain",
+"iso": "MH",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q700048"
+},
+{
+"name": "Ralik Chain",
+"iso": "MH",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q697840"
+},
+{
+"name": "Nampö-Shotö",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q1964385"
+},
+{
+"name": "New Ireland",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q215089"
+},
+{
+"name": "San Cristobal",
+"iso": "SB",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q714573"
+},
+{
+"name": "Santa Isabel",
+"iso": "SB",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q713182"
+},
+{
+"name": "Malakula",
+"iso": "VU",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q618594"
+},
+{
+"name": "Santa Cruz",
+"iso": "EC",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q713127"
+},
+{
+"name": "Savai‘i",
+"iso": "WS",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q337519"
+},
+{
+"name": "Vanua Levu",
+"iso": "FJ",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q327733"
+},
+{
+"name": "Okinawa",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q600614"
+},
+{
+"name": "Amami",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q697278"
+},
+{
+"name": "Sulu Archipelago",
+"iso": "PH",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q1061195"
+},
+{
+"name": "Ilhas De Cabo Verde",
+"iso": "CV",
+"kind": "group of islands",
+"rank": 22.0,
+"wd": "Q1011"
+},
+{
+"name": "Lago Nahuel Huapí",
+"iso": "AR",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q498371"
+},
+{
+"name": "Lago Grande",
+"iso": "BR",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q22029420"
+},
+{
+"name": "Lake Xau",
+"iso": "BW",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q9383203"
+},
+{
+"name": "Koka Reservoir",
+"iso": "ET",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q1066779"
+},
+{
+"name": "Lake Gemeri",
+"iso": "ET",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q3502754"
+},
+{
+"name": "Laguna de Bay",
+"iso": "PH",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q47136"
+},
+{
+"name": "Lago Fontana",
+"iso": "AR",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q3214886"
+},
+{
+"name": "Lake Murray",
+"iso": "PG",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q1635229"
+},
+{
+"name": "Elsen Nur",
+"iso": "CN",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q31845278"
+},
+{
+"name": "Lac Onangué",
+"iso": "GA",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q24611627"
+},
+{
+"name": "Lac Mai-Ndombe",
+"iso": "CD",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q683100"
+},
+{
+"name": "Lago Concepción",
+"iso": "BO",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q868663"
+},
+{
+"name": "Qagan Nur",
+"iso": "CN",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q835789"
+},
+{
+"name": "Dongping Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q5295998"
+},
+{
+"name": "Great Bitter Lake",
+"iso": "EG",
+"kind": "lake",
+"rank": 22.0,
+"wd": "Q526440"
+},
+{
+"name": "Cape Vohimena",
+"iso": "MG",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q1352197"
+},
+{
+"name": "Vavau",
+"iso": "TO",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q20456736"
+},
+{
+"name": "I. de Pascua",
+"iso": "CL",
+"kind": "island",
+"rank": 22.0,
+"wd": "Q14452"
+},
+{
+"name": "Cape Agulhas",
+"iso": "ZA",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q4085"
+},
+{
+"name": "Cabo Corrientes",
+"iso": "MX",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q2932434"
+},
+{
+"name": "Punta Negra",
+"iso": "PE",
+"kind": "beach",
+"rank": 22.0,
+"wd": "Q987098"
+},
+{
+"name": "Bogda Feng",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1037396"
+},
+{
+"name": "Pik Imeni Ismail Samani",
+"iso": "TJ",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q41413"
+},
+{
+"name": "Shah Fuladi",
+"iso": "AF",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q20191405"
+},
+{
+"name": "Kuh-e Jang Qal'eh",
+"iso": "AF",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q20190966"
+},
+{
+"name": "Wutai Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q120314"
+},
+{
+"name": "Gunung Kinabalu",
+"iso": "MY",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q60967"
+},
+{
+"name": "Puncak Jaya",
+"iso": "ID",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1045888"
+},
+{
+"name": "Pico Bolívar",
+"iso": "VE",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q213704"
+},
+{
+"name": "Cerro Champaquí",
+"iso": "AR",
+"kind": "mountain",
+"rank": 22.0,
+"wd": "Q1061148"
+},
+{
+"name": "I. Guadalupe",
+"iso": "MX",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q853909"
+},
+{
+"name": "Manus",
+"iso": "PG",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q602106"
+},
+{
+"name": "Malaita",
+"iso": "SB",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q641568"
+},
+{
+"name": "Choiseul",
+"iso": "SB",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q867864"
+},
+{
+"name": "Éfaté",
+"iso": "VU",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q266594"
+},
+{
+"name": "Tanna",
+"iso": "VU",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q378281"
+},
+{
+"name": "Pohnpei",
+"iso": "FM",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q319836"
+},
+{
+"name": "Kadavu",
+"iso": "FJ",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1048944"
+},
+{
+"name": "Tongatapu",
+"iso": "TO",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q620452"
+},
+{
+"name": "Ilha de Marajó",
+"iso": "BR",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q193264"
+},
+{
+"name": "Cheju I.",
+"iso": "KR",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q27296123"
+},
+{
+"name": "Biak",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q855314"
+},
+{
+"name": "Yos Sudarso I.",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q329452"
+},
+{
+"name": "Buru",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q271030"
+},
+{
+"name": "Taliabu",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q27868248"
+},
+{
+"name": "Morotai",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q19146"
+},
+{
+"name": "Alor",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1130641"
+},
+{
+"name": "Wetar",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q615657"
+},
+{
+"name": "Flores",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q148440"
+},
+{
+"name": "Sumba",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q206368"
+},
+{
+"name": "Sumbawa",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q186367"
+},
+{
+"name": "Madura I.",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q208134"
+},
+{
+"name": "Bangka",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q188428"
+},
+{
+"name": "Natuna Basar",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q267725"
+},
+{
+"name": "Enggano",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1342338"
+},
+{
+"name": "South Pagai",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1578047"
+},
+{
+"name": "Siberut",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q826041"
+},
+{
+"name": "Nias",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q505707"
+},
+{
+"name": "Simeulue",
+"iso": "ID",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q3809449"
+},
+{
+"name": "São Tomé",
+"iso": "ST",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q233124"
+},
+{
+"name": "Zanzibar I.",
+"iso": "TZ",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q706541"
+},
+{
+"name": "Socotra",
+"iso": "YE",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q82859"
+},
+{
+"name": "Bioko",
+"iso": "GQ",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q205022"
+},
+{
+"name": "Grand Bahama",
+"iso": "BS",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q866345"
+},
+{
+"name": "Skeleton Coast",
+"iso": "NA",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q1135237"
+},
+{
+"name": "Marrah Mts.",
+"iso": "SD",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q886772"
+},
+{
+"name": "Ahmar Mts.",
+"iso": "ET",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q2895205"
+},
+{
+"name": "Al Jabal al Akhdar",
+"iso": "LY",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q310342"
+},
+{
+"name": "Er Rif",
+"iso": "MA",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q275491"
+},
+{
+"name": "Owen Stanley Ra.",
+"iso": "PG",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q633771"
+},
+{
+"name": "Barisan Mountains",
+"iso": "ID",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q649051"
+},
+{
+"name": "Central Bruhui Range",
+"iso": "PK",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q11948856"
+},
+{
+"name": "Kirthar Ra.",
+"iso": "PK",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q2140102"
+},
+{
+"name": "Taurus Mts.",
+"iso": "TR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q172556"
+},
+{
+"name": "Serra da Ibiapaba",
+"iso": "BR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q7455221"
+},
+{
+"name": "S. do Cachimbo",
+"iso": "BR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q5761832"
+},
+{
+"name": "Serra do Espinhaço",
+"iso": "BR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q22024985"
+},
+{
+"name": "Península de Taitao",
+"iso": "CL",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q1521286"
+},
+{
+"name": "Absheron Pen.",
+"iso": "AZ",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q336969"
+},
+{
+"name": "Noto Pen.",
+"iso": "JP",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q691151"
+},
+{
+"name": "Pen. de Azuero",
+"iso": "PA",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q794263"
+},
+{
+"name": "Tagant",
+"iso": "MR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q843903"
+},
+{
+"name": "Plat. du Tademaït",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q3513709"
+},
+{
+"name": "Chota Nägpur Plateau",
+"iso": "IN",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q1881042"
+},
+{
+"name": "Chapada do Araripe",
+"iso": "BR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q5072889"
+},
+{
+"name": "Planalto da Borborema",
+"iso": "BR",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q2740752"
+},
+{
+"name": "‘Erg Iguidi",
+"iso": "DZ",
+"kind": "desert",
+"rank": 20.0,
+"wd": "Q3056158"
+},
+{
+"name": "Rigestan",
+"iso": "AF",
+"kind": "desert",
+"rank": 20.0,
+"wd": "Q2088454"
+},
+{
+"name": "Kavir Desert",
+"iso": "IR",
+"kind": "desert",
+"rank": 20.0,
+"wd": "Q272514"
+},
+{
+"name": "An Nafud Desert",
+"iso": "SA",
+"kind": "desert",
+"rank": 20.0,
+"wd": "Q749205"
+},
+{
+"name": "Gold Coast",
+"iso": "GH",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q24696629"
+},
+{
+"name": "Santa Cruz Islands",
+"iso": "SB",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q148839"
+},
+{
+"name": "Phoenix Islands",
+"iso": "KI",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q271674"
+},
+{
+"name": "Vanuatu",
+"iso": "VU",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q686"
+},
+{
+"name": "Tuvalu",
+"iso": "TV",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q672"
+},
+{
+"name": "Archipiélago De Colón",
+"iso": "EC",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q38095"
+},
+{
+"name": "Tanimbar Islands",
+"iso": "ID",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q913624"
+},
+{
+"name": "Sangihe Islands",
+"iso": "ID",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q14630786"
+},
+{
+"name": "Calamian Group",
+"iso": "PH",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q1026221"
+},
+{
+"name": "Babuyan Is.",
+"iso": "PH",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q1980628"
+},
+{
+"name": "Oki Is.",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q483146"
+},
+{
+"name": "Maldive Islands",
+"iso": "MV",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q17044696"
+},
+{
+"name": "Laccadive Islands",
+"iso": "IN",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q1266371"
+},
+{
+"name": "Is. Revillagigedo",
+"iso": "MX",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q849318"
+},
+{
+"name": "Talaud Is.",
+"iso": "ID",
+"kind": "group of islands",
+"rank": 20.0,
+"wd": "Q15844"
+},
+{
+"name": "Eğirdir",
+"iso": "TR",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q1334148"
+},
+{
+"name": "Lac Alaotra",
+"iso": "MG",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q575679"
+},
+{
+"name": "Lago de Valencia",
+"iso": "VE",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q1469728"
+},
+{
+"name": "Laguna Iberá",
+"iso": "AR",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q21828387"
+},
+{
+"name": "Laguna Huaitunas",
+"iso": "BO",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q21801008"
+},
+{
+"name": "Lago Musters",
+"iso": "AR",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q3215078"
+},
+{
+"name": "Lago Cardiel",
+"iso": "AR",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2439795"
+},
+{
+"name": "Lago Rupanco",
+"iso": "CL",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q1800404"
+},
+{
+"name": "Lake Cheshi",
+"iso": "ZM",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q651162"
+},
+{
+"name": "Ebinur Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q31845317"
+},
+{
+"name": "Lac Upemba",
+"iso": "CD",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q1051621"
+},
+{
+"name": "Marqakol",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q1299817"
+},
+{
+"name": "Achit Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q968728"
+},
+{
+"name": "Luoma Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q6704603"
+},
+{
+"name": "Wuchang Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q11124334"
+},
+{
+"name": "Dalai Nur",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q675467"
+},
+{
+"name": "Lake Taal",
+"iso": "PH",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q537695"
+},
+{
+"name": "Telmen Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2570858"
+},
+{
+"name": "Sangiyn Dalay Nuur",
+"iso": "MN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2721984"
+},
+{
+"name": "Aqqikkol Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q16936775"
+},
+{
+"name": "Gas Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q28794395"
+},
+{
+"name": "Huiten Nur",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q10906051"
+},
+{
+"name": "Lumajangdong Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q6703023"
+},
+{
+"name": "Gozha Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q5619693"
+},
+{
+"name": "Gyaring Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q12018576"
+},
+{
+"name": "Ngangzi Co",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q11087306"
+},
+{
+"name": "Alesayqin Ha",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q4701734"
+},
+{
+"name": "Ozero Teke",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2587598"
+},
+{
+"name": "Žalauly Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q10269944"
+},
+{
+"name": "Kerey Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q23014768"
+},
+{
+"name": "Saryqopa Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2982888"
+},
+{
+"name": "Koybaghar Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q3309948"
+},
+{
+"name": "Imantau Kli",
+"iso": "KZ",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q12547114"
+},
+{
+"name": "Songhua Hu",
+"iso": "CN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q837876"
+},
+{
+"name": "Airag Lake",
+"iso": "MN",
+"kind": "lake",
+"rank": 20.0,
+"wd": "Q2426550"
+},
+{
+"name": "Uchiura Bay",
+"iso": "JP",
+"kind": "bay",
+"rank": 20.0,
+"wd": "Q1036267"
+},
+{
+"name": "Hangzhou Bay",
+"iso": "CN",
+"kind": "bay",
+"rank": 20.0,
+"wd": "Q700024"
+},
+{
+"name": "Baia de Maputo",
+"iso": "MZ",
+"kind": "bay",
+"rank": 20.0,
+"wd": "Q1134899"
+},
+{
+"name": "Tabiteuea",
+"iso": "KI",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1059267"
+},
+{
+"name": "Nauru",
+"iso": "NR",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q30151675"
+},
+{
+"name": "Jaluit",
+"iso": "MH",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q27577106"
+},
+{
+"name": "Majuro",
+"iso": "MH",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q27577464"
+},
+{
+"name": "Kanton Island",
+"iso": "KI",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q30895"
+},
+{
+"name": "Malden Island",
+"iso": "KI",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q532590"
+},
+{
+"name": "Funafuti",
+"iso": "TV",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q731947"
+},
+{
+"name": "San Salvador",
+"iso": "BS",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q845540"
+},
+{
+"name": "Grenada",
+"iso": "GD",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q3116419"
+},
+{
+"name": "Barbuda",
+"iso": "AG",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q238752"
+},
+{
+"name": "Antigua",
+"iso": "AG",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q316390"
+},
+{
+"name": "Dominica",
+"iso": "DM",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q4165857"
+},
+{
+"name": "Barbados",
+"iso": "BB",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q30151210"
+},
+{
+"name": "Margarita",
+"iso": "VE",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q334738"
+},
+{
+"name": "Cabo Bojador",
+"iso": "MA",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q185222"
+},
+{
+"name": "Cape Comorin",
+"iso": "IN",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q946721"
+},
+{
+"name": "Dondra Head",
+"iso": "LK",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q2426307"
+},
+{
+"name": "Cape Sata",
+"iso": "JP",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q431595"
+},
+{
+"name": "Ra's al Had",
+"iso": "OM",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q1329208"
+},
+{
+"name": "Hachijō-jima",
+"iso": "JP",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q1191120"
+},
+{
+"name": "I. Robinson Crusoe",
+"iso": "CL",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q329422"
+},
+{
+"name": "Cabo Orange",
+"iso": "BR",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q963259"
+},
+{
+"name": "Cabo Delgado",
+"iso": "MZ",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q1728307"
+},
+{
+"name": "Ras Cantin",
+"iso": "MA",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q18214270"
+},
+{
+"name": "Cabo de São Roque",
+"iso": "BR",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q2535130"
+},
+{
+"name": "Cabo de São Tomé",
+"iso": "BR",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q8254538"
+},
+{
+"name": "Cabo San Diego",
+"iso": "AR",
+"kind": "beach",
+"rank": 20.0,
+"wd": "Q5738394"
+},
+{
+"name": "I. de Cozumel",
+"iso": "MX",
+"kind": "island",
+"rank": 20.0,
+"wd": "Q20119933"
+},
+{
+"name": "Jebel Toubkal",
+"iso": "MA",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q503433"
+},
+{
+"name": "Thabana Ntlenyana",
+"iso": "LS",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q733132"
+},
+{
+"name": "Mount Batu",
+"iso": "ET",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q247952"
+},
+{
+"name": "Argun",
+"iso": "ET",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q24032213"
+},
+{
+"name": "Kinyeti",
+"iso": "SS",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q948298"
+},
+{
+"name": "Ras Dejen",
+"iso": "ET",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q275435"
+},
+{
+"name": "Lesatima",
+"iso": "KE",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q6923490"
+},
+{
+"name": "Otgon Tenger",
+"iso": "MN",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q1572208"
+},
+{
+"name": "Nanda Devi",
+"iso": "IN",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q26794321"
+},
+{
+"name": "Daba Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q29613993"
+},
+{
+"name": "Mazong Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 20.0,
+"wd": "Q6798636"
+},
+{
+"name": "Andros",
+"iso": "BS",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q514070"
+},
+{
+"name": "Tarawa",
+"iso": "KI",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q2486"
+},
+{
+"name": "Banaba",
+"iso": "KI",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q271901"
+},
+{
+"name": "Starbuck",
+"iso": "KI",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q911028"
+},
+{
+"name": "Butaritari",
+"iso": "KI",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q867325"
+},
+{
+"name": "Mussau",
+"iso": "PG",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1589522"
+},
+{
+"name": "Karkar",
+"iso": "PG",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q720720"
+},
+{
+"name": "Nendö",
+"iso": "SB",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1267157"
+},
+{
+"name": "Rennell",
+"iso": "SB",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q59580"
+},
+{
+"name": "Ambrym",
+"iso": "VU",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q459948"
+},
+{
+"name": "Erromango",
+"iso": "VU",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q859646"
+},
+{
+"name": "Vanua Lava",
+"iso": "VU",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1509208"
+},
+{
+"name": "Phuket I.",
+"iso": "TH",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1777775"
+},
+{
+"name": "Isla Wellington",
+"iso": "CL",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1048284"
+},
+{
+"name": "Santiago",
+"iso": "CV",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q108448"
+},
+{
+"name": "Grande Comore",
+"iso": "KM",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q244978"
+},
+{
+"name": "Mauritius",
+"iso": "MU",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q2656389"
+},
+{
+"name": "Moyen Atlas",
+"iso": "MA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1433137"
+},
+{
+"name": "Pen. de Osa",
+"iso": "CR",
+"kind": "beach",
+"rank": 18.0,
+"wd": "Q2333457"
+},
+{
+"name": "Pen. de Nicoya",
+"iso": "CR",
+"kind": "beach",
+"rank": 18.0,
+"wd": "Q1415043"
+},
+{
+"name": "Etosha Pan",
+"iso": "NA",
+"kind": "desert",
+"rank": 18.0,
+"wd": "Q280231"
+},
+{
+"name": "Al Harüj al Aswad",
+"iso": "LY",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1067917"
+},
+{
+"name": "Khomas Highland",
+"iso": "NA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1740661"
+},
+{
+"name": "Jos Plateau",
+"iso": "NG",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q811142"
+},
+{
+"name": "Arquipélago dos Bijagós",
+"iso": "GW",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q664687"
+},
+{
+"name": "Islas Juan Fernandez",
+"iso": "CL",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q156325"
+},
+{
+"name": "Truk",
+"iso": "FM",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q3593555"
+},
+{
+"name": "Yap Is.",
+"iso": "FM",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q2599598"
+},
+{
+"name": "New Georgia Is.",
+"iso": "SB",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q1044754"
+},
+{
+"name": "Louisiade Archipelago",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q1127200"
+},
+{
+"name": "D’Entrecasteaux Islands",
+"iso": "PG",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q855297"
+},
+{
+"name": "Prince Edward Islands",
+"iso": "ZA",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q46623"
+},
+{
+"name": "Ösumi Is.",
+"iso": "JP",
+"kind": "group of islands",
+"rank": 18.0,
+"wd": "Q386104"
+},
+{
+"name": "Garabogaz Bay",
+"iso": "TM",
+"kind": "bay",
+"rank": 18.0,
+"wd": "Q239379"
+},
+{
+"name": "Lago de Maracaibo",
+"iso": "VE",
+"kind": "bay",
+"rank": 18.0,
+"wd": "Q182137"
+},
+{
+"name": "Isla Socorro",
+"iso": "MX",
+"kind": "island",
+"rank": 18.0,
+"wd": "Q1361324"
+},
+{
+"name": "Jabal Marrah",
+"iso": "SD",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q886772"
+},
+{
+"name": "Jebel Tidirhine",
+"iso": "MA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2383371"
+},
+{
+"name": "Lalla Khedidja",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q3216533"
+},
+{
+"name": "Seweweekspoort Peak",
+"iso": "ZA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q3642884"
+},
+{
+"name": "Pico de São Tomé",
+"iso": "ST",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1471391"
+},
+{
+"name": "Inyangani",
+"iso": "ZW",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q152294"
+},
+{
+"name": "Monte Binga",
+"iso": "MZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1353678"
+},
+{
+"name": "Mont Bagzane",
+"iso": "NE",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q15120698"
+},
+{
+"name": "Tahat",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q822326"
+},
+{
+"name": "Garet el Djenoun",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q23814924"
+},
+{
+"name": "Djebel Chelia",
+"iso": "DZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q4115846"
+},
+{
+"name": "Mount Ramlo",
+"iso": "ER",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q23939923"
+},
+{
+"name": "Mount Oku",
+"iso": "CM",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q3322001"
+},
+{
+"name": "Brandberg",
+"iso": "NA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q897834"
+},
+{
+"name": "Kompasberg",
+"iso": "ZA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q3643513"
+},
+{
+"name": "Serra Namúli",
+"iso": "MZ",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1516857"
+},
+{
+"name": "Daiyun Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q11075233"
+},
+{
+"name": "Sorak-san",
+"iso": "KR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q482644"
+},
+{
+"name": "Chiri-san",
+"iso": "KR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q27288676"
+},
+{
+"name": "Jiuling Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q6203420"
+},
+{
+"name": "Hongtu Zhang",
+"iso": "CN",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q28946068"
+},
+{
+"name": "Gunung Tahan",
+"iso": "MY",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q187315"
+},
+{
+"name": "Khao Luang",
+"iso": "TH",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1542964"
+},
+{
+"name": "Pidurutalagala",
+"iso": "LK",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1146327"
+},
+{
+"name": "Unzen-dake",
+"iso": "JP",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q620860"
+},
+{
+"name": "Yonaha-dake",
+"iso": "JP",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q4521100"
+},
+{
+"name": "Fuji",
+"iso": "JP",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q39231"
+},
+{
+"name": "Asahi-dake",
+"iso": "JP",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2271725"
+},
+{
+"name": "Jabal Shams",
+"iso": "OM",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1261915"
+},
+{
+"name": "Kuh-e Hezar",
+"iso": "IR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q5687603"
+},
+{
+"name": "Kuh-e Nay Band",
+"iso": "IR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q26975903"
+},
+{
+"name": "Jabal an-Nabi Shu’aib",
+"iso": "YE",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1261935"
+},
+{
+"name": "Jabal Sawdā",
+"iso": "SA",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1261892"
+},
+{
+"name": "Nyainqentanglha Feng",
+"iso": "CN",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1109058"
+},
+{
+"name": "Volcán de Colima",
+"iso": "MX",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q825347"
+},
+{
+"name": "Cerro Nube Flan",
+"iso": "MX",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2946767"
+},
+{
+"name": "Cerro Grande",
+"iso": "MX",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q27785012"
+},
+{
+"name": "Volcán Domuyo",
+"iso": "AR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q312770"
+},
+{
+"name": "Volcaán Villarrica",
+"iso": "CL",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1048225"
+},
+{
+"name": "Cerro Tres Picos",
+"iso": "AR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q8344261"
+},
+{
+"name": "Cerro San Valentín",
+"iso": "CL",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2092228"
+},
+{
+"name": "Monte Fitz Roy",
+"iso": "AR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q215138"
+},
+{
+"name": "Torres del Paine",
+"iso": "CL",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q930366"
+},
+{
+"name": "Nevado del Ruiz",
+"iso": "CO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q233351"
+},
+{
+"name": "Julianatop",
+"iso": "SR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1549215"
+},
+{
+"name": "Pico da Bandeira",
+"iso": "BR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q589546"
+},
+{
+"name": "Volcán Wolf",
+"iso": "EC",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1376373"
+},
+{
+"name": "Pic Boby",
+"iso": "MG",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2224845"
+},
+{
+"name": "Bulu Rantekombola",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1555073"
+},
+{
+"name": "Bukit Raya",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q24847854"
+},
+{
+"name": "Gunung Tambora",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q168714"
+},
+{
+"name": "Gunung Semeru",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q24843788"
+},
+{
+"name": "Gunung Merapi",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q24872503"
+},
+{
+"name": "Gunung Ciremay",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q507179"
+},
+{
+"name": "Abongabong",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q24821596"
+},
+{
+"name": "Gunung Kerinci",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q827728"
+},
+{
+"name": "Mount Pinatubo",
+"iso": "PH",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1451"
+},
+{
+"name": "Mount Wilhelm",
+"iso": "PG",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q277441"
+},
+{
+"name": "Gunung Umsini",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q19744727"
+},
+{
+"name": "Gunung Binaiya",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q863497"
+},
+{
+"name": "Buku Sulat",
+"iso": "ID",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q24841936"
+},
+{
+"name": "Pico Duarte",
+"iso": "DO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q783742"
+},
+{
+"name": "Pico Turquino",
+"iso": "CU",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q1145743"
+},
+{
+"name": "Blue Mountain Peak",
+"iso": "JM",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q885798"
+},
+{
+"name": "Pico do Jabre",
+"iso": "BR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q2154955"
+},
+{
+"name": "Pico Serra Branca",
+"iso": "BR",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q22027674"
+},
+{
+"name": "Nevado Illimani",
+"iso": "BO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q148521"
+},
+{
+"name": "Nevado Sajama",
+"iso": "BO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q272593"
+},
+{
+"name": "Aucanquilcha",
+"iso": "CL",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q758574"
+},
+{
+"name": "Serrania de Santiago",
+"iso": "BO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q21792454"
+},
+{
+"name": "Nevado Auzangate",
+"iso": "PE",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q777794"
+},
+{
+"name": "Nevado Coropuna",
+"iso": "PE",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q946035"
+},
+{
+"name": "Nevado Huascarán",
+"iso": "PE",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q200935"
+},
+{
+"name": "Volcán Galeras",
+"iso": "CO",
+"kind": "mountain",
+"rank": 18.0,
+"wd": "Q235062"
+},
+{
+"name": "Pentecost",
+"iso": "VU",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q960808"
+},
+{
+"name": "Anatom",
+"iso": "VU",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q528884"
+},
+{
+"name": "Gaua",
+"iso": "VU",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q583383"
+},
+{
+"name": "Vanikolo",
+"iso": "SB",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q1536424"
+},
+{
+"name": "Pemba I.",
+"iso": "TZ",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q208664"
+},
+{
+"name": "Mahé I.",
+"iso": "SC",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q219642"
+},
+{
+"name": "Anjouan",
+"iso": "KM",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q231324"
+},
+{
+"name": "Mafia I.",
+"iso": "TZ",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q713391"
+},
+{
+"name": "Fogo",
+"iso": "CV",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q426555"
+},
+{
+"name": "São Nicolau",
+"iso": "CV",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q492509"
+},
+{
+"name": "Santo Antão",
+"iso": "CV",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q112232"
+},
+{
+"name": "Sal",
+"iso": "CV",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q111989"
+},
+{
+"name": "Boa Vista",
+"iso": "CV",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q110440"
+},
+{
+"name": "Dahlak Arch.",
+"iso": "ER",
+"kind": "group of islands",
+"rank": 16.0,
+"wd": "Q639648"
+},
+{
+"name": "Baía de São Marcos",
+"iso": "BR",
+"kind": "bay",
+"rank": 16.0,
+"wd": "Q2060432"
+},
+{
+"name": "Antongila Bay",
+"iso": "MG",
+"kind": "bay",
+"rank": 16.0,
+"wd": "Q803725"
+},
+{
+"name": "Kosrae",
+"iso": "FM",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q459848"
+},
+{
+"name": "Nikumaroro",
+"iso": "KI",
+"kind": "island",
+"rank": 16.0,
+"wd": "Q1050891"
+},
+{
+"name": "Hunsberge",
+"iso": "NA",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q15056776"
+},
+{
+"name": "Mont Agou",
+"iso": "TG",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1753509"
+},
+{
+"name": "Mount Dimlang",
+"iso": "NG",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q8540195"
+},
+{
+"name": "Loma Mansa",
+"iso": "SL",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q769525"
+},
+{
+"name": "Kennedy Peak",
+"iso": "MM",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6389671"
+},
+{
+"name": "Loi Leng",
+"iso": "MM",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6668076"
+},
+{
+"name": "Myinmoletkat Taung",
+"iso": "MM",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6947477"
+},
+{
+"name": "Phnom Aural",
+"iso": "KH",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q539772"
+},
+{
+"name": "Ngoc Linh",
+"iso": "VN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q7022474"
+},
+{
+"name": "Kangju Kangri",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q19459387"
+},
+{
+"name": "Nun",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1537198"
+},
+{
+"name": "Mount Victoria",
+"iso": "MM",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q2666968"
+},
+{
+"name": "Munkh Khairkhan",
+"iso": "MN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6950349"
+},
+{
+"name": "Huanggangliang",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q29620877"
+},
+{
+"name": "Fenghuang Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q28794387"
+},
+{
+"name": "Hua Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q112568"
+},
+{
+"name": "Helan Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q13770"
+},
+{
+"name": "Wuzhi Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q693429"
+},
+{
+"name": "Anai Mudi",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q485550"
+},
+{
+"name": "Mahendra Giri",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q26783773"
+},
+{
+"name": "Salher",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q7404420"
+},
+{
+"name": "Kodachadri",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3595688"
+},
+{
+"name": "Guru Sikhar",
+"iso": "IN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3533921"
+},
+{
+"name": "Huanggang Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q29620880"
+},
+{
+"name": "Pik Talghar",
+"iso": "KZ",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q608494"
+},
+{
+"name": "Batura Mustagh I",
+"iso": "PK",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q811064"
+},
+{
+"name": "Ak Tag",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q28794266"
+},
+{
+"name": "Liushi Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6654097"
+},
+{
+"name": "Namcha Barwa",
+"iso": "CN",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1050238"
+},
+{
+"name": "Tate-yama",
+"iso": "JP",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q2977103"
+},
+{
+"name": "Iwate-san",
+"iso": "JP",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q713836"
+},
+{
+"name": "Kuh-e Taftan",
+"iso": "IR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q524954"
+},
+{
+"name": "Ras Koh",
+"iso": "PK",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q7294662"
+},
+{
+"name": "Uludağ Tepe",
+"iso": "TR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q925688"
+},
+{
+"name": "Qurnat as Sawdā",
+"iso": "LB",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q311330"
+},
+{
+"name": "Demirkazik",
+"iso": "TR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3022142"
+},
+{
+"name": "Kackar Dagi",
+"iso": "TR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1641126"
+},
+{
+"name": "Picacho del Diablo",
+"iso": "MX",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3817471"
+},
+{
+"name": "Cerro Mohinora",
+"iso": "MX",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q27783532"
+},
+{
+"name": "Cerro Picacho la Laguna",
+"iso": "MX",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q27782811"
+},
+{
+"name": "Morro da Boa Vista",
+"iso": "BR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q6914192"
+},
+{
+"name": "Pico Paraná",
+"iso": "BR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3044581"
+},
+{
+"name": "Serra do Barbado",
+"iso": "BR",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q22048129"
+},
+{
+"name": "Pico Cristóbal Colón",
+"iso": "CO",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q578862"
+},
+{
+"name": "Tomanivi",
+"iso": "FJ",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1513944"
+},
+{
+"name": "Volcán Tajumulco",
+"iso": "GT",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q818467"
+},
+{
+"name": "Mount Mantalingajan",
+"iso": "PH",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1950593"
+},
+{
+"name": "Fuyul Sojol",
+"iso": "ID",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q25018639"
+},
+{
+"name": "Takuan",
+"iso": "PG",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q3117703"
+},
+{
+"name": "Mount Popomanaseu",
+"iso": "SB",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q760819"
+},
+{
+"name": "Mount Tabwemasana",
+"iso": "VU",
+"kind": "mountain",
+"rank": 16.0,
+"wd": "Q1542459"
+},
+{
+"name": "Bay Inútil",
+"iso": "CL",
+"kind": "bay",
+"rank": 14.0,
+"wd": "Q750763"
+},
+{
+"name": "Tayabas Bay",
+"iso": "PH",
+"kind": "bay",
+"rank": 14.0,
+"wd": "Q999060"
+},
+{
+"name": "Soira",
+"iso": "ER",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1753730"
+},
+{
+"name": "Sapitwa Peak",
+"iso": "MW",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q3044073"
+},
+{
+"name": "Pico de Santa Isabel",
+"iso": "GQ",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1518286"
+},
+{
+"name": "Pic Bette",
+"iso": "LY",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q860146"
+},
+{
+"name": "Mtorwi",
+"iso": "TZ",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1951561"
+},
+{
+"name": "Mount Wuteve",
+"iso": "LR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1950836"
+},
+{
+"name": "Mount Afadjoto",
+"iso": "GH",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q635179"
+},
+{
+"name": "Mont Nabeba",
+"iso": "CG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q3113296"
+},
+{
+"name": "Mont Mohi",
+"iso": "CD",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q3321953"
+},
+{
+"name": "Mont Heha",
+"iso": "BI",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1649074"
+},
+{
+"name": "Mont Cameroun",
+"iso": "CM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q190562"
+},
+{
+"name": "Mont Bengoué",
+"iso": "GA",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q3210770"
+},
+{
+"name": "Monalanong Hill",
+"iso": "BW",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q6897936"
+},
+{
+"name": "Jebel Lekst",
+"iso": "MA",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27515019"
+},
+{
+"name": "Jebel Chambi",
+"iso": "TN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1232136"
+},
+{
+"name": "Jabal Oda",
+"iso": "SD",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q29976941"
+},
+{
+"name": "Hombori Tondo",
+"iso": "ML",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1454300"
+},
+{
+"name": "Gugu",
+"iso": "ET",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q24028774"
+},
+{
+"name": "Gebel Katherna",
+"iso": "EG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1140642"
+},
+{
+"name": "Amba Farit",
+"iso": "ET",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q24026551"
+},
+{
+"name": "Adrar Bou Nasser",
+"iso": "MA",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27519827"
+},
+{
+"name": "Zard Kuh",
+"iso": "IR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q147826"
+},
+{
+"name": "Tirich Mir",
+"iso": "PK",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q207132"
+},
+{
+"name": "Tianzhu Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q837965"
+},
+{
+"name": "Shahi Kangri",
+"iso": "IN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q2102394"
+},
+{
+"name": "Saramati",
+"iso": "MM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q8536271"
+},
+{
+"name": "Purog Kangri",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q2118899"
+},
+{
+"name": "Pik Karakol",
+"iso": "KG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q21519918"
+},
+{
+"name": "Phou Bia",
+"iso": "LA",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q239485"
+},
+{
+"name": "Nanga Parbat",
+"iso": "PK",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q130736"
+},
+{
+"name": "Mount Ararat",
+"iso": "TR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q72303"
+},
+{
+"name": "Maotou Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q28818890"
+},
+{
+"name": "Lunpo Gangri",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q8536063"
+},
+{
+"name": "Kuju-san",
+"iso": "JP",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q8540007"
+},
+{
+"name": "Kuh-e Garin",
+"iso": "IR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q26914610"
+},
+{
+"name": "Kuh-e Fareghan",
+"iso": "IR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q26875277"
+},
+{
+"name": "Kuh-e Dinar",
+"iso": "IR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q3143042"
+},
+{
+"name": "Kabbal Durga",
+"iso": "IN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q11929547"
+},
+{
+"name": "Jabal Ramm",
+"iso": "JO",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q541800"
+},
+{
+"name": "Jabal al Lawz",
+"iso": "SA",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q4115817"
+},
+{
+"name": "Jabal ad Dukhan",
+"iso": "BH",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1032812"
+},
+{
+"name": "Ishizuchi-san",
+"iso": "JP",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q2744214"
+},
+{
+"name": "Hkakabo Razi",
+"iso": "MM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q870063"
+},
+{
+"name": "Halla-san",
+"iso": "KR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q494645"
+},
+{
+"name": "Gyala Peri",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1322521"
+},
+{
+"name": "Gora Arlan",
+"iso": "TM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q777434"
+},
+{
+"name": "Doda Betta",
+"iso": "IN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q336749"
+},
+{
+"name": "Daxue Shan",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1179020"
+},
+{
+"name": "Bairiga",
+"iso": "CN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q4848635"
+},
+{
+"name": "Aragats Lerr",
+"iso": "AM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q203568"
+},
+{
+"name": "Cerro Viejo",
+"iso": "MX",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27779096"
+},
+{
+"name": "Cerro San Rafael",
+"iso": "MX",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27822359"
+},
+{
+"name": "Cerro Gordo",
+"iso": "MX",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27855886"
+},
+{
+"name": "Cerro El Jabaln",
+"iso": "MX",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q27784509"
+},
+{
+"name": "Doyle's Delight",
+"iso": "BZ",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q47490"
+},
+{
+"name": "Cerro Las Minas",
+"iso": "HN",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1055875"
+},
+{
+"name": "Maromokotro",
+"iso": "MG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1147144"
+},
+{
+"name": "Petite Rivière Noire Peak",
+"iso": "MU",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1760978"
+},
+{
+"name": "Morne Seychellois",
+"iso": "SC",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1579060"
+},
+{
+"name": "Tata Mailau",
+"iso": "TL",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1539961"
+},
+{
+"name": "Mount Halcon",
+"iso": "PH",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1570683"
+},
+{
+"name": "Gunung Rinjani",
+"iso": "ID",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q847323"
+},
+{
+"name": "Bukit Pagon",
+"iso": "MY",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1003282"
+},
+{
+"name": "Mount Balbi",
+"iso": "PG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1298202"
+},
+{
+"name": "Mount Ngerchelchauus",
+"iso": "PW",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1191219"
+},
+{
+"name": "Mauga Silisili",
+"iso": "WS",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1147814"
+},
+{
+"name": "Pic la Selle",
+"iso": "HT",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1971319"
+},
+{
+"name": "Mount Obama",
+"iso": "AG",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1718336"
+},
+{
+"name": "Mount Hillaby",
+"iso": "BB",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1854502"
+},
+{
+"name": "Mount Gimie",
+"iso": "LC",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1811114"
+},
+{
+"name": "Mount Alvernia",
+"iso": "BS",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q746274"
+},
+{
+"name": "Morne Diablotins",
+"iso": "DM",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1638549"
+},
+{
+"name": "La Soufrière",
+"iso": "VC",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q26544"
+},
+{
+"name": "Aripo Peak",
+"iso": "TT",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1056103"
+},
+{
+"name": "Ritacuba Blanco",
+"iso": "CO",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q2648857"
+},
+{
+"name": "Pico Naiguatá",
+"iso": "VE",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q7191016"
+},
+{
+"name": "Pico da Pedra da Mina",
+"iso": "BR",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q2328821"
+},
+{
+"name": "Cerro Tres Kandú",
+"iso": "PY",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1055965"
+},
+{
+"name": "Cerro San Miguel",
+"iso": "BO",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q5403409"
+},
+{
+"name": "Cerro Marahuaca",
+"iso": "VE",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q286476"
+},
+{
+"name": "Cerro Maine Hanari",
+"iso": "CO",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q23685928"
+},
+{
+"name": "Cerro Darwin",
+"iso": "CL",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1815821"
+},
+{
+"name": "Cerro Catedral",
+"iso": "UY",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q1055837"
+},
+{
+"name": "Cerro Cantillana",
+"iso": "CL",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q23651555"
+},
+{
+"name": "Alto de Buey",
+"iso": "CO",
+"kind": "mountain",
+"rank": 12.0,
+"wd": "Q23696492"
+}
+]

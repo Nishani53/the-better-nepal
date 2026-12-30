@@ -119,7 +119,9 @@ class Automatic(unittest.TestCase):
         def get(url, params=None, **k):
             r = mock.Mock(status_code=200)
             if url == auto.WIKI:
-                r.json.return_value = {"query": {"pages": {"1": {"extract": facts, "description": "lake", "fullurl": "https://en.wikipedia.org/wiki/Blue_Lake"}}}}
+                r.json.return_value = {"query": {"pages": {"1": {"title": "Blue Lake (Peru)", "extract": facts, "description": "lake", "fullurl": "https://en.wikipedia.org/wiki/Blue_Lake", "pageimage": "Blue_Lake_Peru.jpg"}}}}
+            elif "wikidata" in url:
+                r.json.return_value = {"entities": {"Q1": {"sitelinks": {"enwiki": {"title": "Blue Lake (Peru)"}}}}}
             elif url == robot.COMMONS:
                 info = {"mime": "image/jpeg", "width": 3000, "height": 2000, "url": "http://i", "thumburl": "http://i", "descriptionurl": "https://c/x", "extmetadata": {"Artist": {"value": "Ana"}, "LicenseShortName": {"value": "CC BY 4.0"}}}
                 r.json.return_value = {"query": {"pages": {"1": {"title": "File:Blue Lake Peru.jpg", "index": 1, "imageinfo": [info]}}}}
@@ -132,9 +134,9 @@ class Automatic(unittest.TestCase):
             return r
         g = mock.Mock(status_code=200)
         g.json.return_value = {"candidates": [{"content": {"parts": [{"text": json.dumps(answer)}]}}]}
-        with mock.patch.object(robot.requests, "get", get), mock.patch.object(robot.requests, "post", return_value=g), mock.patch.object(auto.time, "sleep"), \
+        with mock.patch.object(robot.requests, "get", get), mock.patch.object(robot.requests, "post", return_value=g), mock.patch.object(auto.time, "sleep"), mock.patch.object(robot, "PACE", 0), \
                 mock.patch.dict(os.environ, {"GEMINI_API_KEY": key}):
-            return auto.build({"id": "Q1", "kind": "lake", "iso": "PE", "links": 20, "article": "Blue Lake (Peru)", "image": "File:Blue Lake Peru.jpg"}, random.Random(1))
+            return auto.build({"id": "Q1", "wd": "Q1", "name": "Blue L.", "kind": "lake", "iso": "PE", "links": 20, "article": ""}, random.Random(1))
 
     GOOD = {"fit": True, "photo": 1, "x": 40, "y": 60, "hook": "Flamingos love this blue water", "text": "This lake lies 4,100 metres above the sea.", "question": "Would you swim here?"}
 
@@ -156,6 +158,24 @@ class Automatic(unittest.TestCase):
         self.assertIsInstance(self.world(self.GOOD, facts=FACTS + " A battle took place here in 1880."), str)
         self.assertIsInstance(self.world({**self.GOOD, "fit": False}), str)
         self.assertIsInstance(self.world({**self.GOOD, "photo": 0}), str)
+
+    def test_the_shipped_list(self):
+        found = auto.places(datetime(2027, 1, 1, tzinfo=timezone.utc))
+        self.assertGreater(len(found), 1400)
+        self.assertEqual(len({x["id"] for x in found}), len(found))
+        lands = robot.load("countries.json", {})
+        self.assertTrue(all(x["iso"] in lands and x["kind"] in auto.PLAIN for x in found))
+        first = auto.order(datetime(2027, 1, 1, tzinfo=timezone.utc), random.Random(1))[:20]
+        self.assertGreater(min(x["links"] for x in first), 50)                # the loveliest ones come first
+
+    def test_it_waits_when_wikimedia_is_busy(self):
+        busy, fine = mock.Mock(status_code=429, headers={"Retry-After": "7"}), mock.Mock(status_code=200, headers={})
+        with mock.patch.object(robot.requests, "get", side_effect=[busy, busy, fine]), mock.patch.object(robot.time, "sleep") as z:
+            self.assertIs(robot.wiki_get("http://x"), fine)
+        self.assertEqual([c.args[0] for c in z.call_args_list if c.args[0] == 8], [8, 8])
+        busy.headers = {"Retry-After": "900"}
+        with mock.patch.object(robot.requests, "get", return_value=busy), mock.patch.object(robot.time, "sleep"), self.assertRaises(robot.Busy):
+            robot.wiki_get("http://x")
 
     def test_every_country_has_a_flag_and_three_clues(self):
         for iso, c in robot.load("countries.json", {}).items():

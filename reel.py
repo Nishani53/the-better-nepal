@@ -174,7 +174,7 @@ def dress(im, k: float):
 def frames_guess(reel, S, P):
     s = S[reel["story"]]
     deep, bright = LOOK[s["topic"]]
-    big = cover(P[s["id"]], s["photo"].get("focus", (.5, .5)))
+    big = cover(P[s["id"]], tuple(s["photo"].get("focus") or credit_of(s).get("focus") or (.5, .5)))
     hidden = [mosaic(robot.ImageEnhance.Color(big).enhance(1.5), b) for b in (118, 82, 54, 34)]
     mark = text_sprite(["?"], font("anton", 330), "#ffd22e", align="m")
     dark, low, night = veil("#05070d", -900, 1700, .45), veil(deep, 760, 1420), veil(deep, -500, 900, .8)
@@ -282,7 +282,7 @@ def frames_three(reel, S, P):
         name = s["number"].upper()
         hf, nf = font("baloo-2-700", 72), fit(d, name, "anton", 330, W - 110)
         box = nf.getbbox(name, anchor="ls")
-        sets.append(dict(up=-box[1], down=box[3], big=cover(P[s["id"]], s["photo"].get("focus", (.5, .5))), veil=veil(deep, 820, 1560),
+        sets.append(dict(up=-box[1], down=box[3], big=cover(P[s["id"]], tuple(s["photo"].get("focus") or credit_of(s).get("focus") or (.5, .5))), veil=veil(deep, 820, 1560),
                          name=text_sprite([name], nf, bright, align="m"), base=30 + nf.size,
                          fact=text_sprite(even(d, s["headline"], hf, W - 170), hf, "white", align="m"),
                          flags=[flag_sprite(c, 130) for c in flags_of(s)],

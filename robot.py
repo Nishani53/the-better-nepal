@@ -26,7 +26,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 ROOT = Path(__file__).resolve().parent
 GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.0")
 COMMONS = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "TheBetterNepal/1.0 (https://github.com/Nishani53/the-better-nepal; nk@nareshkhanal.com.np)"}
+UA = {"User-Agent": "TheBetterNepalBot/1.1 (https://github.com/Nishani53/the-better-nepal; nk@nareshkhanal.com.np) python-requests/2"}
 GAPS = {1: timedelta(hours=19), 2: timedelta(hours=6)}      # shortest time between posts, for one or two a day
 W, H = 1080, 1350
 BLUE = "#14306b"
@@ -46,6 +46,45 @@ def font(name: str, size: int):
     return ImageFont.truetype(str(ROOT / "fonts" / f"{name}.ttf"), size)
 
 
+# ---------- polite requests ----------
+
+LAST = [0.0]
+START = time.monotonic()
+MINUTES = float(os.environ.get("MINUTES", "12"))      # then stop, keep what is done, and go on next time
+PACE = 1.3            # seconds between two requests to Wikimedia: slow and steady is what it asks of robots
+
+
+class Busy(RuntimeError):
+    pass
+
+
+def wiki_get(url: str, params: dict | None = None, timeout: int = 90) -> requests.Response:
+    """One request at a time. When Wikimedia says "slow down", wait as long as it asks, then try again."""
+    for n in range(7):
+        time.sleep(max(0, LAST[0] + PACE - time.monotonic()))
+        try:
+            r = requests.get(url, params=params, headers=UA, timeout=timeout)
+        except requests.RequestException:
+            if n >= 3:
+                raise
+            time.sleep(10)
+            continue
+        finally:
+            LAST[0] = time.monotonic()
+        if r.status_code not in (429, 502, 503, 504):
+            r.raise_for_status()
+            return r
+        try:
+            wait = float(r.headers.get("Retry-After", ""))
+        except (TypeError, ValueError):
+            wait = 15 * (n + 1)
+        print(f"  Wikimedia says {r.status_code}: waiting {min(max(wait, 5), 300):.0f} seconds")
+        if time.monotonic() - START + wait > MINUTES * 60:
+            break
+        time.sleep(min(max(wait, 5), 300) + 1)
+    raise Busy("Wikimedia is busy: the rest waits for the next run")
+
+
 # ---------- photos ----------
 
 def plain(s: str) -> str:
@@ -56,12 +95,17 @@ PRIZED = " incategory:Featured_pictures_on_Wikimedia_Commons|Quality_images|Valu
 
 
 def candidates(query: str, want: int = 6) -> list[dict]:
-    """Free photos for a search. Those that Wikimedia's photographers voted for come first."""
-    out = []
-    for extra in (PRIZED, ""):
-        have = {c["title"] for c in out}
-        out += [c for c in search(query + extra, want) if c["title"] not in have][:want - len(out)]
-    return out
+    """Free photos for a search. Those that Wikimedia's photographers voted for come first.
+    If too few are found, the search is made wider, one word at a time."""
+    out, words = [], query.split()
+    while True:
+        for extra in (PRIZED, ""):
+            if len(out) < want:
+                have = {c["title"] for c in out}
+                out += [c for c in search(" ".join(words) + extra, want) if c["title"] not in have][:want - len(out)]
+        if len(out) >= 4 or len(words) <= 2:
+            return out
+        words.pop()
 
 
 INFO = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 500}
@@ -82,36 +126,26 @@ def accept(p: dict) -> dict | None:
 
 
 def search(query: str, want: int) -> list[dict]:
-    r = requests.get(COMMONS, headers=UA, timeout=60, params={**INFO, "generator": "search", "gsrnamespace": 6, "gsrlimit": 40, "gsrsearch": f"{query} filetype:bitmap"})
-    r.raise_for_status()
+    r = wiki_get(COMMONS, {**INFO, "generator": "search", "gsrnamespace": 6, "gsrlimit": 40, "gsrsearch": f"{query} filetype:bitmap"})
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 999))
     return [c for p in pages if (c := accept(p))][:want]
 
 
 def one(title: str) -> dict | None:
-    r = requests.get(COMMONS, headers=UA, timeout=60, params={**INFO, "titles": title})
-    r.raise_for_status()
+    r = wiki_get(COMMONS, {**INFO, "titles": title})
     return next((accept(p) for p in (r.json().get("query") or {}).get("pages", {}).values()), None)
 
 
 def large(title: str) -> str:
     """The address of a big version of one photo (posters and reels need sharp ones)."""
-    r = requests.get(COMMONS, headers=UA, timeout=60, params={"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
+    r = wiki_get(COMMONS, {"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
                                                               "iiprop": "url", "iiurlwidth": 3840})
-    r.raise_for_status()
     i = next(iter(r.json()["query"]["pages"].values()))["imageinfo"][0]
     return i.get("thumburl") or i["url"]
 
 
 def fetch(url: str) -> Image.Image:
-    for n in range(4):
-        r = requests.get(url, headers=UA, timeout=90)
-        if r.status_code == 429:
-            time.sleep(20 * (n + 1))
-            continue
-        r.raise_for_status()
-        return ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB")
-    raise RuntimeError("Wikimedia is busy; run this again later.")
+    return ImageOps.exif_transpose(Image.open(io.BytesIO(wiki_get(url).content))).convert("RGB")
 
 
 def choice_sheet(pics: list[Image.Image], path: Path) -> None:
@@ -126,16 +160,16 @@ def choice_sheet(pics: list[Image.Image], path: Path) -> None:
     sheet.save(path, quality=80)
 
 
-def prepare() -> int:
+def prepare(limit: int = 999) -> int:
     stories, photos, bad = load("stories.json", []), load("photos.json", {}), 0
     for folder in ("photos", "cards", "choices"):
         (ROOT / folder).mkdir(exist_ok=True)
-    posted = load("posted.json", {})
+    posted, made = load("posted.json", {}), 0
     for n, s in enumerate(stories):
         sid, own = s["id"], next((p for e in ("jpg", "jpeg", "png") if (p := ROOT / "photos" / f"my-{s['id']}.{e}").exists()), None)
         if sid in posted:
             continue
-        have, key = photos.get(sid, {}), f"{s['photo']['search']}#{s.get('pick', 1)}"
+        have, key = photos.get(sid, {}), f"{s['photo']['search']}#{s.get('pick', 'auto')}"
         target = ROOT / "photos" / f"{sid}.jpg"
         try:
             if own:
@@ -143,6 +177,9 @@ def prepare() -> int:
             elif have.get("key") == key and target.exists():
                 photo, credit = Image.open(target).convert("RGB"), have
             else:
+                if made >= limit:
+                    continue
+                made += 1
                 found = candidates(s["photo"]["search"])
                 pick = s.get("pick", 1)
                 if len(found) < pick:
@@ -150,14 +187,21 @@ def prepare() -> int:
                 pics = []
                 for c in found:
                     pics.append(fetch(c["image"]))
-                    time.sleep(1)
                 choice_sheet(pics, ROOT / "choices" / f"{sid}.jpg")
-                photo, credit = fetch(large(found[pick - 1]["title"])), {**found[pick - 1], "key": key}
+                focus = None
+                if "pick" not in s:
+                    import auto
+                    pick, focus = auto.choose(f"{s['photo']['search']}. The poster says: {s['headline']}", s["country"], pics)
+                photo, credit = fetch(large(found[pick - 1]["title"])), {**found[pick - 1], "key": key, **({"focus": focus} if focus else {})}
                 photo.thumbnail((2700, 2700), Image.LANCZOS)
                 photo.save(target, quality=88)
             photos[sid] = credit
             card(s, photo, credit, n).save(ROOT / "cards" / f"{sid}.jpg", quality=92)
             print(f"ready: {sid}  ({credit.get('title', 'own photo')}, {credit.get('license', '')})")
+        except Busy as e:
+            print(f"::warning::{sid}: {e}")
+            bad += 1
+            limit = 0                      # finished ones are still redrawn below, nothing new is downloaded
         except Exception as e:  # noqa: BLE001  (one missing photo must not stop the others)
             bad += 1
             print(f"::warning::{sid}: no card yet. {e}")
@@ -304,7 +348,7 @@ def footer(im, s, credit, bright):
 
 def card(s: dict, photo: Image.Image, credit: dict, n: int = 0) -> Image.Image:
     deep, bright = LOOK[s["topic"]]
-    focus = tuple(s["photo"].get("focus", (.5, .5)))
+    focus = tuple(s["photo"].get("focus") or credit.get("focus") or (.5, .5))
     place = s["topic"] == "place"
     im = Image.new("RGB", (W, H), deep)
     tall = H if place else 960
@@ -320,7 +364,8 @@ def card(s: dict, photo: Image.Image, credit: dict, n: int = 0) -> Image.Image:
         y = H - 178 - (len(lines) - 1) * 66
         for k, ln in enumerate(lines):
             d.text((56, y + k * 66), ln, font=hf, fill="white", anchor="ls")
-        shadow_text(im, (56, y - 82), s["number"].upper(), f, bright, "ls", 26, 190)
+        tail = max(0, f.getbbox(s["number"].upper(), anchor="ls")[3] - 8)        # letters such as Ç hang below the line
+        shadow_text(im, (56, y - 82 - tail), s["number"].upper(), f, bright, "ls", 26, 190)
     else:                                       # good news: one giant number or a few giant words
         shade(im, deep, 560, 930)
         size = 70
@@ -445,7 +490,7 @@ def post(now: datetime | None = None) -> int:
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "status"
     if what == "prepare":
-        sys.exit(prepare())
+        sys.exit(prepare(int(sys.argv[2]) if len(sys.argv) > 2 else 999))
     if what == "post":
         sys.exit(post())
     print(len(ready(load("stories.json", []), load("posted.json", {}))), "good-news and place stories not posted yet")
