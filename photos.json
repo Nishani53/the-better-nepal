@@ -1,11 +1,15 @@
 {
  "pakistan-markhor": {
-  "title": "File:Los Angeles Zoo, male Markhor, Tajikistan (Capra falconeri) DSC 0457 (45482417352).jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Los_Angeles_Zoo%2C_male_Markhor%2C_Tajikistan_%28Capra_falconeri%29_DSC_0457_%2845482417352%29.jpg/500px-Los_Angeles_Zoo%2C_male_Markhor%2C_Tajikistan_%28Capra_falconeri%29_DSC_0457_%2845482417352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Zoo,_male_Markhor,_Tajikistan_(Capra_falconeri)_DSC_0457_(45482417352).jpg",
-  "by": "Bill Abbott",
-  "license": "CC BY-SA 2.0",
-  "key": "Markhor Capra falconeri male#1"
+  "title": "File:Capra pyrenaica victoriae, juvenile -- 2013 -- Laguna Grande, Sierra de Gredos, España.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Capra_pyrenaica_victoriae%2C_juvenile_--_2013_--_Laguna_Grande%2C_Sierra_de_Gredos%2C_Espa%C3%B1a.jpg/500px-Capra_pyrenaica_victoriae%2C_juvenile_--_2013_--_Laguna_Grande%2C_Sierra_de_Gredos%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Capra_pyrenaica_victoriae,_juvenile_--_2013_--_Laguna_Grande,_Sierra_de_Gredos,_Espa%C3%B1a.jpg",
+  "by": "J. Ligero Loarte",
+  "license": "CC BY-SA 3.0",
+  "key": "Capra falconeri#auto",
+  "focus": [
+   0.42,
+   0.42
+  ]
  },
  "brazil-tamarin": {
   "title": "File:Leontopithecus chrysomelas - Wilhelma 01.jpg",
@@ -397,6 +401,18 @@
   "focus": [
    0.51,
    0.42
+  ]
+ },
+ "place-victoria-falls": {
+  "title": "File:Victoria Falls, Zimbabwe 01.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Victoria_Falls%2C_Zimbabwe_01.jpg/500px-Victoria_Falls%2C_Zimbabwe_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_01.jpg",
+  "by": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "key": "Victoria Falls#auto",
+  "focus": [
+   0.51,
+   0.55
   ]
  }
 }
