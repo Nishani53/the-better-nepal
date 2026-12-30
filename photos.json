@@ -8,20 +8,24 @@
   "key": "Markhor Capra falconeri male#1"
  },
  "brazil-tamarin": {
-  "title": "File:Leontopithecus rosalia in São Paulo Zoo.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Leontopithecus_rosalia_in_S%C3%A3o_Paulo_Zoo.jpg/500px-Leontopithecus_rosalia_in_S%C3%A3o_Paulo_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Leontopithecus_rosalia_in_S%C3%A3o_Paulo_Zoo.jpg",
-  "by": "Wilfredo Rodríguez (Wilfredor)",
-  "license": "CC BY-SA 4.0",
-  "key": "Golden lion tamarin Leontopithecus rosalia#1"
+  "title": "File:Leontopithecus chrysomelas - Wilhelma 01.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Leontopithecus_chrysomelas_-_Wilhelma_01.jpg/500px-Leontopithecus_chrysomelas_-_Wilhelma_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Leontopithecus_chrysomelas_-_Wilhelma_01.jpg",
+  "by": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "key": "Golden lion tamarin portrait#auto",
+  "focus": [
+   0.3,
+   0.4
+  ]
  },
  "place-everest": {
-  "title": "File:Cloud inversion viewed from Everest Camp IV (South Col), Mount Everest.jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cloud_inversion_viewed_from_Everest_Camp_IV_%28South_Col%29%2C_Mount_Everest.jpg/500px-Cloud_inversion_viewed_from_Everest_Camp_IV_%28South_Col%29%2C_Mount_Everest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Cloud_inversion_viewed_from_Everest_Camp_IV_(South_Col),_Mount_Everest.jpg",
-  "by": "AngeliSherpa",
+  "title": "File:Aerial View of Peaks of Khumbu, Ngozumpa Glacier and Gokyo Lakes.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aerial_View_of_Peaks_of_Khumbu%2C_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg/500px-Aerial_View_of_Peaks_of_Khumbu%2C_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Peaks_of_Khumbu,_Ngozumpa_Glacier_and_Gokyo_Lakes.jpg",
+  "by": "Megaurab09",
   "license": "CC BY-SA 4.0",
-  "key": "Mount Everest Sagarmatha National Park Nepal#1"
+  "key": "Mount Everest Sagarmatha National Park Nepal#3"
  },
  "place-lencois": {
   "title": "File:Lençóis Maranhenses 2018.jpg",
@@ -56,12 +60,12 @@
   "key": "Saiga tatarica antelope#1"
  },
  "place-machu-picchu": {
-  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 47.JPG",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG/500px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG",
+  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 50.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_50.JPG/500px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_50.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_50.JPG",
   "by": "Diego Delso",
   "license": "CC BY-SA 4.0",
-  "key": "Machu Picchu Peru#1"
+  "key": "Machu Picchu Peru#6"
  },
  "place-tsingy": {
   "title": "File:Tsingy de Bemaraha, Madagascar.jpg",
@@ -72,12 +76,12 @@
   "key": "Tsingy de Bemaraha Madagascar#1"
  },
  "costarica-forest": {
-  "title": "File:Monteverde Cloud Forest (42218386972).jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Monteverde_Cloud_Forest_%2842218386972%29.jpg/500px-Monteverde_Cloud_Forest_%2842218386972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Monteverde_Cloud_Forest_(42218386972).jpg",
-  "by": "Dr. Alexey Yakovlev",
-  "license": "CC BY-SA 2.0",
-  "key": "Costa Rica rainforest Monteverde cloud forest#1"
+  "title": "File:Ziplining through rainforest in San Ramon, Costa Rica.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ziplining_through_rainforest_in_San_Ramon%2C_Costa_Rica.jpg/500px-Ziplining_through_rainforest_in_San_Ramon%2C_Costa_Rica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ziplining_through_rainforest_in_San_Ramon,_Costa_Rica.jpg",
+  "by": "Bigmacthealmanac",
+  "license": "CC BY-SA 4.0",
+  "key": "Costa Rica rainforest Monteverde cloud forest#4"
  },
  "place-ha-long": {
   "title": "File:Halong Bay in Vietnam.jpg",
@@ -88,12 +92,12 @@
   "key": "Ha Long Bay Vietnam#1"
  },
  "oman-oryx": {
-  "title": "File:Arabian oryx (oryx leucoryx).jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Arabian_oryx_%28oryx_leucoryx%29.jpg/500px-Arabian_oryx_%28oryx_leucoryx%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
-  "by": "Charles J. Sharp",
+  "title": "File:ZooZürich - Oryx leucoryx 2.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG/500px-ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:ZooZ%C3%BCrich_-_Oryx_leucoryx_2.JPG",
+  "by": "Albinfo",
   "license": "CC BY-SA 3.0",
-  "key": "Arabian oryx Oryx leucoryx desert#1"
+  "key": "Arabian oryx Oryx leucoryx desert#3"
  },
  "india-trachoma": {
   "title": "File:Kerala backwaters, Houseboats, India.jpg",
@@ -104,12 +108,16 @@
   "key": "Kerala backwaters houseboat#1"
  },
  "bhutan-forest": {
-  "title": "File:Jakar - Autsho, Thrumshing La pass (15223611104).jpg",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jakar_-_Autsho%2C_Thrumshing_La_pass_%2815223611104%29.jpg/500px-Jakar_-_Autsho%2C_Thrumshing_La_pass_%2815223611104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Jakar_-_Autsho,_Thrumshing_La_pass_(15223611104).jpg",
-  "by": "Arian Zwegers from Brussels, Belgium",
+  "title": "File:Phobjika Valley view, Bhutan.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Phobjika_Valley_view%2C_Bhutan.jpg/500px-Phobjika_Valley_view%2C_Bhutan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Phobjika_Valley_view,_Bhutan.jpg",
+  "by": "stull17",
   "license": "CC BY 2.0",
-  "key": "Bhutan forest valley mountains#1"
+  "key": "Phobjikha valley Bhutan#auto",
+  "focus": [
+   0.5,
+   0.3
+  ]
  },
  "place-bwindi": {
   "title": "File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
@@ -126,5 +134,269 @@
   "by": "Emberlifi",
   "license": "CC BY-SA 4.0",
   "key": "Santa Ana volcano El Salvador crater lake#1"
+ },
+ "nepal-tigers": {
+  "title": "File:Royal Bengal Tiger looking at me while photographing, capture at Chitwan National Park (cropped).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Royal_Bengal_Tiger_looking_at_me_while_photographing%2C_capture_at_Chitwan_National_Park_%28cropped%29.jpg/500px-Royal_Bengal_Tiger_looking_at_me_while_photographing%2C_capture_at_Chitwan_National_Park_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Bengal_Tiger_looking_at_me_while_photographing,_capture_at_Chitwan_National_Park_(cropped).jpg",
+  "by": "Supradai",
+  "license": "CC BY 4.0",
+  "key": "Bengal tiger Chitwan National Park Nepal#auto",
+  "focus": [
+   0.65,
+   0.48
+  ]
+ },
+ "place-angel-falls": {
+  "title": "File:Salto del Angel-Canaima-Venezuela03.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Salto_del_Angel-Canaima-Venezuela03.JPG/500px-Salto_del_Angel-Canaima-Venezuela03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela03.JPG",
+  "by": "Diego Delso",
+  "license": "CC BY 3.0",
+  "key": "Angel Falls Salto Angel#auto",
+  "focus": [
+   0.39,
+   0.55
+  ]
+ },
+ "egypt-malaria": {
+  "title": "File:Felucca R04.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Felucca_R04.jpg/500px-Felucca_R04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Felucca_R04.jpg",
+  "by": "Marc Ryckaert ( MJJR )",
+  "license": "CC BY 3.0",
+  "key": "Nile Aswan felucca#auto",
+  "focus": [
+   0.5,
+   0.55
+  ]
+ },
+ "bangladesh-boats": {
+  "title": "File:River is dying.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/River_is_dying.jpg/500px-River_is_dying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
+  "by": "Asker Ibne Firoz",
+  "license": "CC BY-SA 4.0",
+  "key": "Bangladesh river boat village#auto",
+  "focus": [
+   0.42,
+   0.51
+  ]
+ },
+ "place-komodo": {
+  "title": "File:Komodo dragon (Varanus komodoensis).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Komodo_dragon_%28Varanus_komodoensis%29.jpg/500px-Komodo_dragon_%28Varanus_komodoensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+  "by": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "key": "Komodo dragon Varanus komodoensis#auto",
+  "focus": [
+   0.6,
+   0.4
+  ]
+ },
+ "tunisia-trachoma": {
+  "title": "File:Sidi Bou Said 03.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sidi_Bou_Said_03.jpg/500px-Sidi_Bou_Said_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_03.jpg",
+  "by": "Rene Cortin",
+  "license": "CC BY-SA 4.0",
+  "key": "Sidi Bou Said Tunisia blue white#auto",
+  "focus": [
+   0.48,
+   0.32
+  ]
+ },
+ "place-rice-terraces": {
+  "title": "File:Batad Rice Terraces 1.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Batad_Rice_Terraces_1.jpg/500px-Batad_Rice_Terraces_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces_1.jpg",
+  "by": "Philip Nalangan",
+  "license": "CC BY-SA 4.0",
+  "key": "Batad rice terraces Ifugao#auto",
+  "focus": [
+   0.5,
+   0.65
+  ]
+ },
+ "bolivia-cablecar": {
+  "title": "File:Línea Roja de Mi Teleférico en La Paz, Bolivia.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg/500px-L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz,_Bolivia.jpg",
+  "by": "EEJCC",
+  "license": "CC BY-SA 4.0",
+  "key": "Mi Teleférico La Paz cable car#auto",
+  "focus": [
+   0.42,
+   0.42
+  ]
+ },
+ "place-namib": {
+  "title": "File:006 Dune 45 in Sossusvlei at sunrise Photo by Giles Laurent.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg/500px-006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg",
+  "by": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "key": "Sossusvlei dunes Namib#auto",
+  "focus": [
+   0.48,
+   0.35
+  ]
+ },
+ "place-cappadocia": {
+  "title": "File:CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Turkey. Hot Air Ballooning Cappadocia.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey._Hot_Air_Ballooning_Cappadocia.jpg/500px-CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey._Hot_Air_Ballooning_Cappadocia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey._Hot_Air_Ballooning_Cappadocia.jpg",
+  "by": "Feridun F. Alkaya",
+  "license": "CC0",
+  "key": "Cappadocia Göreme fairy chimneys balloons#auto",
+  "focus": [
+   1,
+   1
+  ]
+ },
+ "nepal-forests": {
+  "title": "File:Dawn's Palette at Shree Antu Hill, Ilam, Nepal.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dawn%27s_Palette_at_Shree_Antu_Hill%2C_Ilam%2C_Nepal.jpg/500px-Dawn%27s_Palette_at_Shree_Antu_Hill%2C_Ilam%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dawn%27s_Palette_at_Shree_Antu_Hill,_Ilam,_Nepal.jpg",
+  "by": "Gaurav Bhandari",
+  "license": "CC BY-SA 4.0",
+  "key": "Nepal hills forest village Kaski#auto",
+  "focus": [
+   0.51,
+   0.62
+  ]
+ },
+ "paraguay-orchestra": {
+  "title": "File:Recyled Orch MIM Museum Phoenix AZ 124042 (40263493352).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Recyled_Orch_MIM_Museum_Phoenix_AZ_124042_%2840263493352%29.jpg/500px-Recyled_Orch_MIM_Museum_Phoenix_AZ_124042_%2840263493352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Recyled_Orch_MIM_Museum_Phoenix_AZ_124042_(40263493352).jpg",
+  "by": "bobistraveling",
+  "license": "CC BY 2.0",
+  "key": "Recycled Orchestra Cateura instruments#auto",
+  "focus": [
+   0.5,
+   0.55
+  ]
+ },
+ "place-kenya-lakes": {
+  "title": "File:Nakuru, The Lake of 1,000,000 Flamingos (49629884077).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nakuru%2C_The_Lake_of_1%2C000%2C000_Flamingos_%2849629884077%29.jpg/500px-Nakuru%2C_The_Lake_of_1%2C000%2C000_Flamingos_%2849629884077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Nakuru,_The_Lake_of_1,000,000_Flamingos_(49629884077).jpg",
+  "by": "Ray in Manila",
+  "license": "CC BY 2.0",
+  "key": "flamingos Lake Bogoria Kenya#auto",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "capeverde-malaria": {
+  "title": "File:Coastline Santo Antao.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Coastline_Santo_Antao.JPG/500px-Coastline_Santo_Antao.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Coastline_Santo_Antao.JPG",
+  "by": "Konstantin Krismer",
+  "license": "CC BY 3.0",
+  "key": "Santo Antão Cape Verde mountains coast#auto",
+  "focus": [
+   0.35,
+   0.45
+  ]
+ },
+ "place-kaziranga": {
+  "title": "File:Indian rhinoceros (Rhinoceros unicornis) 1.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg/500px-Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_1.jpg",
+  "by": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "key": "Indian rhinoceros Kaziranga#auto",
+  "focus": [
+   0.51,
+   0.42
+  ]
+ },
+ "tanzania-rats": {
+  "title": "File:Bosco the rat at APOPO.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bosco_the_rat_at_APOPO.jpg/500px-Bosco_the_rat_at_APOPO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Bosco_the_rat_at_APOPO.jpg",
+  "by": "Mx. Granger",
+  "license": "CC0",
+  "key": "APOPO HeroRAT giant pouched rat#auto",
+  "focus": [
+   0.49,
+   0.36
+  ]
+ },
+ "palau-pledge": {
+  "title": "File:Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg/500px-Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg",
+  "by": "Luka Peternel",
+  "license": "CC BY-SA 4.0",
+  "key": "Rock Islands Palau#auto",
+  "focus": [
+   0.51,
+   0.62
+  ]
+ },
+ "place-socotra": {
+  "title": "File:Dragonblood tree in Socotra 2.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Dragonblood_tree_in_Socotra_2.jpg/500px-Dragonblood_tree_in_Socotra_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
+  "by": "Alex38",
+  "license": "CC BY 4.0",
+  "key": "Dragon blood tree Socotra Dracaena cinnabari#auto",
+  "focus": [
+   0.5,
+   0.45
+  ]
+ },
+ "ghana-trachoma": {
+  "title": "File:Kakum National Park Hanging Bridge Canopy Walkway.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kakum_National_Park_Hanging_Bridge_Canopy_Walkway.jpg/500px-Kakum_National_Park_Hanging_Bridge_Canopy_Walkway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Kakum_National_Park_Hanging_Bridge_Canopy_Walkway.jpg",
+  "by": "Philip Nalangan",
+  "license": "CC BY 4.0",
+  "key": "Kakum National Park canopy walkway Ghana#auto",
+  "focus": [
+   0.5,
+   0.6
+  ]
+ },
+ "jamaica-iguana": {
+  "title": "File:Jamaican iguana on tree.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Jamaican_iguana_on_tree.jpg/500px-Jamaican_iguana_on_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Jamaican_iguana_on_tree.jpg",
+  "by": ".RGB.",
+  "license": "CC BY 2.0",
+  "key": "Jamaican iguana Cyclura collei#auto",
+  "focus": [
+   0.65,
+   0.17
+  ]
+ },
+ "place-galapagos": {
+  "title": "File:Galapagos giant tortoise, head (Chelonoidis niger hoodensis).jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Galapagos_giant_tortoise%2C_head_%28Chelonoidis_niger_hoodensis%29.jpg/500px-Galapagos_giant_tortoise%2C_head_%28Chelonoidis_niger_hoodensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Galapagos_giant_tortoise,_head_(Chelonoidis_niger_hoodensis).jpg",
+  "by": "E bailey",
+  "license": "CC BY-SA 4.0",
+  "key": "Galápagos giant tortoise#auto",
+  "focus": [
+   0.53,
+   0.55
+  ]
+ },
+ "colombia-corridors": {
+  "title": "File:Medellín, Robledo, 2023-07 CN-05.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Medell%C3%ADn%2C_Robledo%2C_2023-07_CN-05.jpg/500px-Medell%C3%ADn%2C_Robledo%2C_2023-07_CN-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn,_Robledo,_2023-07_CN-05.jpg",
+  "by": "Steffen Schmitz ( more photos )",
+  "license": "CC BY-SA 4.0",
+  "key": "Medellín Colombia panorama#auto",
+  "focus": [
+   0.51,
+   0.42
+  ]
  }
 }
