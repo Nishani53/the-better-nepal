@@ -13,6 +13,7 @@ import html
 import io
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -94,15 +95,16 @@ def plain(s: str) -> str:
 PRIZED = " incategory:Featured_pictures_on_Wikimedia_Commons|Quality_images|Valued_images"
 
 
-def candidates(query: str, want: int = 6) -> list[dict]:
+def candidates(query: str, want: int = 6, must: str = "") -> list[dict]:
     """Free photos for a search. Those that Wikimedia's photographers voted for come first.
-    If too few are found, the search is made wider, one word at a time."""
+    If too few are found, the search is made wider, one word at a time.
+    `must`: words of which one has to be in the file name (a search for markhor also finds farm goats)."""
     out, words = [], query.split()
     while True:
         for extra in (PRIZED, ""):
             if len(out) < want:
                 have = {c["title"] for c in out}
-                out += [c for c in search(" ".join(words) + extra, want) if c["title"] not in have][:want - len(out)]
+                out += [c for c in search(" ".join(words) + extra, 24 if must else want) if c["title"] not in have and re.search(must, c["title"], re.I)][:want - len(out)]
         if len(out) >= 4 or len(words) <= 2:
             return out
         words.pop()
@@ -185,27 +187,39 @@ def choice_sheet(pics: list[Image.Image], path: Path) -> None:
     sheet.save(path, quality=80)
 
 
+def photo_key(s: dict) -> str:
+    return s["photo"].get("file") or f"{s['photo']['search']}#{s.get('pick', 'auto')}"
+
+
+def right_photo(s: dict, have: dict) -> bool:
+    """Was this photo found with today's search, and does its name fit the story?"""
+    return bool(have.get("own")) or have.get("key") == photo_key(s) and bool(re.search(s["photo"].get("must", ""), have.get("title", ""), re.I))
+
+
 def prepare(limit: int = 999) -> int:
     stories, photos, bad = load("stories.json", []), load("photos.json", {}), 0
     for folder in ("photos", "cards", "choices"):
         (ROOT / folder).mkdir(exist_ok=True)
     posted, made = load("posted.json", {}), 0
-    for n, s in enumerate(stories):
+    todo = list(enumerate(stories))
+    if limit < len(todo):
+        random.shuffle(todo)               # so one photo that cannot be found never blocks the others
+    for n, s in todo:
         sid, own = s["id"], next((p for e in ("jpg", "jpeg", "png") if (p := ROOT / "photos" / f"my-{s['id']}.{e}").exists()), None)
         if sid in posted:
             continue
-        have, key = photos.get(sid, {}), s["photo"].get("file") or f"{s['photo']['search']}#{s.get('pick', 'auto')}"
+        have, key = photos.get(sid, {}), photo_key(s)
         target = ROOT / "photos" / f"{sid}.jpg"
         try:
             if own:
                 photo, credit = ImageOps.exif_transpose(Image.open(own)).convert("RGB"), {"by": s["photo"].get("credit", ""), "own": True}
-            elif have.get("key") == key and target.exists():
+            elif right_photo(s, have) and target.exists():
                 photo, credit = Image.open(target).convert("RGB"), have
             else:
                 if made >= limit:
                     continue
                 made += 1
-                found = [c for c in [one(s["photo"]["file"])] if c] if s["photo"].get("file") else candidates(s["photo"]["search"])
+                found = [c for c in [one(s["photo"]["file"])] if c] if s["photo"].get("file") else candidates(s["photo"]["search"], must=s["photo"].get("must", ""))
                 pick = s.get("pick", 1)
                 if len(found) < pick:
                     raise RuntimeError(f"only {len(found)} free photos found for '{s['photo']['search']}'")
@@ -216,7 +230,9 @@ def prepare(limit: int = 999) -> int:
                 focus = None
                 if "pick" not in s:
                     import auto
-                    pick, focus = auto.choose(f"{s['photo'].get('search') or s['headline']}. The poster says: {s['headline']}", s["country"], pics)
+                    pick, focus = auto.choose(f"{s['photo'].get('search') or s['headline']}. The poster says: {s['headline']}", s["country"], pics, [c["title"] for c in found])
+                    if not pick:
+                        raise RuntimeError("none of the photos shows the subject well")
                 photo, credit = fetch(large(found[pick - 1]["title"])), {**found[pick - 1], "key": key, **({"focus": focus} if focus else {})}
                 photo.thumbnail((2700, 2700), Image.LANCZOS)
                 photo.save(target, quality=88)
@@ -451,7 +467,8 @@ AGAIN = timedelta(days=180)     # a good-news story may come back after this lon
 
 def ready(stories, posted, now=None):
     """New stories first; then the oldest ones that most people have forgotten."""
-    can = [s for s in stories if (ROOT / "cards" / f"{s['id']}.jpg").exists() and not s.get("skip")]
+    photos = load("photos.json", {})
+    can = [s for s in stories if (ROOT / "cards" / f"{s['id']}.jpg").exists() and not s.get("skip") and right_photo(s, photos.get(s["id"], {}))]
     old = [s for s in can if now and s["id"] in posted and now - datetime.fromisoformat(posted[s["id"]]["time"]) > AGAIN]
     return [s for s in can if s["id"] not in posted] + sorted(old, key=lambda s: posted[s["id"]]["time"])
 

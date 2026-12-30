@@ -241,15 +241,19 @@ def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> d
     return None
 
 
-def choose(subject: str, country: str, pics: list[Image.Image]) -> tuple[int, list | None]:
-    """Which photo makes the best poster? (number, where the subject is)"""
-    if len(pics) > 1:
+def choose(subject: str, country: str, pics: list[Image.Image], names: list[str] = ()) -> tuple[int, list | None]:
+    """Which photo makes the best poster? (number, where the subject is). Number 0: none of them."""
+    if pics:
         got = call(f"""These {len(pics)} photos are numbered from 1. Choose the best one for a tall Facebook poster about {country}.
 Subject: {subject}
+{"File names: " + "; ".join(f"{n}. {x[5:125]}" for n, x in enumerate(names, 1)) if names else ""}
 It must clearly show the subject (the right animal species, the right place), have no other main subject, be sharp, bright and colorful, and make people stop scrolling. An animal should be wild-looking, with its whole head visible, and no cage or fence.
 Avoid maps, signs, text, black-and-white or very dark photos, and close, recognizable faces of people.
-Answer in JSON: photo (its number), x and y (where the main subject is, 0 to 100, left to right and top to bottom).""", pics,
+If no photo truly shows the subject, answer photo 0. Never choose another animal or another place.
+Answer in JSON: photo (its number, or 0), x and y (where the main subject is, 0 to 100, left to right and top to bottom).""", pics,
                    {"type": "OBJECT", "properties": {k: {"type": "INTEGER"} for k in ("photo", "x", "y")}, "required": ["photo", "x", "y"]}, .2)
+        if got and got.get("photo") == 0:
+            return 0, None
         if got and 1 <= int(got.get("photo") or 0) <= len(pics):
             return int(got["photo"]), [min(1, max(0, int(got[k]) / 100)) for k in ("x", "y")]
     return 1, None

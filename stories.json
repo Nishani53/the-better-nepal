@@ -12,7 +12,8 @@
   "source": "IUCN",
   "source_url": "https://iucn.org/story/202607/tiger-census-nepals-tiger-number-increases-429",
   "photo": {
-   "search": "Bengal tiger Chitwan National Park Nepal"
+   "search": "Bengal tiger Chitwan National Park Nepal",
+   "must": "tiger"
   },
   "topic": "nature"
  },
@@ -29,7 +30,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/701/",
   "photo": {
-   "search": "Angel Falls Salto Angel"
+   "search": "Angel Falls Salto Angel",
+   "must": "angel|kerepakupai"
   },
   "topic": "place"
  },
@@ -46,7 +48,8 @@
   "source": "U.S. Fish and Wildlife Service",
   "source_url": "https://www.fws.gov/press-release/2014-10/successful-conservation-efforts-result-reclassification-rare-pakistani",
   "photo": {
-   "search": "Capra falconeri"
+   "search": "Capra falconeri",
+   "must": "markhor|falconeri"
   },
   "topic": "nature"
  },
@@ -63,7 +66,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/509/",
   "photo": {
-   "search": "Victoria Falls"
+   "search": "Victoria Falls",
+   "must": "victoria falls|mosi"
   },
   "topic": "place"
  },
@@ -80,7 +84,8 @@
   "source": "Golden Lion Tamarin Association, via AP",
   "source_url": "https://phys.org/news/2023-08-brazil-endangered-golden-monkeys-recovered.pdf",
   "photo": {
-   "search": "Leontopithecus rosalia"
+   "search": "Leontopithecus rosalia",
+   "must": "golden lion tamarin|rosalia|mico-le[aã]o-dourado"
   },
   "topic": "nature"
  },
@@ -97,7 +102,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/20-10-2024-egypt-is-certified-malaria-free-by-who",
   "photo": {
-   "search": "Nile Aswan felucca"
+   "search": "Nile Aswan felucca",
+   "must": "felucca|nile|aswan"
   },
   "topic": "health"
  },
@@ -114,7 +120,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/120/",
   "photo": {
-   "search": "Mount Everest from Kala Patthar"
+   "search": "Mount Everest from Kala Patthar",
+   "must": "everest|sagarmatha"
   },
   "topic": "place"
  },
@@ -131,7 +138,8 @@
   "source": "Reuters",
   "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-schools-in-boats-keep-learning-afloat",
   "photo": {
-   "search": "wooden boat river Bangladesh"
+   "search": "wooden boat river Bangladesh",
+   "must": "boat"
   },
   "topic": "people"
  },
@@ -148,7 +156,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/609/",
   "photo": {
-   "search": "Komodo dragon Varanus komodoensis"
+   "search": "Komodo dragon Varanus komodoensis",
+   "must": "komodo"
   },
   "topic": "place"
  },
@@ -165,7 +174,8 @@
   "source": "National Geographic",
   "source_url": "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
   "photo": {
-   "search": "Niger landscape trees"
+   "search": "Niger landscape trees",
+   "must": "niger(?!ia)"
   },
   "topic": "nature"
  },
@@ -182,7 +192,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/14-05-2026-tunisia-validated-by-who-as-having-eliminated-trachoma-as-a-public-health-problem",
   "photo": {
-   "search": "Sidi Bou Said Tunisia blue white"
+   "search": "Sidi Bou Said Tunisia blue white",
+   "must": "sidi bou"
   },
   "topic": "health"
  },
@@ -199,7 +210,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/722/",
   "photo": {
-   "search": "Batad rice terraces Ifugao"
+   "search": "Batad rice terraces Ifugao",
+   "must": "batad|ifugao|banaue|rice terrace"
   },
   "topic": "place"
  },
@@ -216,7 +228,8 @@
   "source": "Guinness World Records",
   "source_url": "https://www.guinnessworldrecords.com/world-records/451860-largest-public-transit-cable-car-network",
   "photo": {
-   "search": "Mi Teleférico La Paz cable car"
+   "search": "Mi Teleférico La Paz cable car",
+   "must": "tel[eé]f[eé]rico"
   },
   "topic": "ideas"
  },
@@ -233,7 +246,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1611/",
   "photo": {
-   "search": "Lençóis Maranhenses lagoons dunes"
+   "search": "Lençóis Maranhenses lagoons dunes",
+   "must": "len[cç][oó]is"
   },
   "topic": "place",
   "pick": 1
@@ -251,7 +265,8 @@
   "source": "The Lancet Global Health, via UBC",
   "source_url": "https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/",
   "photo": {
-   "search": "Zipline drone Rwanda"
+   "search": "Zipline drone Rwanda",
+   "must": "zipline|drone"
   },
   "topic": "ideas",
   "pick": 1
@@ -269,7 +284,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
   "photo": {
-   "search": "Sri Lanka tea plantation Nuwara Eliya"
+   "search": "Sri Lanka tea plantation Nuwara Eliya",
+   "must": "sri lanka|nuwara|ceylon|tea"
   },
   "topic": "health",
   "pick": 1
@@ -287,7 +303,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1430/",
   "photo": {
-   "search": "Sossusvlei dunes Namib"
+   "search": "Sossusvlei dunes Namib",
+   "must": "sossusvlei|namib|dune"
   },
   "topic": "place"
  },
@@ -304,7 +321,8 @@
   "source": "The Astana Times",
   "source_url": "https://astanatimes.com/2026/06/kazakhstans-saiga-population-surpasses-4-6-million/",
   "photo": {
-   "search": "Saiga tatarica antelope"
+   "search": "Saiga tatarica antelope",
+   "must": "saiga"
   },
   "topic": "nature",
   "pick": 1
@@ -322,7 +340,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/357/",
   "photo": {
-   "search": "Cappadocia Göreme fairy chimneys balloons"
+   "search": "Cappadocia Göreme fairy chimneys balloons",
+   "must": "cappadocia|kapadokya|g[oö]reme"
   },
   "topic": "place"
  },
@@ -339,7 +358,8 @@
   "source": "NASA Earth Observatory",
   "source_url": "https://science.nasa.gov/earth/earth-observatory/how-nepal-regenerated-its-forests-150937/",
   "photo": {
-   "search": "Nepal hills forest village Kaski"
+   "search": "Nepal hills forest village Kaski",
+   "must": "nepal"
   },
   "topic": "nature"
  },
@@ -356,7 +376,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/15-07-2025-senegal-joins-growing-list-of-countries-that-have-eliminated-trachoma",
   "photo": {
-   "search": "baobab Senegal"
+   "search": "baobab Senegal",
+   "must": "s[eé]n[eé]gal|baobab"
   },
   "topic": "health"
  },
@@ -373,7 +394,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/274/",
   "photo": {
-   "search": "Machu Picchu Huayna Picchu view"
+   "search": "Machu Picchu Huayna Picchu view",
+   "must": "machu"
   },
   "topic": "place"
  },
@@ -390,7 +412,8 @@
   "source": "NPR",
   "source_url": "https://www.npr.org/sections/deceptivecadence/2016/09/14/493794763/from-trash-to-triumph-the-recycled-orchestra",
   "photo": {
-   "search": "Recycled Orchestra Cateura instruments"
+   "search": "Recycled Orchestra Cateura instruments",
+   "must": "orch|cateura|reciclad"
   },
   "topic": "people"
  },
@@ -407,7 +430,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1060/",
   "photo": {
-   "search": "flamingos Lake Bogoria Kenya"
+   "search": "flamingos Lake Bogoria Kenya",
+   "must": "flamingo"
   },
   "topic": "place"
  },
@@ -424,7 +448,8 @@
   "source": "AFP",
   "source_url": "https://www.ibtimes.com/tourism-track-worlds-largest-cave-3126074",
   "photo": {
-   "search": "Son Doong"
+   "search": "Son Doong",
+   "must": "doong|đoòng"
   },
   "topic": "people"
  },
@@ -441,7 +466,8 @@
   "source": "World Health Organization",
   "source_url": "https://afro.who.int/countries/cabo-verde/news/who-certifies-cabo-verde-malaria-free-marking-historic-milestone-fight-against-malaria",
   "photo": {
-   "search": "Santo Antão Cape Verde mountains coast"
+   "search": "Santo Antão Cape Verde mountains coast",
+   "must": "santo ant"
   },
   "topic": "health"
  },
@@ -458,7 +484,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/494/",
   "photo": {
-   "search": "Tsingy de Bemaraha Madagascar"
+   "search": "Tsingy de Bemaraha Madagascar",
+   "must": "tsingy"
   },
   "topic": "place",
   "pick": 1
@@ -476,7 +503,8 @@
   "source": "World Bank",
   "source_url": "https://www.worldbank.org/en/news/feature/2016/05/31/accounting-reveals-that-costa-ricas-forest-wealth-is-greater-than-expected",
   "photo": {
-   "search": "Arenal Volcano Costa Rica"
+   "search": "Arenal Volcano Costa Rica",
+   "must": "arenal"
   },
   "topic": "nature"
  },
@@ -493,7 +521,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/337/",
   "photo": {
-   "search": "Indian rhinoceros Kaziranga"
+   "search": "Indian rhinoceros Kaziranga",
+   "must": "rhino"
   },
   "topic": "place"
  },
@@ -510,7 +539,8 @@
   "source": "APOPO",
   "source_url": "https://apopo.org/?p=216019",
   "photo": {
-   "search": "APOPO HeroRAT giant pouched rat"
+   "search": "APOPO HeroRAT giant pouched rat",
+   "must": "rat|apopo"
   },
   "topic": "people"
  },
@@ -527,7 +557,8 @@
   "source": "National Geographic",
   "source_url": "https://www.nationalgeographic.com/travel/destinations/oceania/palau/passport-stamp-ecotourism-pledge/",
   "photo": {
-   "search": "Rock Islands Palau"
+   "search": "Rock Islands Palau",
+   "must": "palau"
   },
   "topic": "ideas"
  },
@@ -544,7 +575,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/672/",
   "photo": {
-   "search": "Ha Long Bay Vietnam"
+   "search": "Ha Long Bay Vietnam",
+   "must": "ha ?long"
   },
   "topic": "place",
   "pick": 1
@@ -579,7 +611,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1432/",
   "photo": {
-   "search": "Okavango Delta"
+   "search": "Okavango Delta",
+   "must": "okavango"
   },
   "topic": "place"
  },
@@ -596,7 +629,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india",
   "photo": {
-   "search": "Kerala backwaters houseboat"
+   "search": "Kerala backwaters houseboat",
+   "must": "kerala|backwater"
   },
   "topic": "health",
   "pick": 1
@@ -614,7 +648,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1263/",
   "photo": {
-   "search": "Dragon blood tree Socotra Dracaena cinnabari"
+   "search": "Dragon blood tree Socotra Dracaena cinnabari",
+   "must": "socotra|dragon"
   },
   "topic": "place"
  },
@@ -631,7 +666,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
   "photo": {
-   "search": "Kakum National Park canopy walkway Ghana"
+   "search": "Kakum National Park canopy walkway Ghana",
+   "must": "kakum"
   },
   "topic": "health"
  },
@@ -648,7 +684,8 @@
   "source": "Oryx, Cambridge University Press",
   "source_url": "https://www.cambridge.org/core/product/902AC895CD64A2A8F85ACB5FBF891BA9/core-reader",
   "photo": {
-   "search": "Jamaican iguana Cyclura collei"
+   "search": "Jamaican iguana Cyclura collei",
+   "must": "jamaica|collei"
   },
   "topic": "nature",
   "source_short": "Oryx journal"
@@ -666,7 +703,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/640/",
   "photo": {
-   "search": "Zhangjiajie"
+   "search": "Zhangjiajie",
+   "must": "zhangjiajie|wulingyuan"
   },
   "topic": "place"
  },
@@ -683,7 +721,8 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
   "photo": {
-   "search": "Timor-Leste beach"
+   "search": "Timor-Leste beach",
+   "must": "timor"
   },
   "topic": "health"
  },
@@ -700,7 +739,8 @@
   "source": "World Bank",
   "source_url": "https://blogs.worldbank.org/en/climatechange/dragons-data-and-clouds-bhutans-journey-carbon-markets-technology-and-resilient",
   "photo": {
-   "search": "Phobjikha valley Bhutan"
+   "search": "Phobjikha valley Bhutan",
+   "must": "bhutan|phobji"
   },
   "topic": "nature"
  },
@@ -717,7 +757,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/682/",
   "photo": {
-   "search": "Mountain gorilla Bwindi"
+   "search": "Mountain gorilla Bwindi",
+   "must": "gorilla"
   },
   "topic": "place",
   "pick": 1
@@ -735,7 +776,8 @@
   "source": "International Coalition for Trachoma Control",
   "source_url": "https://www.trachomacoalition.org/news-blogs/global-progress-towards-trachoma-elimination-continues-who-reports",
   "photo": {
-   "search": "Fiji beach"
+   "search": "Fiji beach",
+   "must": "fiji"
   },
   "topic": "health"
  },
@@ -752,7 +794,8 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1/",
   "photo": {
-   "search": "Galápagos giant tortoise"
+   "search": "Galápagos giant tortoise",
+   "must": "tortoise|chelonoidis|tortuga"
   },
   "topic": "place"
  },
@@ -769,7 +812,8 @@
   "source": "World Economic Forum",
   "source_url": "https://www.weforum.org/stories/2024/01/nature-positive-cities-tackle-extreme-heat/",
   "photo": {
-   "search": "Medellín Colombia panorama"
+   "search": "Medellín Colombia panorama",
+   "must": "medell[ií]n"
   },
   "topic": "ideas"
  },
@@ -786,7 +830,8 @@
   "source": "Pan American Health Organization",
   "source_url": "https://www.paho.org/en/news/13-7-2026-salvador-validated-who-having-eliminated-trachoma-public-health-problem",
   "photo": {
-   "search": "Santa Ana volcano El Salvador crater lake"
+   "search": "Santa Ana volcano El Salvador crater lake",
+   "must": "santa ana"
   },
   "topic": "health",
   "pick": 1

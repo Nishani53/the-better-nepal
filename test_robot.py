@@ -48,6 +48,7 @@ class Posting(unittest.TestCase):
         for i in self.hand:
             Image.new("RGB", (10, 10)).save(self.root / "cards" / f"{i}.jpg")
         (self.root / "stories.json").write_text(json.dumps(STORIES), encoding="utf-8")
+        (self.root / "photos.json").write_text(json.dumps({i: {"own": True} for i in self.hand}), encoding="utf-8")
         self.n, self.works = 0, True
         for target, name, new in ((robot, "ROOT", self.root), (auto, "new_story", self.fresh), (robot, "card", lambda *a: Image.new("RGB", (10, 10)))):
             p = mock.patch.object(target, name, new)
@@ -269,6 +270,30 @@ class Reels(unittest.TestCase):
             (Path(t) / "posted-reels.json").write_text(json.dumps({"a": {"time": "2027-01-05T15:00:00+00:00", "video": "1"}}))
             self.assertEqual(reel.post(now), 0)
             m.assert_not_called()
+
+
+class RightPhoto(unittest.TestCase):
+    def test_wrong_animal_is_never_used(self):
+        found = [{"title": f"File:{x}.jpg"} for x in ("Boer goat", "Capra pyrenaica juvenile", "Markhor male")]
+        with mock.patch.object(robot, "search", return_value=found):
+            self.assertEqual([c["title"] for c in robot.candidates("Capra falconeri", must="markhor|falconeri")], ["File:Markhor male.jpg"])
+
+    def test_old_or_wrong_photo_is_not_ready(self):
+        s = {"id": "x", "photo": {"search": "Capra falconeri", "must": "markhor"}}
+        self.assertTrue(robot.right_photo(s, {"key": "Capra falconeri#auto", "title": "File:Markhor.jpg"}))
+        self.assertFalse(robot.right_photo(s, {"key": "Capra falconeri#auto", "title": "File:Ibex.jpg"}))
+        self.assertFalse(robot.right_photo(s, {"key": "older search#auto", "title": "File:Markhor.jpg"}))
+        self.assertFalse(robot.right_photo(s, {}))
+
+    def test_gemini_may_say_none(self):
+        import auto
+        im = [robot.Image.new("RGB", (10, 10))]
+        with mock.patch.object(auto, "call", return_value={"photo": 0, "x": 1, "y": 1}):
+            self.assertEqual(auto.choose("markhor", "Pakistan", im, ["File:Goat.jpg"]), (0, None))
+
+    def test_every_story_names_its_photo(self):
+        for s in robot.load("stories.json", []):
+            self.assertTrue(s["photo"].get("file") or s["photo"].get("must"), s["id"])
 
 
 if __name__ == "__main__":
