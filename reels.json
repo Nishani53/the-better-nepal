@@ -1,0 +1,302 @@
+[
+ {
+  "id": "guess-brazil-tamarin",
+  "kind": "guess",
+  "story": "brazil-tamarin",
+  "clues": [
+   "It is the largest country in South America",
+   "People here speak Portuguese",
+   "Most of the Amazon rainforest is here"
+  ]
+ },
+ {
+  "id": "guess-bhutan-forest",
+  "kind": "guess",
+  "story": "bhutan-forest",
+  "clues": [
+   "It measures the happiness of its people",
+   "Its national animal is the takin",
+   "It is called the Land of the Thunder Dragon"
+  ]
+ },
+ {
+  "id": "three-1",
+  "kind": "three",
+  "stories": [
+   "place-socotra",
+   "place-lencois",
+   "place-wulingyuan"
+  ],
+  "title": "These places do not look real"
+ },
+ {
+  "id": "guess-place-tsingy",
+  "kind": "guess",
+  "story": "place-tsingy",
+  "clues": [
+   "It is the fourth-largest island in the world",
+   "It is famous for its baobab trees",
+   "Lemurs live in the wild only here"
+  ]
+ },
+ {
+  "id": "guess-jamaica-iguana",
+  "kind": "guess",
+  "story": "jamaica-iguana",
+  "clues": [
+   "It is an island in the Caribbean",
+   "The fastest man in history was born here",
+   "Reggae music began here"
+  ]
+ },
+ {
+  "id": "guess-pakistan-markhor",
+  "kind": "guess",
+  "story": "pakistan-markhor",
+  "clues": [
+   "Its national animal has horns like corkscrews",
+   "The ancient city of Mohenjo-daro is here",
+   "Its biggest city is Karachi"
+  ]
+ },
+ {
+  "id": "three-2",
+  "kind": "three",
+  "stories": [
+   "place-cappadocia",
+   "place-angel-falls",
+   "place-tsingy"
+  ],
+  "title": "Nature made these. Really."
+ },
+ {
+  "id": "guess-rwanda-drones",
+  "kind": "guess",
+  "story": "rwanda-drones",
+  "clues": [
+   "It is called the land of a thousand hills",
+   "Mountain gorillas live here",
+   "Its capital is Kigali"
+  ]
+ },
+ {
+  "id": "guess-place-komodo",
+  "kind": "guess",
+  "story": "place-komodo",
+  "clues": [
+   "It has more than 17,000 islands",
+   "It is full of volcanoes",
+   "Real dragons live here"
+  ]
+ },
+ {
+  "id": "guess-bolivia-cablecar",
+  "kind": "guess",
+  "story": "bolivia-cablecar",
+  "clues": [
+   "It has two capital cities",
+   "It shares Lake Titicaca with Peru",
+   "The world's largest salt flat is here"
+  ]
+ },
+ {
+  "id": "three-3",
+  "kind": "three",
+  "stories": [
+   "place-namib",
+   "place-ha-long",
+   "place-machu-picchu"
+  ],
+  "title": "Save these for one day"
+ },
+ {
+  "id": "guess-nepal-tigers",
+  "kind": "guess",
+  "story": "nepal-tigers",
+  "clues": [
+   "Its flag is not a rectangle",
+   "It has the one-horned rhino and the tiger",
+   "The highest mountain on Earth is here"
+  ]
+ },
+ {
+  "id": "guess-srilanka-malaria",
+  "kind": "guess",
+  "story": "srilanka-malaria",
+  "clues": [
+   "It is an island shaped like a teardrop",
+   "Its old name was Ceylon",
+   "It is famous for its tea"
+  ]
+ },
+ {
+  "id": "guess-ghana-trachoma",
+  "kind": "guess",
+  "story": "ghana-trachoma",
+  "clues": [
+   "It grows a lot of the world's cocoa",
+   "Its kente cloth is famous",
+   "Its capital is Accra"
+  ]
+ },
+ {
+  "id": "three-4",
+  "kind": "three",
+  "stories": [
+   "place-victoria-falls",
+   "place-rice-terraces",
+   "place-everest"
+  ],
+  "title": "Places that make you feel small"
+ },
+ {
+  "id": "guess-place-rice-terraces",
+  "kind": "guess",
+  "story": "place-rice-terraces",
+  "clues": [
+   "It has more than 7,000 islands",
+   "People ride colorful jeepneys",
+   "Its capital is Manila"
+  ]
+ },
+ {
+  "id": "guess-costarica-forest",
+  "kind": "guess",
+  "story": "costarica-forest",
+  "clues": [
+   "It has beaches on the Pacific and the Caribbean",
+   "Sloths sleep in its trees",
+   "People here say \"pura vida\""
+  ]
+ },
+ {
+  "id": "guess-kazakhstan-saiga",
+  "kind": "guess",
+  "story": "kazakhstan-saiga",
+  "clues": [
+   "It is the largest landlocked country in the world",
+   "The apple's wild ancestor grows in its mountains",
+   "Its capital is Astana"
+  ]
+ },
+ {
+  "id": "three-5",
+  "kind": "three",
+  "stories": [
+   "place-komodo",
+   "place-bwindi",
+   "place-galapagos"
+  ],
+  "title": "Meet the locals"
+ },
+ {
+  "id": "guess-tanzania-rats",
+  "kind": "guess",
+  "story": "tanzania-rats",
+  "clues": [
+   "People here speak Swahili",
+   "Zanzibar is part of it",
+   "The highest mountain in Africa is here"
+  ]
+ },
+ {
+  "id": "guess-vietnam-cave",
+  "kind": "guess",
+  "story": "vietnam-cave",
+  "clues": [
+   "On a map, it looks like the letter S",
+   "It is one of the world's biggest coffee growers",
+   "People eat pho for breakfast"
+  ]
+ },
+ {
+  "id": "guess-place-okavango",
+  "kind": "guess",
+  "story": "place-okavango",
+  "clues": [
+   "It has more elephants than any other country",
+   "The Kalahari Desert covers most of it",
+   "The Okavango River ends here"
+  ]
+ },
+ {
+  "id": "three-6",
+  "kind": "three",
+  "stories": [
+   "place-okavango",
+   "place-kaziranga",
+   "place-kenya-lakes"
+  ],
+  "title": "Where the animals are in charge"
+ },
+ {
+  "id": "guess-egypt-malaria",
+  "kind": "guess",
+  "story": "egypt-malaria",
+  "clues": [
+   "It is in Africa, and a small part is in Asia",
+   "The longest river in Africa flows through it",
+   "The pyramids of Giza are here"
+  ]
+ },
+ {
+  "id": "guess-place-cappadocia",
+  "kind": "guess",
+  "story": "place-cappadocia",
+  "clues": [
+   "It lies on two continents",
+   "Hot air balloons fill its sky at sunrise",
+   "Its biggest city is Istanbul"
+  ]
+ },
+ {
+  "id": "guess-bangladesh-boats",
+  "kind": "guess",
+  "story": "bangladesh-boats",
+  "clues": [
+   "Its national animal is the Bengal tiger",
+   "It has one of the longest beaches in the world",
+   "Its capital is Dhaka"
+  ]
+ },
+ {
+  "id": "guess-place-galapagos",
+  "kind": "guess",
+  "story": "place-galapagos",
+  "clues": [
+   "It is named after a line around the Earth",
+   "Its capital is high in the Andes",
+   "The Galápagos Islands belong to it"
+  ]
+ },
+ {
+  "id": "guess-place-machu-picchu",
+  "kind": "guess",
+  "story": "place-machu-picchu",
+  "clues": [
+   "The potato was first grown in its mountains",
+   "Llamas and alpacas live here",
+   "Its capital is Lima"
+  ]
+ },
+ {
+  "id": "guess-colombia-corridors",
+  "kind": "guess",
+  "story": "colombia-corridors",
+  "clues": [
+   "It has coasts on the Pacific and the Caribbean",
+   "One of its rivers is called the rainbow river",
+   "It is famous for its coffee"
+  ]
+ },
+ {
+  "id": "guess-place-kenya-lakes",
+  "kind": "guess",
+  "story": "place-kenya-lakes",
+  "clues": [
+   "Many of the world's best runners come from here",
+   "The Great Rift Valley runs through it",
+   "Its capital is Nairobi"
+  ]
+ }
+]

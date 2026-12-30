@@ -1,0 +1,451 @@
+"""The Better Nepal: good stories from the world, twice a day, on Facebook.
+
+    python robot.py prepare     find free photos on Wikimedia Commons and draw the cards (nothing is posted)
+    python robot.py post        post the next ready story
+    python robot.py status      say how many stories are left
+
+A story is posted once, only when its card exists. Good news comes only from stories.json, where every story was checked by hand
+and has a source. Every second post is a new place, found by auto.py.
+"""
+from __future__ import annotations
+
+import html
+import io
+import json
+import os
+import re
+import sys
+import time
+import zipfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+
+ROOT = Path(__file__).resolve().parent
+GRAPH = "https://graph.facebook.com/" + os.environ.get("FB_GRAPH_VERSION", "v26.0")
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+UA = {"User-Agent": "TheBetterNepal/1.0 (https://github.com/Nishani53/the-better-nepal; nk@nareshkhanal.com.np)"}
+GAPS = {1: timedelta(hours=19), 2: timedelta(hours=6)}      # shortest time between posts, for one or two a day
+W, H = 1080, 1350
+BLUE = "#14306b"
+FREE = re.compile(r"^(cc0|public domain|pd\b|cc by(-sa)? [1-4]\.\d)", re.I)
+
+
+def load(name: str, default):
+    p = ROOT / name
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def save(name: str, data) -> None:
+    (ROOT / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def font(name: str, size: int):
+    return ImageFont.truetype(str(ROOT / "fonts" / f"{name}.ttf"), size)
+
+
+# ---------- photos ----------
+
+def plain(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+PRIZED = " incategory:Featured_pictures_on_Wikimedia_Commons|Quality_images|Valued_images"
+
+
+def candidates(query: str, want: int = 6) -> list[dict]:
+    """Free photos for a search. Those that Wikimedia's photographers voted for come first."""
+    out = []
+    for extra in (PRIZED, ""):
+        have = {c["title"] for c in out}
+        out += [c for c in search(query + extra, want) if c["title"] not in have][:want - len(out)]
+    return out
+
+
+INFO = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 500}
+
+
+def accept(p: dict) -> dict | None:
+    """Only licences that allow reuse on a page like this one, and only big, normal photos."""
+    i = (p.get("imageinfo") or [{}])[0]
+    m = {k: plain(str(v.get("value", ""))) for k, v in (i.get("extmetadata") or {}).items()}
+    lic = m.get("LicenseShortName", "")
+    w, h = i.get("width", 0), i.get("height", 0)
+    if i.get("mime") != "image/jpeg" or w < 1500 or h < 1000 or not .62 < w / h < 2.4 or not FREE.match(lic):
+        return None
+    if re.search(r"\b(map|logo|flag|diagram|stamp|satellite|landsat|sentinel|locator|banknote|iss0\d+)\b", p["title"], re.I):
+        return None
+    return {"title": p["title"], "image": i.get("thumburl") or i["url"], "page": i.get("descriptionurl", ""),
+            "by": (m.get("Artist") or m.get("Credit") or "Unknown")[:60], "license": lic}
+
+
+def search(query: str, want: int) -> list[dict]:
+    r = requests.get(COMMONS, headers=UA, timeout=60, params={**INFO, "generator": "search", "gsrnamespace": 6, "gsrlimit": 40, "gsrsearch": f"{query} filetype:bitmap"})
+    r.raise_for_status()
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 999))
+    return [c for p in pages if (c := accept(p))][:want]
+
+
+def one(title: str) -> dict | None:
+    r = requests.get(COMMONS, headers=UA, timeout=60, params={**INFO, "titles": title})
+    r.raise_for_status()
+    return next((accept(p) for p in (r.json().get("query") or {}).get("pages", {}).values()), None)
+
+
+def large(title: str) -> str:
+    """The address of a big version of one photo (posters and reels need sharp ones)."""
+    r = requests.get(COMMONS, headers=UA, timeout=60, params={"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
+                                                              "iiprop": "url", "iiurlwidth": 3840})
+    r.raise_for_status()
+    i = next(iter(r.json()["query"]["pages"].values()))["imageinfo"][0]
+    return i.get("thumburl") or i["url"]
+
+
+def fetch(url: str) -> Image.Image:
+    for n in range(4):
+        r = requests.get(url, headers=UA, timeout=90)
+        if r.status_code == 429:
+            time.sleep(20 * (n + 1))
+            continue
+        r.raise_for_status()
+        return ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB")
+    raise RuntimeError("Wikimedia is busy; run this again later.")
+
+
+def choice_sheet(pics: list[Image.Image], path: Path) -> None:
+    """All the photos found, numbered, so a better one can be picked."""
+    sheet = Image.new("RGB", (3 * 400, 2 * 300), "white")
+    d = ImageDraw.Draw(sheet)
+    for n, im in enumerate(pics[:6]):
+        x, y = n % 3 * 400, n // 3 * 300
+        sheet.paste(ImageOps.fit(im, (392, 292)), (x + 4, y + 4))
+        d.rectangle((x + 4, y + 4, x + 64, y + 60), fill=BLUE)
+        d.text((x + 34, y + 34), str(n + 1), font=font("baloo-2-800", 40), fill="white", anchor="mm")
+    sheet.save(path, quality=80)
+
+
+def prepare() -> int:
+    stories, photos, bad = load("stories.json", []), load("photos.json", {}), 0
+    for folder in ("photos", "cards", "choices"):
+        (ROOT / folder).mkdir(exist_ok=True)
+    posted = load("posted.json", {})
+    for n, s in enumerate(stories):
+        sid, own = s["id"], next((p for e in ("jpg", "jpeg", "png") if (p := ROOT / "photos" / f"my-{s['id']}.{e}").exists()), None)
+        if sid in posted:
+            continue
+        have, key = photos.get(sid, {}), f"{s['photo']['search']}#{s.get('pick', 1)}"
+        target = ROOT / "photos" / f"{sid}.jpg"
+        try:
+            if own:
+                photo, credit = ImageOps.exif_transpose(Image.open(own)).convert("RGB"), {"by": s["photo"].get("credit", ""), "own": True}
+            elif have.get("key") == key and target.exists():
+                photo, credit = Image.open(target).convert("RGB"), have
+            else:
+                found = candidates(s["photo"]["search"])
+                pick = s.get("pick", 1)
+                if len(found) < pick:
+                    raise RuntimeError(f"only {len(found)} free photos found for '{s['photo']['search']}'")
+                pics = []
+                for c in found:
+                    pics.append(fetch(c["image"]))
+                    time.sleep(1)
+                choice_sheet(pics, ROOT / "choices" / f"{sid}.jpg")
+                photo, credit = fetch(large(found[pick - 1]["title"])), {**found[pick - 1], "key": key}
+                photo.thumbnail((2700, 2700), Image.LANCZOS)
+                photo.save(target, quality=88)
+            photos[sid] = credit
+            card(s, photo, credit, n).save(ROOT / "cards" / f"{sid}.jpg", quality=92)
+            print(f"ready: {sid}  ({credit.get('title', 'own photo')}, {credit.get('license', '')})")
+        except Exception as e:  # noqa: BLE001  (one missing photo must not stop the others)
+            bad += 1
+            print(f"::warning::{sid}: no card yet. {e}")
+        save("photos.json", photos)
+    print(f"{len(stories) - bad} stories checked, {bad} without a card.")
+    return 0
+
+
+# ---------- the poster ----------
+
+# deep colour, bright colour
+LOOK = {"nature": ("#06382c", "#ffd22e"), "health": ("#0b2069", "#54f0cf"), "people": ("#6b0b2c", "#ffc233"),
+        "ideas": ("#3a1273", "#ff9ed2"), "place": ("#04243f", "#ffe14d")}
+
+
+def rgb(h):
+    return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+
+
+def wrap(d, text, f, width):
+    lines, line = [], ""
+    for w in text.split():
+        if line and d.textlength(f"{line} {w}", font=f) > width:
+            lines.append(line)
+            line = w
+        else:
+            line = f"{line} {w}".strip()
+    return lines + [line]
+
+
+def even(d, text, f, width):
+    """Wrap into lines of about the same length, so no word is left alone."""
+    best = wrap(d, text, f, width)
+    if len(best) < 2:
+        return best
+    while width > 200:
+        width -= 10
+        lines = wrap(d, text, f, width)
+        if len(lines) > len(best) or max(d.textlength(x, font=f) for x in lines) > width:
+            break
+        best = lines
+    return best
+
+
+def fit(d, text, name, biggest, width, smallest=40):
+    size = biggest
+    while size > smallest and d.textlength(text, font=font(name, size)) > width:
+        size -= 3
+    return font(name, size)
+
+
+def shade(im, color, top, solid, strength=1.0):
+    """Let the photo melt into a colour: clear at `top`, full at `solid` (works upwards too)."""
+    mask = Image.new("L", (1, H))
+    for y in range(H):
+        k = min(1, max(0, (y - top) / (solid - top)))
+        mask.putpixel((0, y), int(255 * strength * k * k * (3 - 2 * k)))
+    im.paste(Image.new("RGB", im.size, color), (0, 0), mask.resize(im.size))
+
+
+def lively(photo):
+    """A little more light, colour and sharpness, like a print."""
+    photo = ImageOps.autocontrast(photo, cutoff=(.5, .5), preserve_tone=True)
+    photo = ImageEnhance.Color(photo).enhance(1.18)
+    photo = ImageEnhance.Contrast(photo).enhance(1.05)
+    return photo.filter(ImageFilter.UnsharpMask(2, 60, 3))
+
+
+def dhaka(width, height):
+    """A woven band in the colours of Nepali dhaka cloth."""
+    cell, rows = 6, height // 6
+    cols = width // cell
+    im = Image.new("RGB", (cols, rows), "#15151a")
+    px, mid, step = im.load(), (rows - 1) / 2, rows * 2 - 2
+    ring = ("#ffffff", "#e8192c", "#ff9a1f", "#15151a", "#19a974", "#ffd22e", "#e8192c")
+    for x in range(cols):
+        n, cx = divmod(x, step)
+        for y in range(rows):
+            r = int(abs(cx - (step - 1) / 2) / 1.0 + abs(y - mid))
+            if r < rows - 1:
+                px[x, y] = rgb(ring[(r + n % 2 * 2) % len(ring)])
+            elif y in (0, rows - 1):
+                px[x, y] = rgb("#e8192c")
+    return im.resize((width, height), Image.NEAREST)
+
+
+def shadow_text(im, xy, text, f, fill, anchor="ls", blur=14, dark=170):
+    layer = Image.new("L", im.size, 0)
+    ImageDraw.Draw(layer).text((xy[0], xy[1] + 4), text, font=f, fill=dark, anchor=anchor)
+    im.paste(Image.new("RGB", im.size, "black"), (0, 0), layer.filter(ImageFilter.GaussianBlur(blur)))
+    ImageDraw.Draw(im).text(xy, text, font=f, fill=fill, anchor=anchor)
+
+
+def flag_image(code: str) -> Image.Image:
+    """All flags live in one file, because GitHub's website takes at most 100 files at a time."""
+    with zipfile.ZipFile(Path(__file__).resolve().parent / "flags.zip") as z:
+        return Image.open(io.BytesIO(z.read(f"{code}.png"))).convert("RGBA")
+
+
+def flags_of(s):
+    letters = [chr(ord(c) - 0x1F1E6 + 97) for c in s["flag"]]
+    return ["".join(letters[i:i + 2]) for i in range(0, len(letters), 2)]
+
+
+def country_tag(im, s, y=62):
+    size, x, big = 104, 56, 312
+    disc = Image.new("L", (big, big), 0)
+    ImageDraw.Draw(disc).ellipse((0, 0, big - 1, big - 1), fill=255)
+    for code in flags_of(s):
+        flag = flag_image(code)
+        ground = Image.new("RGBA", (big, big), "white")
+        side = 212 if code == "np" else big          # Nepal's flag is not a rectangle: show all of it
+        flag = flag.resize((side, side), Image.LANCZOS)
+        ground.alpha_composite(flag, ((big - side) // 2 + (28 if code == "np" else 0), (big - side) // 2))
+        ring = disc.resize((size + 14,) * 2, Image.LANCZOS)
+        im.paste("white", (x - 7, y - 7), ring)
+        im.paste(ground.convert("RGB").resize((size, size), Image.LANCZOS), (x, y), disc.resize((size, size), Image.LANCZOS))
+        x += size - 18
+    x += 18
+    d = ImageDraw.Draw(im)
+    f = fit(d, s["country"], "baloo-2-800", 64, W - 56 - x - 26)
+    shadow_text(im, (x + 26, y + size / 2 + 4), s["country"], f, "white", "lm", 12, 200)
+
+
+def arrow(d, x, y, size, fill):
+    w, t = size, max(8, size // 6)
+    d.line((x, y, x + w - t, y), fill=fill, width=t)
+    d.polygon([(x + w * .5, y - w * .36), (x + w, y), (x + w * .5, y + w * .36), (x + w * .5 - t * .2, y + w * .16), (x + w * .5 - t * .2, y - w * .16)], fill=fill)
+
+
+def footer(im, s, credit, bright):
+    """Who we are, where the fact comes from, who took the photo."""
+    band = dhaka(W, 54)
+    im.paste(band, (0, H - 54))
+    d, y = ImageDraw.Draw(im), H - 82
+    d.text((56, y), "The Better Nepal", font=font("baloo-2-800", 40), fill="white", anchor="ls")
+    f, small = font("mukta-600", 27), font("mukta-400", 23)
+    note = f"Photo: {credit['by']}" if credit.get("by") else ""
+    while note and d.textlength(note, font=small) > 560:
+        note = note[:-2].rstrip(" …") + "…"
+    d.text((W - 56, y - (28 if note else 0)), f"Source: {s.get('source_short') or s['source'].split(',')[0]}", font=f, fill=bright, anchor="rs")
+    d.text((W - 56, y), note, font=small, fill="#dfe6ee", anchor="rs")
+
+
+def card(s: dict, photo: Image.Image, credit: dict, n: int = 0) -> Image.Image:
+    deep, bright = LOOK[s["topic"]]
+    focus = tuple(s["photo"].get("focus", (.5, .5)))
+    place = s["topic"] == "place"
+    im = Image.new("RGB", (W, H), deep)
+    tall = H if place else 960
+    im.paste(lively(ImageOps.fit(photo, (W, tall), Image.LANCZOS, centering=focus)), (0, 0))
+    shade(im, "#000000", 330, 0, .62)
+    d = ImageDraw.Draw(im)
+
+    if place:                                   # a travel poster: the photo is the hero
+        shade(im, deep, 760, 1190)
+        f = fit(d, s["number"].upper(), "anton", 330, W - 112)
+        hf = font("baloo-2-700", 60)
+        lines = even(d, s["headline"], hf, W - 112)
+        y = H - 178 - (len(lines) - 1) * 66
+        for k, ln in enumerate(lines):
+            d.text((56, y + k * 66), ln, font=hf, fill="white", anchor="ls")
+        shadow_text(im, (56, y - 82), s["number"].upper(), f, bright, "ls", 26, 190)
+    else:                                       # good news: one giant number or a few giant words
+        shade(im, deep, 560, 930)
+        size = 70
+        while len(lines := even(d, s["headline"], font("baloo-2-700", size), W - 112)) > 2:
+            size -= 3
+        hf, gap = font("baloo-2-700", size), int(size * 1.08)
+        y = H - 178 - (len(lines) - 1) * gap
+        for k, ln in enumerate(lines):
+            d.text((56, y + k * gap), ln, font=hf, fill="white", anchor="ls")
+        y -= size + 30
+        lf = fit(d, s["number_label"], "mukta-600", 42, W - 112)
+        d.text((58, y), s["number_label"], font=lf, fill="white", anchor="ls")
+        y -= 84 if "," in s["number"].split(" → ")[-1] else 62
+        a, *b = s["number"].split(" → ")
+        if b:                                   # before is small, after is huge
+            sf = font("anton", 118)
+            aw = d.textlength(a, font=sf)
+            f = fit(d, b[0].upper(), "anton", 300, W - 112 - aw - 168)
+            d.text((56, y), a, font=sf, fill="white", anchor="ls")
+            arrow(d, 56 + aw + 34, y - 46, 92, "white")
+            shadow_text(im, (56 + aw + 160, y), b[0].upper(), f, bright, "ls", 24, 150)
+        else:
+            f = fit(d, a.upper(), "anton", 300, W - 112)
+            shadow_text(im, (56, y), a.upper(), f, bright, "ls", 24, 150)
+    country_tag(im, s)
+    footer(im, s, credit, bright)
+    return im
+
+
+# ---------- posting ----------
+
+TAGS = {"nature": "#Wildlife #Nature #GoodNews", "health": "#GoodNews #Health #Hope", "people": "#GoodNews #Inspiration #Kindness",
+        "ideas": "#GoodNews #GoodIdeas #Inspiration", "place": "#Travel #BeautifulPlaces #Nature"}
+
+
+def caption(s: dict, credit: dict) -> str:
+    """Short and sweet: what people see before "See more" comes first, the small print last."""
+    short = ""
+    for part in s["text"].split("\n\n"):
+        if short and len(short) + len(part) > 250:
+            break
+        short = f"{short}\n\n{part}".strip()
+    lands = re.split(r" and ", s["country"]) if len(flags_of(s)) > 1 else [s["country"]]
+    tags = " ".join("#" + "".join(w[:1].upper() + w[1:] for w in re.split(r"[^\w]+", c)) for c in lands)
+    love = "" if s["country"] == "Nepal" else "With love from Nepal 🇳🇵"
+    parts = [f"{s.get('icon') or s['flag']} {s['headline']}", short, f"{s['question']} 👇", " ".join(x for x in (s["hello"], love) if x),
+             f"{tags} {TAGS[s['topic']]} #TheBetterNepal" + ("" if s["country"] == "Nepal" else " #Nepal")]
+    if s.get("icon"):
+        parts[0] = f"{s['icon']} {s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
+    small = f"Source: {s['source']}, {s['source_url']}"
+    if credit.get("by"):
+        small += f"\nPhoto: {credit['by']}" + (f", {credit['license']}, via Wikimedia Commons (cropped, text added), {credit['page']}" if credit.get("license") else "")
+    return "\n\n".join([p for p in parts if p] + [small])
+
+
+AGAIN = timedelta(days=180)     # a good-news story may come back after this long
+
+
+def ready(stories, posted, now=None):
+    """New stories first; then the oldest ones that most people have forgotten."""
+    can = [s for s in stories if (ROOT / "cards" / f"{s['id']}.jpg").exists() and not s.get("skip")]
+    old = [s for s in can if now and s["id"] in posted and now - datetime.fromisoformat(posted[s["id"]]["time"]) > AGAIN]
+    return [s for s in can if s["id"] not in posted] + sorted(old, key=lambda s: posted[s["id"]]["time"])
+
+
+def next_post(stories, posted, photos, now):
+    """Good news and new places take turns. If one side has nothing, the other steps in."""
+    import auto
+    last = max(posted.items(), key=lambda p: p[1]["time"], default=("", {}))[0]
+    hand = ready(stories, posted, now)
+    def chosen():
+        s = hand[0]
+        return s, (ROOT / "cards" / f"{s['id']}.jpg").read_bytes(), photos.get(s["id"], {})
+    def fresh():
+        got = auto.new_story(now)
+        if not got:
+            return None
+        s, photo, credit = got
+        b = io.BytesIO()
+        card(s, photo, credit).save(b, "JPEG", quality=93)
+        return s, b.getvalue(), credit
+    if hand and last.startswith("auto-") or hand and not last:
+        return chosen()
+    return fresh() or (chosen() if hand else None)
+
+
+def post(now: datetime | None = None) -> int:
+    now = now or datetime.now(timezone.utc)
+    stories, posted, photos = load("stories.json", []), load("posted.json", {}), load("photos.json", {})
+    last = max((datetime.fromisoformat(p["time"]) for p in posted.values()), default=None)
+    a_day = 1 if os.environ.get("POSTS_A_DAY", "").strip() == "1" else 2
+    if last and now - last < GAPS[a_day]:
+        print(f"Already posted at {last:%Y-%m-%d %H:%M} UTC. Nothing to do.")
+        return 0
+    page, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
+    if os.environ.get("POSTING", "").strip().lower() != "on" or not (page and token):
+        print("Posting is off.")
+        return 0
+    got = next_post(stories, posted, photos, now)
+    if not got:
+        print("::error::Nothing could be prepared this time. The next run tries again.")
+        return 1
+    s, picture, credit = got
+    r = requests.post(f"{GRAPH}/{page}/photos", timeout=120, files={"source": ("card.jpg", picture, "image/jpeg")},
+                      data={"message": caption(s, credit), "alt_text_custom": f"{s['country']}: {s['headline']}. {s['number'].replace(' → ', ' to ')} {s['number_label']}".strip(), "access_token": token})
+    try:
+        d = r.json()
+    except ValueError:
+        d = {}
+    pid = d.get("post_id") or d.get("id")
+    if r.status_code != 200 or not pid:
+        print(f"::error::Facebook said {r.status_code}: {(d.get('error') or {}).get('message', 'no reason given')}")
+        return 1
+    posted[s["id"]] = {"time": now.isoformat(timespec="seconds"), "post": pid}
+    save("posted.json", posted)
+    if s["id"].startswith("auto-"):                     # words and photo credit only; reels use them later
+        save("auto.json", load("auto.json", []) + [{**s, "credit": credit}])
+    print(f"Posted {s['number']}, {s['country']} ({pid}).")
+    return 0
+
+
+if __name__ == "__main__":
+    what = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if what == "prepare":
+        sys.exit(prepare())
+    if what == "post":
+        sys.exit(post())
+    print(len(ready(load("stories.json", []), load("posted.json", {}))), "good-news and place stories not posted yet")

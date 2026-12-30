@@ -1,0 +1,222 @@
+import io
+import json
+import os
+import random
+import re
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+from PIL import Image
+
+import auto
+import reel
+import robot
+
+STORIES = json.loads((Path(__file__).parent / "stories.json").read_text(encoding="utf-8"))
+NEVER = re.compile(r"\b(president|prime minister|government|election|party|parliament|war|army|terror|killed|minister|religion)\b", re.I)
+
+
+class Stories(unittest.TestCase):
+    def test_every_story_is_complete_and_positive(self):
+        self.assertEqual(len({s["id"] for s in STORIES}), len(STORIES))
+        for s in STORIES:
+            with self.subTest(s["id"]):
+                self.assertIn(s["topic"], robot.LOOK)
+                self.assertTrue(all(robot.flag_image(c) for c in robot.flags_of(s)))
+                self.assertTrue(s["topic"] == "place" or s["number_label"])
+                for k in ("country", "flag", "number", "headline", "text", "question", "hello", "source"):
+                    self.assertTrue(s[k].strip())
+                self.assertTrue(s["source_url"].startswith("https://"))
+                self.assertIsNone(NEVER.search(" ".join((s["headline"], s["text"], s["question"]))))
+                self.assertNotRegex(s["id"], r"[^a-z0-9-]")
+
+    def test_neighbours_differ(self):
+        for a, b in zip(STORIES, STORIES[1:]):
+            self.assertNotEqual(a["country"], b["country"])
+            self.assertFalse(a["topic"] == b["topic"] == "health", (a["id"], b["id"]))
+
+
+class Posting(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.TemporaryDirectory()
+        self.root = Path(self.t.name)
+        (self.root / "cards").mkdir()
+        self.hand = [s["id"] for s in STORIES[:3]]
+        for i in self.hand:
+            Image.new("RGB", (10, 10)).save(self.root / "cards" / f"{i}.jpg")
+        (self.root / "stories.json").write_text(json.dumps(STORIES), encoding="utf-8")
+        self.n, self.works = 0, True
+        for target, name, new in ((robot, "ROOT", self.root), (auto, "new_story", self.fresh), (robot, "card", lambda *a: Image.new("RGB", (10, 10)))):
+            p = mock.patch.object(target, name, new)
+            p.start()
+            self.addCleanup(p.stop)
+        self.addCleanup(self.t.cleanup)
+        self.now = datetime(2027, 1, 5, 12, 23, tzinfo=timezone.utc)
+
+    def fresh(self, now=None):
+        self.n += 1
+        return ({**STORIES[1], "id": f"auto-Q{self.n}", "country": ["Peru", "Kenya", "Laos", "Chile", "Togo"][self.n % 5]}, Image.new("RGB", (10, 10)), {"title": "File:a.jpg", "by": "A", "license": "CC0", "page": "u"}) if self.works else None
+
+    def go(self, now, on="on", status=200, body=None):
+        r = mock.Mock(status_code=status)
+        r.json.return_value = body or {"post_id": "1_2"}
+        with mock.patch.dict(os.environ, {"FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t", "POSTING": on}), mock.patch.object(robot.requests, "post", return_value=r) as m:
+            return robot.post(now), m.call_count
+
+    def posted(self):
+        return sorted(robot.load("posted.json", {}).items(), key=lambda p: p[1]["time"])
+
+    def test_two_years_without_help(self):
+        t = self.now
+        for _ in range(730):
+            self.assertEqual(self.go(t), (0, 1))
+            self.assertEqual(self.go(t + timedelta(hours=2)), (0, 0))      # the backup run does nothing
+            self.assertEqual(self.go(t + timedelta(hours=13)), (0, 1))
+            t += timedelta(days=1)
+        self.assertGreater(self.n, 1400)
+        self.assertEqual(len(robot.load("auto.json", [])), self.n)
+        self.assertLess((self.root / "auto.json").stat().st_size, 2_500_000)
+
+    def test_they_take_turns(self):
+        for k in range(5):
+            self.go(self.now + timedelta(hours=12 * k))
+        self.assertEqual([i.startswith("auto-") for i, _ in self.posted()], [False, True, False, True, False])
+
+    def test_if_no_new_place_is_found_a_story_steps_in(self):
+        self.works = False
+        for k in range(3):
+            self.assertEqual(self.go(self.now + timedelta(hours=12 * k)), (0, 1))
+        self.assertEqual([i for i, _ in self.posted()], self.hand)
+        self.assertEqual(self.go(self.now + timedelta(hours=36)), (1, 0))       # red X: GitHub sends an email
+        self.assertEqual(self.go(self.now + timedelta(days=190)), (0, 1))       # after six months old stories return
+
+    def test_one_a_day_if_chosen(self):
+        with mock.patch.dict(os.environ, {"POSTS_A_DAY": "1"}):
+            self.assertEqual([self.go(self.now + timedelta(hours=h))[1] for h in (0, 13, 24)], [1, 0, 1])
+
+    def test_off_means_off_and_errors_are_not_recorded(self):
+        self.assertEqual(self.go(self.now, on=""), (0, 0))
+        self.assertEqual(self.go(self.now, status=400, body={"error": {"message": "no"}}), (1, 1))
+        self.assertFalse((self.root / "posted.json").exists())
+
+
+FACTS = ("Blue Lake is a lake in Peru. It is 1,200 metres long and lies at 4,100 metres above sea level. It is the largest lake in its region. "
+         "Many birds, including flamingos, live on its shores, and visitors come to see its bright blue water in the dry season.")
+
+
+class Automatic(unittest.TestCase):
+    def test_the_check_catches_made_up_things(self):
+        for good in ("A lake at 4,100 metres", "The largest lake in its region", "Would you swim here?", "Flamingos live near this forest"):
+            self.assertTrue(auto.honest(good, FACTS), good)
+        for bad in ("A lake 5,000 metres high", "The oldest lake of all", "The deepest water", "A battle was fought here", "The world's only blue lake", "See http://x.y", "A holy lake"):
+            self.assertFalse(auto.honest(bad, FACTS), bad)
+
+    def world(self, answer, facts=FACTS, key="k"):
+        """Pretend internet."""
+        def get(url, params=None, **k):
+            r = mock.Mock(status_code=200)
+            if url == auto.WIKI:
+                r.json.return_value = {"query": {"pages": {"1": {"extract": facts, "description": "lake", "fullurl": "https://en.wikipedia.org/wiki/Blue_Lake"}}}}
+            elif url == robot.COMMONS:
+                info = {"mime": "image/jpeg", "width": 3000, "height": 2000, "url": "http://i", "thumburl": "http://i", "descriptionurl": "https://c/x", "extmetadata": {"Artist": {"value": "Ana"}, "LicenseShortName": {"value": "CC BY 4.0"}}}
+                r.json.return_value = {"query": {"pages": {"1": {"title": "File:Blue Lake Peru.jpg", "index": 1, "imageinfo": [info]}}}}
+            elif "models?" in url:
+                r.json.return_value = {"models": [{"name": "models/gemini-3-flash-lite", "supportedGenerationMethods": ["generateContent"]}]}
+            else:
+                b = io.BytesIO()
+                Image.new("RGB", (1500, 1000), (20, 90, 200)).save(b, "JPEG")
+                r.content = b.getvalue()
+            return r
+        g = mock.Mock(status_code=200)
+        g.json.return_value = {"candidates": [{"content": {"parts": [{"text": json.dumps(answer)}]}}]}
+        with mock.patch.object(robot.requests, "get", get), mock.patch.object(robot.requests, "post", return_value=g), mock.patch.object(auto.time, "sleep"), \
+                mock.patch.dict(os.environ, {"GEMINI_API_KEY": key}):
+            return auto.build({"id": "Q1", "kind": "lake", "iso": "PE", "links": 20, "article": "Blue Lake (Peru)", "image": "File:Blue Lake Peru.jpg"}, random.Random(1))
+
+    GOOD = {"fit": True, "photo": 1, "x": 40, "y": 60, "hook": "Flamingos love this blue water", "text": "This lake lies 4,100 metres above the sea.", "question": "Would you swim here?"}
+
+    def test_a_good_answer_becomes_a_poster(self):
+        s, photo, credit = self.world(self.GOOD)
+        self.assertEqual((s["number"], s["headline"], s["country"], s["photo"]["focus"]), ("Blue Lake", "Flamingos love this blue water", "Peru", [.4, .6]))
+        self.assertEqual(robot.card(s, photo, credit).size, (1080, 1350))
+        c = robot.caption(s, credit)
+        for part in ("#Peru", "#Travel", "Source: Wikipedia", "Photo: Ana, CC BY 4.0"):
+            self.assertIn(part, c)
+        self.assertLess(len(c.split("Source:")[0]), 480)
+
+    def test_a_lie_or_a_missing_key_falls_back_to_the_article(self):
+        for got in (self.world({**self.GOOD, "text": "It is 9,999 metres deep."}), self.world(self.GOOD, key="")):
+            self.assertTrue(got[0]["text"].startswith("Blue Lake is a lake in Peru."))
+            self.assertEqual(got[0]["headline"], auto.PLAIN["lake"])
+
+    def test_unsuitable_places_are_left_out(self):
+        self.assertIsInstance(self.world(self.GOOD, facts=FACTS + " A battle took place here in 1880."), str)
+        self.assertIsInstance(self.world({**self.GOOD, "fit": False}), str)
+        self.assertIsInstance(self.world({**self.GOOD, "photo": 0}), str)
+
+    def test_every_country_has_a_flag_and_three_clues(self):
+        for iso, c in robot.load("countries.json", {}).items():
+            with self.subTest(c["name"]):
+                self.assertTrue(robot.flag_image(iso.lower()))
+                k = reel.clues(c)
+                self.assertEqual(len(k), 3)
+                self.assertNotIn(c["name"].lower(), " ".join(k).lower())
+
+    def test_reels_make_themselves(self):
+        lands = [c["name"] for c in robot.load("countries.json", {}).values()]
+        olds = [{**STORIES[1], "id": f"auto-Q{n}", "country": lands[n % 60], "credit": {"title": "File:a.jpg"}} for n in range(400)]
+        real, kinds, done = robot.load, [], {}
+        with mock.patch.object(robot, "load", lambda n, d: olds if n == "auto.json" else real(n, d)):
+            t = datetime(2027, 6, 1, tzinfo=timezone.utc)
+            for _ in range(75):
+                r = reel.automatic(done, t)
+                self.assertNotIn(r["id"], done)
+                done[r["id"]] = {"time": t.isoformat(), "reel": r}
+                kinds.append(r["kind"])
+                t += timedelta(days=2, hours=8)
+        self.assertEqual(kinds[:6], ["guess", "guess", "three"] * 2)
+        self.assertGreater(kinds.count("guess"), 40)
+
+
+class Photos(unittest.TestCase):
+    def test_only_free_licences(self):
+        for ok in ("CC BY-SA 4.0", "CC BY 2.0", "CC0", "Public domain"):
+            self.assertTrue(robot.FREE.match(ok))
+        for no in ("CC BY-NC 2.0", "CC BY-ND 3.0", "CC BY-NC-SA 4.0", "Fair use", "", "GFDL"):
+            self.assertFalse(robot.FREE.match(no))
+
+
+class Reels(unittest.TestCase):
+    REELS = json.loads((Path(__file__).parent / "reels.json").read_text(encoding="utf-8"))
+
+    def test_every_reel_is_complete(self):
+        S = {s["id"]: s for s in STORIES}
+        self.assertEqual(len({r["id"] for r in self.REELS}), len(self.REELS))
+        for r in self.REELS:
+            with self.subTest(r["id"]):
+                self.assertTrue(all(i in S for i in reel.ids(r)))
+                if r["kind"] == "guess":
+                    self.assertEqual(len(r["clues"]), 3)
+                    said = (" ".join(r["clues"]) + reel.caption(r)).replace("With love from Nepal", "").replace("#TheBetterNepal", "").lower()
+                    self.assertNotIn(S[r["story"]]["country"].lower(), said)       # the answer must not slip out
+                    self.assertIsNone(NEVER.search(said))
+                else:
+                    self.assertEqual(len(r["stories"]), 3)
+
+    def test_off_and_gap(self):
+        with mock.patch.dict(os.environ, {"POSTING": "", "FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t"}), mock.patch.object(reel, "make") as m:
+            self.assertEqual(reel.post(), 0)
+            m.assert_not_called()
+        now = datetime(2027, 1, 6, 15, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(robot, "ROOT", Path(t)), mock.patch.object(reel, "make") as m, \
+                mock.patch.dict(os.environ, {"POSTING": "on", "FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t"}):
+            (Path(t) / "posted-reels.json").write_text(json.dumps({"a": {"time": "2027-01-05T15:00:00+00:00", "video": "1"}}))
+            self.assertEqual(reel.post(now), 0)
+            m.assert_not_called()
+
+
+if __name__ == "__main__":
+    unittest.main()

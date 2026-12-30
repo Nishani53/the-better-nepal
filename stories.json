@@ -1,0 +1,831 @@
+[
+ {
+  "id": "nepal-tigers",
+  "country": "Nepal",
+  "flag": "🇳🇵",
+  "number": "121 → 429",
+  "number_label": "wild tigers, 2009 to 2026",
+  "headline": "Nepal brought its tigers back",
+  "text": "In 2009, Nepal counted only 121 wild tigers. The 2026 census found 429.\n\nBehind that number are park rangers, scientists and families living beside the forest, who worked at this for years.",
+  "question": "Have you ever seen a tiger in the wild?",
+  "hello": "बधाई छ नेपाल!",
+  "source": "IUCN",
+  "source_url": "https://iucn.org/story/202607/tiger-census-nepals-tiger-number-increases-429",
+  "photo": {
+   "search": "Bengal tiger Chitwan National Park Nepal"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-angel-falls",
+  "country": "Venezuela",
+  "flag": "🇻🇪",
+  "number": "Angel Falls",
+  "number_label": "",
+  "headline": "979 meters: the tallest waterfall on Earth",
+  "text": "The water falls so far that much of it turns to mist before it reaches the ground.\n\nAngel Falls drops 979 meters from the top of a flat mountain in Canaima National Park.",
+  "question": "Would you stand under it?",
+  "hello": "¡Saludos, Venezuela!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/701/",
+  "photo": {
+   "search": "Angel Falls Salto Angel"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "pakistan-markhor",
+  "country": "Pakistan",
+  "flag": "🇵🇰",
+  "number": "200 → 3,500+",
+  "number_label": "markhor in the Torghar Hills, 1984 to 2014",
+  "headline": "The mountain king is climbing again",
+  "text": "The markhor is Pakistan's national animal, a wild goat with horns like corkscrews.\n\nIn the Torghar Hills of Balochistan, only about 200 were left in 1984. By 2014, there were more than 3,500. The people of the hills run the conservation program themselves.\n\nFrom one mountain country to another: well done!",
+  "question": "Who is here from Pakistan? 🇵🇰",
+  "hello": "شاباش پاکستان!",
+  "source": "U.S. Fish and Wildlife Service",
+  "source_url": "https://www.fws.gov/press-release/2014-10/successful-conservation-efforts-result-reclassification-rare-pakistani",
+  "photo": {
+   "search": "Markhor Capra falconeri male"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-victoria-falls",
+  "country": "Zambia and Zimbabwe",
+  "flag": "🇿🇲🇿🇼",
+  "number": "Victoria Falls",
+  "number_label": "",
+  "headline": "You can see its mist from 20 km away",
+  "text": "Its other name is Mosi-oa-Tunya.\n\nHere the Zambezi River is more than 2 km wide. It drops into a deep gorge and throws up a cloud of mist full of rainbows.",
+  "question": "Who is here from Zambia or Zimbabwe?",
+  "hello": "Two countries, one wonder!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/509/",
+  "photo": {
+   "search": "Victoria Falls Zambezi rainbow aerial"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "brazil-tamarin",
+  "country": "Brazil",
+  "flag": "🇧🇷",
+  "number": "200 → 4,800",
+  "number_label": "golden lion tamarins in the wild",
+  "headline": "Brazil saved its golden monkey",
+  "text": "In the 1970s, only about 200 golden lion tamarins were left in the wild. A 2023 count found around 4,800.\n\nPeople in Brazil reconnected pieces of forest, brought monkeys back to the wild and even vaccinated them.",
+  "question": "Who is here from Brazil? 🇧🇷",
+  "hello": "Parabéns, Brasil!",
+  "source": "Golden Lion Tamarin Association, via AP",
+  "source_url": "https://phys.org/news/2023-08-brazil-endangered-golden-monkeys-recovered.pdf",
+  "photo": {
+   "search": "Golden lion tamarin Leontopithecus rosalia"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "egypt-malaria",
+  "country": "Egypt",
+  "flag": "🇪🇬",
+  "number": "Malaria-free",
+  "number_label": "certified by WHO in October 2024",
+  "headline": "Egypt ended an ancient disease",
+  "text": "Malaria was in Egypt in the time of the pharaohs. In October 2024, the World Health Organization certified Egypt malaria-free.\n\nIt took nearly 100 years of work, in a country of more than 100 million people.",
+  "question": "Who is here from Egypt? 🇪🇬",
+  "hello": "مبروك مصر!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/news/item/20-10-2024-egypt-is-certified-malaria-free-by-who",
+  "photo": {
+   "search": "Nile river Aswan felucca"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-everest",
+  "country": "Nepal",
+  "flag": "🇳🇵",
+  "number": "Everest",
+  "number_label": "",
+  "headline": "8,848 meters: the top of the world",
+  "text": "We call it Sagarmatha. Below it live the Sherpa people, the snow leopard and the red panda.\n\nThis is our home, and you are always welcome.",
+  "question": "Would you like to see it one day?",
+  "hello": "नेपालमा स्वागत छ!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/120/",
+  "photo": {
+   "search": "Mount Everest Sagarmatha National Park Nepal"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "bangladesh-boats",
+  "country": "Bangladesh",
+  "flag": "🇧🇩",
+  "number": "22,500+",
+  "number_label": "students taught on boats",
+  "headline": "When the water rises, the school floats",
+  "text": "In parts of Bangladesh, floods cut villages off from school. So an architect, Mohammed Rezwan, put the school on a boat.\n\nHis first floating school opened in 2002. Today these solar-powered boats pick children up near home, and more than 22,500 students have learned on them.",
+  "question": "Would you have loved a school like this?",
+  "hello": "অভিনন্দন বাংলাদেশ!",
+  "source": "Reuters",
+  "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-schools-in-boats-keep-learning-afloat",
+  "photo": {
+   "search": "floating school boat Bangladesh Shidhulai"
+  },
+  "pick": 1,
+  "topic": "people"
+ },
+ {
+  "id": "place-komodo",
+  "country": "Indonesia",
+  "flag": "🇮🇩",
+  "number": "Komodo",
+  "number_label": "",
+  "headline": "Real dragons live here",
+  "text": "The Komodo dragon is a giant lizard, and in the wild it lives only on a few islands in Indonesia.\n\nAbout 5,700 of them share these dry hills, white beaches and blue water.",
+  "question": "Would you dare to walk past one?",
+  "hello": "Salam, Indonesia!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/609/",
+  "photo": {
+   "search": "Komodo dragon Varanus komodoensis"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "niger-trees",
+  "country": "Niger",
+  "flag": "🇳🇪",
+  "number": "200 million",
+  "number_label": "trees brought back by farmers",
+  "headline": "Farmers turned dry land green",
+  "text": "In Niger, farmers stopped clearing the small shoots that grow from old tree stumps. They protected them instead.\n\nOver about 35 years, some 200 million trees came back. Most were never planted. The idea simply passed from farmer to farmer.",
+  "question": "What tree grows near your home?",
+  "hello": "Bravo, Niger !",
+  "source": "National Geographic",
+  "source_url": "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
+  "photo": {
+   "search": "Niger Maradi millet field trees parkland"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "tunisia-trachoma",
+  "country": "Tunisia",
+  "flag": "🇹🇳",
+  "number": "Sight saved",
+  "number_label": "trachoma beaten, May 2026",
+  "headline": "Tunisia finished a job it began long ago",
+  "text": "In May 2026, the World Health Organization confirmed that Tunisia had eliminated trachoma, an infection that can blind, as a public health problem.\n\nIt took decades of steady work.",
+  "question": "Who is here from Tunisia? 🇹🇳",
+  "hello": "مبروك تونس!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/news/item/14-05-2026-tunisia-validated-by-who-as-having-eliminated-trachoma-as-a-public-health-problem",
+  "photo": {
+   "search": "Sidi Bou Said Tunisia blue white"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-rice-terraces",
+  "country": "Philippines",
+  "flag": "🇵🇭",
+  "number": "Banaue",
+  "number_label": "",
+  "headline": "2,000 years of farming, carved into mountains",
+  "text": "The Ifugao people shaped these mountains into rice fields and passed the skill from parents to children for 2,000 years.\n\nIn Nepal we farm on terraces too, so we know how much work this is. Respect!",
+  "question": "Does your family grow rice?",
+  "hello": "Mabuhay, Philippines!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/722/",
+  "photo": {
+   "search": "Batad rice terraces Ifugao"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "bolivia-cablecar",
+  "country": "Bolivia",
+  "flag": "🇧🇴",
+  "number": "33 km",
+  "number_label": "of cable cars above the city",
+  "headline": "A city that flies to work",
+  "text": "In La Paz and El Alto, people go to work by cable car. The network has 10 lines and about 33 km of cable, high in the Andes.\n\nGuinness World Records lists it as the largest public transport cable car network in the world.",
+  "question": "Would you ride this every morning?",
+  "hello": "¡Felicidades, Bolivia!",
+  "source": "Guinness World Records",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/451860-largest-public-transit-cable-car-network",
+  "photo": {
+   "search": "Mi Teleférico La Paz cable car"
+  },
+  "pick": 1,
+  "topic": "ideas"
+ },
+ {
+  "id": "place-lencois",
+  "country": "Brazil",
+  "flag": "🇧🇷",
+  "number": "Lençóis",
+  "number_label": "",
+  "headline": "It looks like a desert, but it is full of lakes",
+  "text": "In northeastern Brazil, rain fills the spaces between white sand dunes. Thousands of steps of sand, then suddenly a blue lagoon.\n\nThese are the largest dunes in South America.",
+  "question": "Swim or climb: what would you do first?",
+  "hello": "Que lindo, Brasil!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1611/",
+  "photo": {
+   "search": "Lençóis Maranhenses lagoons dunes"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "rwanda-drones",
+  "country": "Rwanda",
+  "flag": "🇷🇼",
+  "number": "79 minutes",
+  "number_label": "faster, on average, than by road",
+  "headline": "Blood that arrives from the sky",
+  "text": "Rwanda is a country of hills, like ours. When a clinic needs blood quickly, a drone can bring it.\n\nA study of more than 12,000 deliveries found that drones were 79 minutes faster on average. Much less blood was wasted, too.",
+  "question": "Where in your country would this help most?",
+  "hello": "Murakoze, Rwanda!",
+  "source": "The Lancet Global Health, via UBC",
+  "source_url": "https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/",
+  "photo": {
+   "search": "Zipline drone Rwanda"
+  },
+  "pick": 1,
+  "topic": "ideas"
+ },
+ {
+  "id": "srilanka-malaria",
+  "country": "Sri Lanka",
+  "flag": "🇱🇰",
+  "number": "Malaria-free",
+  "number_label": "certified by WHO in 2016",
+  "headline": "Sri Lanka showed it can be done",
+  "text": "In 2016, the World Health Organization certified Sri Lanka malaria-free.\n\nThat means no one had caught malaria inside the country for at least three years in a row. Thank you to every health worker who made it happen.",
+  "question": "Who is here from Sri Lanka? 🇱🇰",
+  "hello": "සුබ පැතුම් ශ්‍රී ලංකා! வாழ்த்துக்கள் இலங்கை!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+  "photo": {
+   "search": "Sri Lanka tea plantation Nuwara Eliya"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-namib",
+  "country": "Namibia",
+  "flag": "🇳🇦",
+  "number": "Namib",
+  "number_label": "",
+  "headline": "A desert that drinks fog",
+  "text": "Almost no rain falls here. Fog rolls in from the sea, and plants and animals live on its tiny drops.\n\nIt is the only coastal desert in the world with great dune fields shaped by fog.",
+  "question": "Have you ever seen a desert?",
+  "hello": "Greetings, Namibia!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1430/",
+  "photo": {
+   "search": "Sossusvlei dunes Namib"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "kazakhstan-saiga",
+  "country": "Kazakhstan",
+  "flag": "🇰🇿",
+  "number": "4.6 million",
+  "number_label": "saiga antelope in 2026",
+  "headline": "From almost gone to millions",
+  "text": "The saiga is an antelope with one of the funniest noses in nature. In the early 2000s, fewer than 25,000 were left in Kazakhstan.\n\nThe 2026 count found more than 4.6 million.",
+  "question": "Had you heard of the saiga before today?",
+  "hello": "Жарайсың, Қазақстан!",
+  "source": "The Astana Times",
+  "source_url": "https://astanatimes.com/2026/06/kazakhstans-saiga-population-surpasses-4-6-million/",
+  "photo": {
+   "search": "Saiga tatarica antelope"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-cappadocia",
+  "country": "Türkiye",
+  "flag": "🇹🇷",
+  "number": "Cappadocia",
+  "number_label": "",
+  "headline": "A valley shaped by wind and water",
+  "text": "Wind and water carved these strange towers, and people carved homes into them. Whole towns were even dug under the ground.\n\nSome of these homes go back to the 4th century.",
+  "question": "Would you sleep in a cave house?",
+  "hello": "Selam, Türkiye!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/357/",
+  "photo": {
+   "search": "Cappadocia Göreme fairy chimneys balloons"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "nepal-forests",
+  "country": "Nepal",
+  "flag": "🇳🇵",
+  "number": "26% → 45%",
+  "number_label": "of the land under forest, 1992 to 2016",
+  "headline": "Villages grew Nepal's forests back",
+  "text": "Nepal gave many of its forests to the villages that depend on them. People made their own rules, watched over the trees and let them grow.\n\nBetween 1992 and 2016, forest cover went from 26 percent to 45 percent of the country.",
+  "question": "Is there a forest near your village?",
+  "hello": "बधाई छ नेपाल!",
+  "source": "NASA Earth Observatory",
+  "source_url": "https://science.nasa.gov/earth/earth-observatory/how-nepal-regenerated-its-forests-150937/",
+  "photo": {
+   "search": "Nepal hills forest village Kaski"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "senegal-trachoma",
+  "country": "Senegal",
+  "flag": "🇸🇳",
+  "number": "Sight saved",
+  "number_label": "trachoma beaten, July 2025",
+  "headline": "Senegal is protecting its children's eyes",
+  "text": "Trachoma is an infection that can make people blind. In July 2025, the World Health Organization confirmed that Senegal had eliminated it as a public health problem.\n\nIt was the ninth country in WHO's African Region to do it.",
+  "question": "Who is here from Senegal? 🇸🇳",
+  "hello": "Jërëjëf, Senegal!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/news/item/15-07-2025-senegal-joins-growing-list-of-countries-that-have-eliminated-trachoma",
+  "photo": {
+   "search": "baobab Senegal landscape"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-machu-picchu",
+  "country": "Peru",
+  "flag": "🇵🇪",
+  "number": "Machu Picchu",
+  "number_label": "",
+  "headline": "A city built among the clouds",
+  "text": "The Inca built it 2,430 meters above the sea, on a green mountain in the Andes.\n\nIts walls and terraces look as if they grew out of the rock.",
+  "question": "Is this on your list?",
+  "hello": "¡Saludos, Perú!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/274/",
+  "photo": {
+   "search": "Machu Picchu Peru"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "paraguay-orchestra",
+  "country": "Paraguay",
+  "flag": "🇵🇾",
+  "number": "Trash to music",
+  "number_label": "the Recycled Orchestra of Cateura",
+  "headline": "They made violins out of trash",
+  "text": "Beside a landfill near Asunción, a music teacher had more students than instruments. So people there built violins, cellos and flutes from things others had thrown away.\n\nThe children became the Recycled Orchestra, and went on to play in other countries.",
+  "question": "What instrument would you like to play?",
+  "hello": "¡Felicidades, Paraguay!",
+  "source": "NPR",
+  "source_url": "https://www.npr.org/sections/deceptivecadence/2016/09/14/493794763/from-trash-to-triumph-the-recycled-orchestra",
+  "photo": {
+   "search": "Recycled Orchestra Cateura instruments"
+  },
+  "pick": 1,
+  "topic": "people"
+ },
+ {
+  "id": "place-kenya-lakes",
+  "country": "Kenya",
+  "flag": "🇰🇪",
+  "number": "Lake Bogoria",
+  "number_label": "",
+  "headline": "Flamingos paint the lake pink",
+  "text": "Three lakes in Kenya's Great Rift Valley are the most important feeding place in the world for the lesser flamingo.\n\nAbout 1.5 million of them move from one lake to another.",
+  "question": "What is your favorite bird?",
+  "hello": "Jambo, Kenya!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1060/",
+  "photo": {
+   "search": "flamingos Lake Bogoria Kenya"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "vietnam-cave",
+  "country": "Vietnam",
+  "flag": "🇻🇳",
+  "number": "Son Doong",
+  "number_label": "the world's largest cave",
+  "headline": "A villager heard a river inside the mountain",
+  "text": "Around 1990, a local man named Ho Khanh found a huge opening in the forest, with clouds and the sound of a river inside. Years later he led explorers back to it.\n\nIt was Son Doong, now known as the largest cave in the world. Small, careful tours to the area's caves have brought about 500 jobs.",
+  "question": "Would you go inside?",
+  "hello": "Chúc mừng Việt Nam!",
+  "source": "AFP",
+  "source_url": "https://www.ibtimes.com/tourism-track-worlds-largest-cave-3126074",
+  "photo": {
+   "search": "Hang Son Doong cave"
+  },
+  "pick": 1,
+  "topic": "people"
+ },
+ {
+  "id": "capeverde-malaria",
+  "country": "Cabo Verde",
+  "flag": "🇨🇻",
+  "number": "Malaria-free",
+  "number_label": "certified by WHO in 2024",
+  "headline": "Ten islands, one big victory",
+  "text": "In 2024, the World Health Organization certified Cabo Verde malaria-free.\n\nA small island nation in the Atlantic showed the world that it can be done.",
+  "question": "Who is here from Cabo Verde? 🇨🇻",
+  "hello": "Parabéns, Cabo Verde!",
+  "source": "World Health Organization",
+  "source_url": "https://afro.who.int/countries/cabo-verde/news/who-certifies-cabo-verde-malaria-free-marking-historic-milestone-fight-against-malaria",
+  "photo": {
+   "search": "Santo Antão Cape Verde mountains coast"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-tsingy",
+  "country": "Madagascar",
+  "flag": "🇲🇬",
+  "number": "Tsingy",
+  "number_label": "",
+  "headline": "A forest made of stone",
+  "text": "Rain cut this limestone into thousands of sharp needles. Below them are forests where rare lemurs live.\n\nThere are few places like it on Earth.",
+  "question": "Would you cross it on a rope bridge?",
+  "hello": "Salama, Madagascar!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/494/",
+  "photo": {
+   "search": "Tsingy de Bemaraha Madagascar"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "costarica-forest",
+  "country": "Costa Rica",
+  "flag": "🇨🇷",
+  "number": "26% → over half",
+  "number_label": "of the land under forest since 1983",
+  "headline": "Costa Rica grew its forest back",
+  "text": "In 1983, forest covered just 26 percent of Costa Rica. Today it covers more than half.\n\nThe World Bank calls it the first tropical country to stop and reverse the loss of its forests.",
+  "question": "Forest, beach or mountain: which one are you?",
+  "hello": "¡Pura vida, Costa Rica!",
+  "source": "World Bank",
+  "source_url": "https://www.worldbank.org/en/news/feature/2016/05/31/accounting-reveals-that-costa-ricas-forest-wealth-is-greater-than-expected",
+  "photo": {
+   "search": "Costa Rica rainforest Monteverde cloud forest"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-kaziranga",
+  "country": "India",
+  "flag": "🇮🇳",
+  "number": "Kaziranga",
+  "number_label": "",
+  "headline": "Home of the most one-horned rhinos on Earth",
+  "text": "This park in Assam has more one-horned rhinos than any other place in the world. Tigers and elephants live here too.\n\nNepal protects the same rhino. Hello, neighbor!",
+  "question": "Have you seen a rhino?",
+  "hello": "नमस्ते भारत!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/337/",
+  "photo": {
+   "search": "Indian rhinoceros Kaziranga"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "tanzania-rats",
+  "country": "Tanzania",
+  "flag": "🇹🇿",
+  "number": "109 landmines",
+  "number_label": "found by one rat named Ronin",
+  "headline": "The smallest heroes in the world",
+  "text": "Ronin is an African giant pouched rat, born and trained in Tanzania. Working in Cambodia, he sniffed out 109 landmines and set a Guinness World Record.\n\nHe is too light to set one off. Every one he finds makes the land safe to walk on again.",
+  "question": "What name would you give a hero rat?",
+  "hello": "Hongera, Tanzania!",
+  "source": "APOPO",
+  "source_url": "https://apopo.org/?p=216019",
+  "photo": {
+   "search": "APOPO HeroRAT giant pouched rat"
+  },
+  "pick": 1,
+  "topic": "people"
+ },
+ {
+  "id": "palau-pledge",
+  "country": "Palau",
+  "flag": "🇵🇼",
+  "number": "One promise",
+  "number_label": "signed by every visitor",
+  "headline": "To enter Palau, you make a promise",
+  "text": "When you arrive in Palau, a promise is stamped in your passport, and you sign it. It was written with the help of the islands' children.\n\nVisitors promise them that they will protect their home. No country had done this before.",
+  "question": "Should every country do this?",
+  "hello": "Sulang, Palau!",
+  "source": "National Geographic",
+  "source_url": "https://www.nationalgeographic.com/travel/destinations/oceania/palau/passport-stamp-ecotourism-pledge/",
+  "photo": {
+   "search": "Palau Rock Islands aerial"
+  },
+  "pick": 1,
+  "topic": "ideas"
+ },
+ {
+  "id": "place-ha-long",
+  "country": "Vietnam",
+  "flag": "🇻🇳",
+  "number": "Ha Long Bay",
+  "number_label": "",
+  "headline": "1,600 islands rising out of the sea",
+  "text": "Most of these islands are so steep that nobody lives on them.\n\nJust stone, trees, green water and small boats.",
+  "question": "Who would you take on this boat?",
+  "hello": "Xin chào, Việt Nam!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/672/",
+  "photo": {
+   "search": "Ha Long Bay Vietnam"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "oman-oryx",
+  "country": "Oman",
+  "flag": "🇴🇲",
+  "number": "Back home",
+  "number_label": "since 1982",
+  "headline": "The white oryx came home to the desert",
+  "text": "By 1972, the Arabian oryx was gone from the wild. A few lived on in zoos and private herds.\n\nIn 1982, Oman brought them back to the desert. Other countries in the region followed, and by 2011 about 1,000 were living in the wild.",
+  "question": "Who is here from Oman? 🇴🇲",
+  "hello": "مبروك عُمان!",
+  "source": "IUCN",
+  "source_url": "https://iucn.org/sites/default/files/import/downloads/arabian_oryx_factsheet.pdf",
+  "photo": {
+   "search": "Arabian oryx Oryx leucoryx desert"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-okavango",
+  "country": "Botswana",
+  "flag": "🇧🇼",
+  "number": "Okavango",
+  "number_label": "",
+  "headline": "A river that never reaches the sea",
+  "text": "The Okavango River flows into the land and spreads out into a giant green delta. Its flood comes in the dry season, just when the animals need it most.\n\nIt was the 1,000th place on UNESCO's World Heritage List.",
+  "question": "Which animal would you look for first?",
+  "hello": "Dumela, Botswana!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1432/",
+  "photo": {
+   "search": "Okavango Delta aerial elephants"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "india-trachoma",
+  "country": "India",
+  "flag": "🇮🇳",
+  "number": "Sight saved",
+  "number_label": "trachoma beaten, October 2024",
+  "headline": "India beat a disease that steals sight",
+  "text": "In October 2024, the World Health Organization confirmed that India had eliminated trachoma, an infection that can blind, as a public health problem.\n\nNepal and Myanmar had done it before. Now our neighbor has too.",
+  "question": "Who is here from India? 🇮🇳",
+  "hello": "बधाई हो भारत!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india",
+  "photo": {
+   "search": "Kerala backwaters houseboat"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-socotra",
+  "country": "Yemen",
+  "flag": "🇾🇪",
+  "number": "Socotra",
+  "number_label": "",
+  "headline": "Trees you will find nowhere else",
+  "text": "The dragon's blood tree looks like an umbrella turned inside out. It grows on the island of Socotra.\n\nMore than a third of the island's 825 plant species live nowhere else in the world.",
+  "question": "Have you ever seen a tree like this?",
+  "hello": "سلام يا سقطرى!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1263/",
+  "photo": {
+   "search": "Dragon blood tree Socotra Dracaena cinnabari"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "ghana-trachoma",
+  "country": "Ghana",
+  "flag": "🇬🇭",
+  "number": "Sight saved",
+  "number_label": "trachoma beaten",
+  "headline": "Ghana won a fight for its people's eyes",
+  "text": "Trachoma is an infection that can make people blind. Ghana is one of the countries that the World Health Organization has confirmed as having eliminated it as a public health problem.\n\nBehind every success like this are nurses, teachers and volunteers.",
+  "question": "Who is here from Ghana? 🇬🇭",
+  "hello": "Ayekoo, Ghana!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
+  "photo": {
+   "search": "Kakum National Park canopy walkway Ghana"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "jamaica-iguana",
+  "country": "Jamaica",
+  "flag": "🇯🇲",
+  "number": "Not extinct!",
+  "number_label": "found again in 1990",
+  "headline": "Everyone thought it was gone",
+  "text": "For decades, people believed the Jamaican iguana was extinct. Then, in 1990, a hunter's dog found one alive in the Hellshire Hills.\n\nSince then, Hope Zoo in Kingston has raised young iguanas until they are big enough to be safe. At least 500 have gone back to the wild.",
+  "question": "Who is here from Jamaica? 🇯🇲",
+  "hello": "Big up, Jamaica!",
+  "source": "Oryx, Cambridge University Press",
+  "source_url": "https://www.cambridge.org/core/product/902AC895CD64A2A8F85ACB5FBF891BA9/core-reader",
+  "photo": {
+   "search": "Jamaican iguana Cyclura collei"
+  },
+  "pick": 1,
+  "topic": "nature",
+  "source_short": "Oryx journal"
+ },
+ {
+  "id": "place-wulingyuan",
+  "country": "China",
+  "flag": "🇨🇳",
+  "number": "Wulingyuan",
+  "number_label": "",
+  "headline": "3,000 towers of stone",
+  "text": "In Hunan, more than 3,000 thin stone pillars stand in the mist. Many are over 200 meters high.\n\nBetween them are streams, pools and waterfalls.",
+  "question": "Does it look real to you?",
+  "hello": "你好，中国！",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/640/",
+  "photo": {
+   "search": "Wulingyuan Zhangjiajie pillars mist"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "timorleste-malaria",
+  "country": "Timor-Leste",
+  "flag": "🇹🇱",
+  "number": "Malaria-free",
+  "number_label": "certified by WHO in 2025",
+  "headline": "A young country, a huge success",
+  "text": "Timor-Leste is one of the youngest countries in the world. In 2025, the World Health Organization certified it malaria-free.",
+  "question": "Who is here from Timor-Leste? 🇹🇱",
+  "hello": "Parabéns, Timor-Leste!",
+  "source": "World Health Organization",
+  "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+  "photo": {
+   "search": "Timor-Leste Jaco island beach"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "bhutan-forest",
+  "country": "Bhutan",
+  "flag": "🇧🇹",
+  "number": "60% forest",
+  "number_label": "promised in its constitution",
+  "headline": "The country that promised its forests",
+  "text": "Bhutan's constitution says that at least 60 percent of the land must stay under forest, for all time. Today it is about 70 percent.\n\nThose trees take in more carbon than the whole country gives out. Thank you, Himalayan neighbor.",
+  "question": "Would you visit Bhutan?",
+  "hello": "Tashi Delek, Bhutan!",
+  "source": "World Bank",
+  "source_url": "https://blogs.worldbank.org/en/climatechange/dragons-data-and-clouds-bhutans-journey-carbon-markets-technology-and-resilient",
+  "photo": {
+   "search": "Bhutan forest valley mountains"
+  },
+  "pick": 1,
+  "topic": "nature"
+ },
+ {
+  "id": "place-bwindi",
+  "country": "Uganda",
+  "flag": "🇺🇬",
+  "number": "Bwindi",
+  "number_label": "",
+  "headline": "Almost half of all mountain gorillas live here",
+  "text": "In this thick forest in Uganda, families of mountain gorillas eat, play and look after their babies.\n\nA count published in 2018 found 459 of them here.",
+  "question": "What would you say to a gorilla?",
+  "hello": "Webale, Uganda!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/682/",
+  "photo": {
+   "search": "Mountain gorilla Bwindi"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "fiji-trachoma",
+  "country": "Fiji",
+  "flag": "🇫🇯",
+  "number": "Sight saved",
+  "number_label": "trachoma beaten, October 2025",
+  "headline": "Good news from the Pacific",
+  "text": "In October 2025, Fiji was confirmed by the World Health Organization as having eliminated trachoma, an infection that can blind, as a public health problem.\n\nSmall islands, big hearts, and healthy eyes.",
+  "question": "Who is here from Fiji? 🇫🇯",
+  "hello": "Vinaka, Fiji!",
+  "source": "International Coalition for Trachoma Control",
+  "source_url": "https://www.trachomacoalition.org/news-blogs/global-progress-towards-trachoma-elimination-continues-who-reports",
+  "photo": {
+   "search": "Fiji island Yasawa beach"
+  },
+  "pick": 1,
+  "topic": "health"
+ },
+ {
+  "id": "place-galapagos",
+  "country": "Ecuador",
+  "flag": "🇪🇨",
+  "number": "Galápagos",
+  "number_label": "",
+  "headline": "Islands where the animals made their own rules",
+  "text": "Giant tortoises, swimming iguanas and birds that forgot how to fly: life here went its own way, about 1,000 km from the mainland.\n\nIn 1978, it was the first place on UNESCO's World Heritage List.",
+  "question": "Which one would you like to meet?",
+  "hello": "¡Saludos, Ecuador!",
+  "source": "UNESCO World Heritage Centre",
+  "source_url": "https://whc.unesco.org/en/list/1/",
+  "photo": {
+   "search": "Galápagos giant tortoise"
+  },
+  "pick": 1,
+  "topic": "place"
+ },
+ {
+  "id": "colombia-corridors",
+  "country": "Colombia",
+  "flag": "🇨🇴",
+  "number": "Up to 2°C",
+  "number_label": "cooler, thanks to trees",
+  "headline": "Medellín planted shade",
+  "text": "The city of Medellín was getting hotter. So people planted long green corridors of trees and flowers beside its roads and streams.\n\nReports say temperatures fell by about 2°C. It is good for birds, too, and a much nicer way to walk to work.",
+  "question": "Which street in your city needs trees?",
+  "hello": "¡Felicidades, Colombia!",
+  "source": "World Economic Forum",
+  "source_url": "https://www.weforum.org/stories/2024/01/nature-positive-cities-tackle-extreme-heat/",
+  "photo": {
+   "search": "Medellín Colombia green trees city"
+  },
+  "pick": 1,
+  "topic": "ideas"
+ },
+ {
+  "id": "elsalvador-health",
+  "country": "El Salvador",
+  "flag": "🇸🇻",
+  "number": "Two victories",
+  "number_label": "malaria and trachoma",
+  "headline": "A small country with two big wins",
+  "text": "In 2021, El Salvador was certified malaria-free. In July 2026, the World Health Organization confirmed that it had also eliminated trachoma, an infection that can blind, as a public health problem.",
+  "question": "Who is here from El Salvador? 🇸🇻",
+  "hello": "¡Felicidades, El Salvador!",
+  "source": "Pan American Health Organization",
+  "source_url": "https://www.paho.org/en/news/13-7-2026-salvador-validated-who-having-eliminated-trachoma-public-health-problem",
+  "photo": {
+   "search": "Santa Ana volcano El Salvador crater lake"
+  },
+  "pick": 1,
+  "topic": "health"
+ }
+]
