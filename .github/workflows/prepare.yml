@@ -1,0 +1,40 @@
+name: 1 Prepare photos and cards
+
+# Finds free photos and draws the cards. It never posts anything.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: better-nepal
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v test_robot
+      - run: python robot.py prepare
+      - name: Sample posters of automatic places
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python auto.py samples 12
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in photos cards choices samples photos.json places.json rejected.json; do [ -e $f ] && git add $f; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Photos and cards"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1

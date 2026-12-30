@@ -1,0 +1,79 @@
+name: 3 Reel
+
+# A reel on Monday, Wednesday and Friday, about 8:40 pm in Nepal. The later time is a backup.
+# "Run workflow" makes a preview to download; it posts only if you untick "preview".
+on:
+  schedule:
+    - cron: "53 14 * * 1,3,5"
+    - cron: "53 17 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Preview only (do not post)"
+        type: boolean
+        default: true
+      id:
+        description: "Which reel to preview (empty: the next one)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal-reels
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Video tool
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            pip install imageio-ffmpeg
+            mkdir -p "$HOME/bin"
+            ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"
+            echo "$HOME/bin" >> "$GITHUB_PATH"
+          fi
+      - name: Make a preview
+        if: github.event_name == 'workflow_dispatch' && inputs.preview
+        env:
+          REEL: ${{ inputs.id }}
+        run: python reel.py preview "$REEL"
+      - name: Keep the preview for download
+        if: github.event_name == 'workflow_dispatch' && inputs.preview
+        uses: actions/upload-artifact@v6
+        with:
+          name: reel-preview
+          path: reel-preview.mp4
+          retention-days: 7
+      - name: Make and post
+        if: github.event_name != 'workflow_dispatch' || !inputs.preview
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POSTING: ${{ vars.POSTING }}
+        run: python reel.py post
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f posted-reels.json ] || exit 0
+          git add posted-reels.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted a reel"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable reel.yml -R "$GITHUB_REPOSITORY"
