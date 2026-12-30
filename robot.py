@@ -541,8 +541,36 @@ def next_post(stories, posted, photos, now):
     return new
 
 
+def token_days(token: str, now: datetime) -> int | None:
+    """Asks Facebook when the token ends. Writes only the date, never the token. Returns the days left, or None if it never ends."""
+    try:
+        d = requests.get(f"{GRAPH}/debug_token", params={"input_token": token, "access_token": token}, timeout=30).json().get("data") or {}
+    except (requests.RequestException, ValueError, AttributeError) as e:
+        print(f"Token check: no answer ({type(e).__name__})")      # only the kind of error: its text would hold the token
+        return None
+    if "expires_at" not in d:
+        print("Token check: Facebook did not say")
+        return None
+    day = lambda t: f"{datetime.fromtimestamp(t, timezone.utc):%Y-%m-%d}" if t else "Never"
+    note = f"Type: {str(d.get('type', '?')).title()}\nWorks: {'Yes' if d.get('is_valid') else 'No'}\nExpires: {day(d['expires_at'])}\nData access until: {day(d.get('data_access_expires_at'))}\n"
+    print("Token check. " + note.strip().replace("\n", ", "))
+    (ROOT / "choices").mkdir(exist_ok=True)
+    (ROOT / "choices" / "token-check.txt").write_text(note, encoding="utf-8")
+    return (datetime.fromtimestamp(d["expires_at"], timezone.utc) - now).days if d["expires_at"] else None
+
+
 def post(now: datetime | None = None) -> int:
     now = now or datetime.now(timezone.utc)
+    key = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    left = token_days(key, now) if key else None
+    done = publish(now)
+    if left is not None and left <= 14:         # a red run makes GitHub send an email
+        print(f"::error::The Facebook token ends in {left} days. Make a new one and save it as FB_PAGE_TOKEN.")
+        return 1
+    return done
+
+
+def publish(now: datetime) -> int:
     stories, posted, photos = load("stories.json", []), load("posted.json", {}), load("photos.json", {})
     last = max((datetime.fromisoformat(p["time"]) for p in posted.values()), default=None)
     a_day = 1 if os.environ.get("POSTS_A_DAY", "").strip() == "1" else 2

@@ -14,6 +14,18 @@ from PIL import Image
 import auto
 import reel
 import robot
+import share
+
+TOKEN_DAYS = robot.token_days
+
+
+def setUpModule():
+    robot.token_days = lambda token, now: None          # the other tests never ask Facebook
+
+
+def tearDownModule():
+    robot.token_days = TOKEN_DAYS
+
 
 STORIES = json.loads((Path(__file__).parent / "stories.json").read_text(encoding="utf-8"))
 NEVER = re.compile(r"\b(president|prime minister|government|election|party|parliament|war|army|terror|killed|minister|religion)\b", re.I)
@@ -344,6 +356,63 @@ class Framing(unittest.TestCase):
     def test_no_claims_about_where_humans_came_from(self):
         self.assertFalse(auto.honest("Where humans first began to evolve", "humans first began to evolve here"))
 
+
+class Token(unittest.TestCase):
+    NOW = datetime(2027, 1, 1, tzinfo=timezone.utc)
+
+    def check(self, data, published=0):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(robot, "ROOT", Path(d)), mock.patch.dict(os.environ, {"FB_PAGE_TOKEN": "SECRET"}), \
+                mock.patch.object(robot, "token_days", TOKEN_DAYS), mock.patch.object(robot, "publish", return_value=published), mock.patch.object(robot.requests, "get") as get, mock.patch("builtins.print") as said:
+            get.return_value.json.return_value = data
+            if isinstance(data, Exception):
+                get.side_effect = data
+            code = robot.post(self.NOW)
+            f = Path(d) / "choices" / "token-check.txt"
+            text = f.read_text() if f.exists() else ""
+            self.assertNotIn("SECRET", text + str(said.call_args_list))
+            return code, text
+
+    def test_never(self):
+        code, text = self.check({"data": {"type": "PAGE", "is_valid": True, "expires_at": 0, "data_access_expires_at": 0}})
+        self.assertEqual(code, 0)
+        self.assertIn("Type: Page\nWorks: Yes\nExpires: Never", text)
+
+    def test_warning_comes_two_weeks_before(self):
+        end = int(self.NOW.timestamp())
+        self.assertEqual(self.check({"data": {"type": "PAGE", "is_valid": True, "expires_at": end + 40 * 86400}})[0], 0)
+        self.assertEqual(self.check({"data": {"type": "PAGE", "is_valid": True, "expires_at": end + 10 * 86400}})[0], 1)
+
+    def test_no_answer_never_stops_the_post(self):
+        self.assertEqual(self.check(robot.requests.ConnectionError("https://x?access_token=SECRET")), (0, ""))
+        self.assertEqual(self.check({"error": {"message": "no"}}), (0, ""))
+        self.assertEqual(self.check({"error": {"message": "no"}}, published=1)[0], 1)
+
+
+class Share(unittest.TestCase):
+    NOW = datetime(2027, 1, 3, 15, tzinfo=timezone.utc)
+    ENV = {"FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t", "POSTING": "on"}
+
+    def run_once(self, listed, files, now=None, env=None):
+        def get(url, timeout=0):
+            r = mock.Mock(status_code=200)
+            r.json.return_value = listed
+            if url.endswith(".mp4"):
+                ok = url.rsplit("/", 1)[1][:-4] in files
+                r.status_code, r.content = (200, b"0000ftyp" + b"x" * 300_000) if ok else (404, b"Not Found")
+            return r
+        with mock.patch.dict(os.environ, env or self.ENV), mock.patch.object(share.requests, "get", get), mock.patch.object(share.reel, "publish", return_value="R1") as p:
+            self.assertEqual(share.post(now or self.NOW), 0)
+        return p
+
+    def test_share(self):
+        v = lambda n, day, **k: {"time": f"2027-01-{day:02}T14:30:00+00:00", "title": n, "video": f"https://youtu.be/{n}", "privacy": "public", "text": f"Text {n}", "seconds": 50, **k}
+        listed = [v("old", 1), v("mine", 2, privacy="private"), v("long", 2, seconds=95), v("nofile", 2), v("new", 2)]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(robot, "ROOT", Path(d)):
+            self.run_once(listed, {"old", "new"}, env={**self.ENV, "POSTING": ""}).assert_not_called()
+            self.assertEqual(self.run_once(listed, {"old", "new"}).call_args.args[3], "Text new")
+            self.run_once(listed, {"old", "new"}, self.NOW + timedelta(hours=3)).assert_not_called()          # never twice
+            self.assertEqual(self.run_once(listed, {"old", "new"}, self.NOW + timedelta(days=4)).call_args.args[3], "Text old")
+            self.run_once(listed, {"old", "new"}, self.NOW + timedelta(days=7)).assert_not_called()           # nothing new: silence
 
 if __name__ == "__main__":
     unittest.main()
