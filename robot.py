@@ -95,17 +95,21 @@ def plain(s: str) -> str:
 PRIZED = " incategory:Featured_pictures_on_Wikimedia_Commons|Quality_images|Valued_images"
 
 
-def candidates(query: str, want: int = 6, must: str = "") -> list[dict]:
+def candidates(query: str, want: int = 6, must: str = "", articles=()) -> list[dict]:
     """Free photos for a search. Those that Wikimedia's photographers voted for come first.
     If too few are found, the search is made wider, one word at a time.
     `must`: words of which one has to be in the file name (a search for markhor also finds farm goats)."""
-    out, words = [], query.split()
+    out, words = from_articles(articles, must) if articles else [], query.split()
     while True:
         for extra in (PRIZED, ""):
-            if len(out) < want:
+            if len(out) < want and not NO_SEARCH:
                 have = {c["title"] for c in out}
-                out += [c for c in search(" ".join(words) + extra, 24 if must else want) if c["title"] not in have and re.search(must, c["title"], re.I)][:want - len(out)]
-        if len(out) >= 4 or len(words) <= 2:
+                try:
+                    out += [c for c in search(" ".join(words) + extra, 24 if must else want) if c["title"] not in have and re.search(must, c["title"], re.I)][:want - len(out)]
+                except Busy:
+                    if not NO_SEARCH:
+                        raise
+        if len(out) >= 4 or len(words) <= 2 or NO_SEARCH:
             return out
         words.pop()
 
@@ -132,6 +136,9 @@ def accept(p: dict) -> dict | None:
             "by": person(m.get("Artist") or m.get("Credit") or ""), "license": lic}
 
 
+NO_SEARCH: list = []
+
+
 def commons(params: dict) -> dict:
     """Ask Commons. An answer that is only an error message counts as "try again"."""
     for n in range(4):
@@ -139,6 +146,9 @@ def commons(params: dict) -> dict:
         if "error" not in d:
             return d
         print(f"  Commons: {d['error'].get('code')}")
+        if "search" in str(d["error"].get("code")) and n >= 2:
+            NO_SEARCH.append(1)            # the search is overloaded: work without it for the rest of this run
+            break
         time.sleep(10 * (n + 1))
     raise Busy("Wikimedia Commons does not answer: the rest waits for the next run")
 
@@ -154,7 +164,19 @@ def details(titles: list[str]) -> list[dict]:
     return [found[x] for x in titles if x in found]
 
 
+def from_articles(titles, must: str = "", want: int = 4) -> list[dict]:
+    """Photos that Wikipedia's editors chose for these articles. This needs no search, and the photos show the right thing."""
+    names = []
+    for t in [titles] if isinstance(titles, str) else titles:
+        d = wiki_get("https://en.wikipedia.org/w/api.php", {"action": "query", "format": "json", "prop": "images", "imlimit": 200, "redirects": 1, "titles": t}).json()
+        for p in (d.get("query") or {}).get("pages", {}).values():
+            names += [i["title"] for i in p.get("images", []) if re.search(r"\.jpe?g$", i["title"], re.I) and re.search(must, i["title"], re.I) and i["title"] not in names]
+    return details(names[:24])[:want]
+
+
 def search(query: str, want: int) -> list[dict]:
+    if NO_SEARCH:
+        raise Busy("the photo search is overloaded")
     d = commons({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 24, "srprop": "", "srsearch": f"{query} filetype:bitmap"})
     return details([h["title"] for h in (d.get("query") or {}).get("search", [])])[:want]
 
@@ -219,7 +241,9 @@ def prepare(limit: int = 999) -> int:
                 if made >= limit:
                     continue
                 made += 1
-                found = [c for c in [one(s["photo"]["file"])] if c] if s["photo"].get("file") else candidates(s["photo"]["search"], must=s["photo"].get("must", ""))
+                found = [c for c in [one(s["photo"]["file"])] if c] if s["photo"].get("file") else []
+                if not found:
+                    found = candidates(s["photo"].get("search") or s["headline"], must=s["photo"].get("must", ""), articles=s["photo"].get("article", ()))
                 pick = s.get("pick", 1)
                 if len(found) < pick:
                     raise RuntimeError(f"only {len(found)} free photos found for '{s['photo']['search']}'")

@@ -296,5 +296,37 @@ class RightPhoto(unittest.TestCase):
             self.assertTrue(s["photo"].get("file") or s["photo"].get("must"), s["id"])
 
 
+class NoSearch(unittest.TestCase):
+    """Wikimedia's search is overloaded, everything else answers."""
+    def setUp(self):
+        self.addCleanup(robot.NO_SEARCH.clear)
+        info = {"mime": "image/jpeg", "width": 3000, "height": 2000, "url": "http://i", "thumburl": "http://i", "descriptionurl": "https://c/x",
+                "extmetadata": {"Artist": {"value": "Ana"}, "LicenseShortName": {"value": "CC BY 4.0"}}}
+        self.searches = 0
+        def get(url, params=None, timeout=90):
+            r = mock.Mock(status_code=200)
+            if params.get("list") == "search":
+                self.searches += 1
+                r.json.return_value = {"error": {"code": "cirrussearch-too-busy-error"}}
+            elif params["prop"] == "images":
+                r.json.return_value = {"query": {"pages": {"1": {"images": [{"title": f"File:{n}"} for n in ("Markhor male.jpg", "Boer goat.jpg", "Markhor map.svg", "Blue Lake dawn.jpg")]}}}}
+            else:
+                r.json.return_value = {"query": {"pages": {str(n): {"title": x, "imageinfo": [info]} for n, x in enumerate(params["titles"].split("|"))}}}
+            return r
+        for name, new in (("wiki_get", get), ("time", mock.Mock(sleep=lambda s: None, monotonic=lambda: 0))):
+            p = mock.patch.object(robot, name, new)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def test_article_photos_step_in(self):
+        self.assertEqual([c["title"] for c in robot.candidates("Capra falconeri goat", must="markhor", articles="Markhor")], ["File:Markhor male.jpg"])
+        self.assertEqual(self.searches, 3)
+        self.assertEqual(robot.candidates("Something else"), [])          # no error, and no more searching in this run
+        self.assertEqual(self.searches, 3)
+
+    def test_automatic_places_go_on(self):
+        self.assertEqual([c["title"] for c in auto.photos_for("Blue Lake", "File:Main.jpg", "Peru", "Blue Lake (Peru)")], ["File:Main.jpg", "File:Blue Lake dawn.jpg"])
+
+
 if __name__ == "__main__":
     unittest.main()

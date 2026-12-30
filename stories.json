@@ -85,7 +85,8 @@
   "source_url": "https://phys.org/news/2023-08-brazil-endangered-golden-monkeys-recovered.pdf",
   "photo": {
    "search": "Leontopithecus rosalia",
-   "must": "golden lion tamarin|rosalia|mico-le[aã]o-dourado"
+   "must": "golden lion tamarin|rosalia|mico-le[aã]o-dourado",
+   "article": "Golden lion tamarin"
   },
   "topic": "nature"
  },
@@ -121,7 +122,8 @@
   "source_url": "https://whc.unesco.org/en/list/120/",
   "photo": {
    "search": "Mount Everest from Kala Patthar",
-   "must": "everest|sagarmatha"
+   "must": "everest|sagarmatha",
+   "article": "Mount Everest"
   },
   "topic": "place"
  },
@@ -139,7 +141,12 @@
   "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-schools-in-boats-keep-learning-afloat",
   "photo": {
    "search": "wooden boat river Bangladesh",
-   "must": "boat"
+   "must": "boat|ratargul|nouka",
+   "article": [
+    "Rivers of Bangladesh",
+    "Padma River",
+    "Ratargul Swamp Forest"
+   ]
   },
   "topic": "people"
  },
@@ -175,7 +182,12 @@
   "source_url": "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
   "photo": {
    "search": "Niger landscape trees",
-   "must": "niger(?!ia)"
+   "must": "niger(?!ia)|faidherbia",
+   "article": [
+    "Niger",
+    "Geography of Niger",
+    "Faidherbia albida"
+   ]
   },
   "topic": "nature"
  },
@@ -377,7 +389,12 @@
   "source_url": "https://www.who.int/news/item/15-07-2025-senegal-joins-growing-list-of-countries-that-have-eliminated-trachoma",
   "photo": {
    "search": "baobab Senegal",
-   "must": "s[eé]n[eé]gal|baobab"
+   "must": "s[eé]n[eé]gal|dakar|casamance|saloum",
+   "article": [
+    "Senegal",
+    "Geography of Senegal",
+    "Adansonia digitata"
+   ]
   },
   "topic": "health"
  },
@@ -395,7 +412,8 @@
   "source_url": "https://whc.unesco.org/en/list/274/",
   "photo": {
    "search": "Machu Picchu Huayna Picchu view",
-   "must": "machu"
+   "must": "machu",
+   "article": "Machu Picchu"
   },
   "topic": "place"
  },
@@ -449,7 +467,8 @@
   "source_url": "https://www.ibtimes.com/tourism-track-worlds-largest-cave-3126074",
   "photo": {
    "search": "Son Doong",
-   "must": "doong|đoòng"
+   "must": "doong|đoòng|doòng",
+   "article": "Hang Sơn Đoòng"
   },
   "topic": "people"
  },
@@ -504,7 +523,8 @@
   "source_url": "https://www.worldbank.org/en/news/feature/2016/05/31/accounting-reveals-that-costa-ricas-forest-wealth-is-greater-than-expected",
   "photo": {
    "search": "Arenal Volcano Costa Rica",
-   "must": "arenal"
+   "must": "arenal",
+   "article": "Arenal Volcano"
   },
   "topic": "nature"
  },
@@ -594,7 +614,9 @@
   "source": "IUCN",
   "source_url": "https://iucn.org/sites/default/files/import/downloads/arabian_oryx_factsheet.pdf",
   "photo": {
-   "file": "File:Arabian oryx (oryx leucoryx).jpg"
+   "file": "File:Arabian oryx (oryx leucoryx).jpg",
+   "article": "Arabian oryx",
+   "must": "oryx"
   },
   "topic": "nature"
  },
@@ -612,7 +634,8 @@
   "source_url": "https://whc.unesco.org/en/list/1432/",
   "photo": {
    "search": "Okavango Delta",
-   "must": "okavango"
+   "must": "okavango",
+   "article": "Okavango Delta"
   },
   "topic": "place"
  },
@@ -704,7 +727,11 @@
   "source_url": "https://whc.unesco.org/en/list/640/",
   "photo": {
    "search": "Zhangjiajie",
-   "must": "zhangjiajie|wulingyuan"
+   "must": "zhangjiajie|wulingyuan",
+   "article": [
+    "Zhangjiajie National Forest Park",
+    "Wulingyuan"
+   ]
   },
   "topic": "place"
  },
@@ -722,7 +749,12 @@
   "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
   "photo": {
    "search": "Timor-Leste beach",
-   "must": "timor"
+   "must": "timor|jaco|ata[uú]ro|dili",
+   "article": [
+    "Jaco Island",
+    "Atauro Island",
+    "Timor-Leste"
+   ]
   },
   "topic": "health"
  },
@@ -777,7 +809,12 @@
   "source_url": "https://www.trachomacoalition.org/news-blogs/global-progress-towards-trachoma-elimination-continues-who-reports",
   "photo": {
    "search": "Fiji beach",
-   "must": "fiji"
+   "must": "fiji|yasawa|mamanuca|viti levu",
+   "article": [
+    "Fiji",
+    "Yasawa Islands",
+    "Mamanuca Islands"
+   ]
   },
   "topic": "health"
  },

@@ -269,16 +269,22 @@ def colorful(im: Image.Image) -> float:
     return float((rg.std() ** 2 + yb.std() ** 2) ** .5 + .3 * (rg.mean() ** 2 + yb.mean() ** 2) ** .5 + .15 * a.std())
 
 
-def photos_for(name: str, image: str, country: str) -> list[dict]:
+def photos_for(name: str, image: str, country: str, title: str = "") -> list[dict]:
+    """Photos from the place's own article, and photos that photographers voted for. Works without the search too."""
     key = max(re.findall(r"\w+", name), key=len).lower()
-    out = []
-    for c in robot.search(f"{name} {country}{robot.PRIZED}", 5):       # photos that photographers voted for
-        if key in c["title"].lower():
-            out.append(c)
     main = robot.one(image) if image else None
-    for c in ([main] if main else []) + robot.search(f'"{name}"', 5):
-        if c["title"] not in {o["title"] for o in out} and (c is main or key in c["title"].lower()):
-            out.append(c)
+    out = [main] if main else []
+    def add(found):
+        out.extend(c for c in found if key in c["title"].lower() and c["title"] not in {o["title"] for o in out})
+    for query in (f"{name} {country}{robot.PRIZED}", f'"{name}"'):
+        try:
+            if len(out) < 5:
+                add(robot.search(query, 5))
+        except robot.Busy:
+            if not robot.NO_SEARCH:
+                raise
+    if len(out) < 6 and title:
+        add(robot.from_articles(title, re.escape(key), 6))
     return out[:6]
 
 
@@ -306,7 +312,7 @@ def build(x: dict, rnd: random.Random):
     full, name = name, re.sub(r" (National Park|National Reserve|Biosphere Reserve|Conservation Area)$", "", name) if len(name) > 18 else name
     if len(name) > 30 or not re.search(r"[A-Za-z]", name):
         return "name too long"
-    found = photos_for(full, a["image"], land["name"])
+    found = photos_for(full, a["image"], land["name"], a["title"])
     if not found:
         return "no free photo"
     small = []

@@ -540,7 +540,8 @@ def caption(reel: dict) -> str:
 
 
 def usable(reel):
-    skip = {s["id"] for s in robot.load("stories.json", []) if s.get("skip")}
+    photos = robot.load("photos.json", {})     # no reel with an old or wrong photo either
+    skip = {s["id"] for s in robot.load("stories.json", []) if s.get("skip") or not robot.right_photo(s, photos.get(s["id"], {}))}
     return not reel.get("skip") and all((robot.ROOT / "photos" / f"{i}.jpg").exists() and i not in skip for i in ids(reel))
 
 
