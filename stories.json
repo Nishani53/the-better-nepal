@@ -46,7 +46,7 @@
   "source": "U.S. Fish and Wildlife Service",
   "source_url": "https://www.fws.gov/press-release/2014-10/successful-conservation-efforts-result-reclassification-rare-pakistani",
   "photo": {
-   "search": "Markhor male horns"
+   "search": "Capra falconeri"
   },
   "topic": "nature"
  },
@@ -63,7 +63,7 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/509/",
   "photo": {
-   "search": "Victoria Falls Zambezi rainbow aerial"
+   "search": "Victoria Falls"
   },
   "topic": "place"
  },
@@ -80,7 +80,7 @@
   "source": "Golden Lion Tamarin Association, via AP",
   "source_url": "https://phys.org/news/2023-08-brazil-endangered-golden-monkeys-recovered.pdf",
   "photo": {
-   "search": "Golden lion tamarin portrait"
+   "search": "Leontopithecus rosalia"
   },
   "topic": "nature"
  },
@@ -114,10 +114,9 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/120/",
   "photo": {
-   "search": "Mount Everest Sagarmatha National Park Nepal"
+   "search": "Mount Everest from Kala Patthar"
   },
-  "topic": "place",
-  "pick": 3
+  "topic": "place"
  },
  {
   "id": "bangladesh-boats",
@@ -132,7 +131,7 @@
   "source": "Reuters",
   "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-schools-in-boats-keep-learning-afloat",
   "photo": {
-   "search": "Bangladesh river boat village"
+   "search": "wooden boat river Bangladesh"
   },
   "topic": "people"
  },
@@ -166,7 +165,7 @@
   "source": "National Geographic",
   "source_url": "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
   "photo": {
-   "search": "Niger village trees Sahel"
+   "search": "Niger landscape trees"
   },
   "topic": "nature"
  },
@@ -357,7 +356,7 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/news/item/15-07-2025-senegal-joins-growing-list-of-countries-that-have-eliminated-trachoma",
   "photo": {
-   "search": "baobab Senegal landscape"
+   "search": "baobab Senegal"
   },
   "topic": "health"
  },
@@ -374,10 +373,9 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/274/",
   "photo": {
-   "search": "Machu Picchu Peru"
+   "search": "Machu Picchu Huayna Picchu view"
   },
-  "topic": "place",
-  "pick": 6
+  "topic": "place"
  },
  {
   "id": "paraguay-orchestra",
@@ -400,7 +398,7 @@
   "id": "place-kenya-lakes",
   "country": "Kenya",
   "flag": "🇰🇪",
-  "number": "Lake Bogoria",
+  "number": "Lake Nakuru",
   "number_label": "",
   "headline": "Flamingos paint the lake pink",
   "text": "Three lakes in Kenya's Great Rift Valley are the most important feeding place in the world for the lesser flamingo.\n\nAbout 1.5 million of them move from one lake to another.",
@@ -426,7 +424,7 @@
   "source": "AFP",
   "source_url": "https://www.ibtimes.com/tourism-track-worlds-largest-cave-3126074",
   "photo": {
-   "search": "Hang Son Doong cave"
+   "search": "Son Doong"
   },
   "topic": "people"
  },
@@ -478,10 +476,9 @@
   "source": "World Bank",
   "source_url": "https://www.worldbank.org/en/news/feature/2016/05/31/accounting-reveals-that-costa-ricas-forest-wealth-is-greater-than-expected",
   "photo": {
-   "search": "Costa Rica rainforest Monteverde cloud forest"
+   "search": "Arenal Volcano Costa Rica"
   },
-  "topic": "nature",
-  "pick": 4
+  "topic": "nature"
  },
  {
   "id": "place-kaziranga",
@@ -565,10 +562,9 @@
   "source": "IUCN",
   "source_url": "https://iucn.org/sites/default/files/import/downloads/arabian_oryx_factsheet.pdf",
   "photo": {
-   "search": "Arabian oryx Oryx leucoryx desert"
+   "file": "File:Arabian oryx (oryx leucoryx).jpg"
   },
-  "topic": "nature",
-  "pick": 3
+  "topic": "nature"
  },
  {
   "id": "place-okavango",
@@ -583,7 +579,7 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/1432/",
   "photo": {
-   "search": "Okavango Delta aerial elephants"
+   "search": "Okavango Delta"
   },
   "topic": "place"
  },
@@ -670,7 +666,7 @@
   "source": "UNESCO World Heritage Centre",
   "source_url": "https://whc.unesco.org/en/list/640/",
   "photo": {
-   "search": "Wulingyuan Zhangjiajie pillars mist"
+   "search": "Zhangjiajie"
   },
   "topic": "place"
  },
@@ -687,7 +683,7 @@
   "source": "World Health Organization",
   "source_url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
   "photo": {
-   "search": "Timor-Leste Jaco island beach"
+   "search": "Timor-Leste beach"
   },
   "topic": "health"
  },
@@ -739,7 +735,7 @@
   "source": "International Coalition for Trachoma Control",
   "source_url": "https://www.trachomacoalition.org/news-blogs/global-progress-towards-trachoma-elimination-continues-who-reports",
   "photo": {
-   "search": "Fiji island Yasawa beach"
+   "search": "Fiji beach"
   },
   "topic": "health"
  },

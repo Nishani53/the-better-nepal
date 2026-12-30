@@ -39,8 +39,10 @@ ICON = {"waterfall": "💦", "national park": "🌿", "lake": "💙", "island": 
 BAD = re.compile(r"\b(wars?|warfare|battles?|military|army|troops|soldiers?|bomb\w*|nuclear|missiles?|massacres?|genocide|slaves?|slavery|prisons?|prisoners?|"
                  r"concentration|disput\w+|claimed by|occupied|occupation|annex\w+|militants?|terror\w*|insurgen\w+|rebels?|coup|refugees?|kill\w*|murder\w*|deaths?|died|dead|deadly|"
                  r"fatal\w*|disasters?|crash\w*|drown\w*|suicide|executed|execution|temples?|mosques?|church\w*|cathedrals?|monaster\w+|shrines?|pilgrim\w*|holy|sacred|"
-                 r"god|gods|goddess\w*|buddh\w+|hindu\w*|islam\w*|muslims?|christian\w*|jesus|prophet|saints?|tombs?|cemeter\w+|burial|polluted|pollution|poaching|"
-                 r"president|dictator|regime|government|communist|colonial\w*|coloni[sz]ed|sovereignty|border dispute|kashmir|crimea|spratly|paracel|tibet\w*|xinjiang|sahara occidental|jerusalem|golan)\b", re.I)
+                 r"goddess\w*|buddh\w+|hindu\w*|islam\w*|muslims?|christian\w*|jesus|prophet|tombs?|landslides?|earthquakes?|tsunamis?|famine|evacuat\w+|displaced|cemeter\w+|burial|polluted|pollution|poaching|"
+                 r"dictator|regime|sovereignty|border dispute|kashmir|crimea|spratly|paracel|tibet\w*|xinjiang|sahara occidental|jerusalem|golan)\b", re.I)
+OUT = re.compile(r"\b(president|government|communis\w+|coloni\w+|gods?|saints?|politic\w*|protest\w*|poverty|poor|danger\w*|threat\w*|endangered|flood\w*)\b", re.I)
+DULL = re.compile(r"\b(breathtaking|stunning|paradise|hidden gem|must-see|nestled|picturesque|airport|population|inhabitants|people live|home to [\d,]+ people|tentative|municipality|administrative|census|hectares|located|situated|region)\b", re.I)
 SUPER = re.compile(r"\b(\w+est|only|first|most|unique|never|always|every|best|top)\b", re.I)
 FINE = {"best", "forest", "west", "rest", "guest", "honest", "interest", "harvest", "nest", "test", "request", "rainforest", "southwest", "northwest", "midwest", "quest", "chest"}
 
@@ -104,7 +106,7 @@ def title_of(wd: str) -> str:
 
 
 def article(title: str) -> dict | None:
-    ask = {"action": "query", "format": "json", "prop": "extracts|description|info|pageimages|pageprops", "exintro": 1, "explaintext": 1, "inprop": "url",
+    ask = {"action": "query", "format": "json", "prop": "extracts|description|info|pageimages|pageprops", "explaintext": 1, "inprop": "url",
            "piprop": "name", "ppprop": "disambiguation|wikibase_item", "redirects": 1}
     p = next(iter(robot.wiki_get(WIKI, {**ask, "titles": title}).json()["query"]["pages"].values()))
     if "missing" in p or not p.get("extract"):                 # another spelling: take the best search result
@@ -114,8 +116,11 @@ def article(title: str) -> dict | None:
         p = next(iter(robot.wiki_get(WIKI, {**ask, "titles": hit[0]["title"]}).json()["query"]["pages"].values()))
     if "disambiguation" in p.get("pageprops", {}) or not p.get("extract"):
         return None
-    text = re.sub(r"\s*\([^()]*\)", "", re.sub(r"\([^()]*\)", "", p["extract"]))
-    return {"title": p["title"], "text": re.sub(r"\s+", " ", re.sub(r"\s+([,.;])", r"\1", text)).strip(), "about": p.get("description", ""), "url": p.get("fullurl", ""),
+    def tidy(x):
+        x = re.sub(r"\s*\([^()]*\)", "", re.sub(r"\([^()]*\)", "", x))
+        return re.sub(r"\s+", " ", re.sub(r"\s+([,.;])", r"\1", x)).strip()
+    whole = re.split(r"\n=+ *(?:See also|References|Notes|Gallery|External links|Further reading) *=+", p["extract"])[0]
+    return {"title": p["title"], "text": tidy(whole.split("\n=")[0]), "more": tidy(re.sub(r"\n=+[^=\n]+=+", " ", whole))[:9000], "about": p.get("description", ""), "url": p.get("fullurl", ""),
             "image": "File:" + p["pageimage"].replace("_", " ") if p.get("pageimage") else "", "wd": p.get("pageprops", {}).get("wikibase_item", "")}
 
 
@@ -129,7 +134,7 @@ def numbers(s: str) -> set:
 
 def honest(words: str, facts: str) -> bool:
     """Nothing that the article does not say: no new numbers, no new 'largest', nothing forbidden."""
-    if BAD.search(words) or "http" in words or "#" in words:
+    if BAD.search(words) or OUT.search(words) or "http" in words or "#" in words:
         return False
     if not numbers(words) <= numbers(facts):
         return False
@@ -170,33 +175,36 @@ Answer in JSON:
 - fit: false if this place is mainly about religion, politics, war, a disputed area, a disaster or sadness, or is dull (a plain town, a company, a building nobody would travel for). Otherwise true.
 - photo: the number of the most beautiful, eye-catching photo that really shows this place. It must be sharp and colorful, and must work when cut to a tall poster. Never a map, drawing, satellite picture, sign, black-and-white picture, picture with text on it, or picture where a person's face is easy to recognize. 0 if none is good.
 - x and y: where the main subject is in that photo, from 0 to 100 (left to right, top to bottom).
-- hook: the most surprising true thing about it, 3 to 9 words, at most 55 characters, no full stop. Make people stop scrolling. Do not repeat the name.
-- text: one or two short sentences, at most 200 characters in total, simple words. One more interesting fact. No advertising words such as "stunning", "breathtaking", "hidden gem" or "must-see".
-- question: a short, easy question that people will want to answer, at most 60 characters.
+- hook: the most surprising true thing about it, 3 to 9 words, at most 55 characters, no full stop. It must make a stranger think "Really?". Do not repeat the name, and do not just say what kind of place it is.
+  Good hooks: "A desert that drinks fog", "Its name means cotton castle", "Pink water you can float on", "The sand here sings", "Penguins live on this beach", "You can see two oceans from here".
+  Bad hooks: "One of the largest islands", "A cold desert and grassland region", "A beautiful lake in Pakistan", "Famous for its nature".
+- text: one or two short sentences, at most 200 characters in total. One more fact that people would tell a friend: animals, colors, size compared with everyday things, how nature made it, what the name means, what you can do there.
+  Never write about how many people live there, airports, hectares, official lists, districts, or where it is on the map. No advertising words such as "stunning", "breathtaking", "paradise" or "must-see".
+- question: a short, easy, playful question about this place that everyone can answer, at most 60 characters. Not "Would you like to visit?".
 Use a number, or a word such as "largest", "oldest", "only" or "first", only if the article says so. No hashtags, no emoji, no dashes. Never mention politics, war, religion or anything sad."""
 SCHEMA = {"type": "OBJECT", "properties": {"fit": {"type": "BOOLEAN"}, "photo": {"type": "INTEGER"}, "x": {"type": "INTEGER"}, "y": {"type": "INTEGER"},
                                            "hook": {"type": "STRING"}, "text": {"type": "STRING"}, "question": {"type": "STRING"}},
           "required": ["fit", "photo", "hook", "text", "question"]}
-MODEL = ""
+MODELS: list[str] = []
 
 
-def model(key: str) -> str:
-    """The newest small Gemini model that this key can use, so nothing breaks when old ones are retired."""
-    global MODEL
-    if not MODEL:
-        MODEL = os.environ.get("GEMINI_MODEL", "").strip()
-    if not MODEL:
+def models(key: str) -> list[str]:
+    """The newest Flash model, then the newest small one in reserve. Found each time, so nothing breaks when old ones retire."""
+    if not MODELS:
         r = requests.get(f"{GEMINI}/models?pageSize=200", headers={"x-goog-api-key": key}, timeout=30)
         r.raise_for_status()
         names = [m["name"].split("/", 1)[1] for m in r.json().get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
-        pool = [n for n in names if "gemini" in n and "flash" in n and not re.search(r"image|tts|live|audio", n)]
-        MODEL = max(pool, key=lambda n: ("lite" in n, [int(v) for v in re.findall(r"\d+", n.split("-flash")[0])] or [0], not re.search(r"preview|exp|latest", n)))
-        print(f"Gemini model: {MODEL}")
-    return MODEL
+        pool = [n for n in names if "gemini" in n and "flash" in n and not re.search(r"image|tts|live|audio|preview|exp|latest|thinking", n)] or [n for n in names if "flash" in n]
+        rank = lambda n: [int(v) for v in re.findall(r"\d+", n.split("-flash")[0])] or [0]
+        for group in ([n for n in pool if "lite" not in n], [n for n in pool if "lite" in n]):
+            if group:
+                MODELS.append(max(group, key=rank))
+        print(f"Gemini models: {', '.join(MODELS)}")
+    return MODELS
 
 
-def ask(name: str, country: str, kind: str, facts: str, pics: list[Image.Image]) -> dict | None:
-    return call(PROMPT.format(name=name, country=country, kind=kind, facts=facts[:3500], n=len(pics)), pics, SCHEMA, .7)
+def ask(name: str, country: str, kind: str, facts: str, pics: list[Image.Image], note: str = "") -> dict | None:
+    return call(PROMPT.format(name=name, country=country, kind=kind, facts=facts[:9000], n=len(pics)) + ("\n\n" + note if note else ""), pics, SCHEMA, .8)
 
 
 def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> dict | None:
@@ -208,22 +216,28 @@ def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> d
         b = io.BytesIO()
         im.save(b, "JPEG", quality=80)
         parts += [{"text": f"Photo {n}:"}, {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}}]
-    for attempt in range(3):
-        try:
-            r = requests.post(f"{GEMINI}/models/{model(key)}:generateContent", headers={"x-goog-api-key": key}, timeout=90,
-                              json={"contents": [{"role": "user", "parts": parts}],
-                                    "generationConfig": {"temperature": warmth, "responseMimeType": "application/json", "responseSchema": schema}})
-            if r.status_code in (429, 500, 502, 503) and attempt < 2:
-                print(f"  Gemini says {r.status_code}: waiting")
-                time.sleep(30)
-                continue
-            if r.status_code != 200:
-                print(f"  Gemini says {r.status_code}: {r.text[:200]}")
-                return None
-            return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
-        except (requests.RequestException, KeyError, IndexError, ValueError, TypeError) as e:
-            print(f"  Gemini: {type(e).__name__}")          # never print the address: be careful with keys
-            time.sleep(5)
+    body = {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"temperature": warmth, "responseMimeType": "application/json", "responseSchema": schema}}
+    try:
+        order = list(models(key))
+    except (requests.RequestException, ValueError) as e:
+        print(f"  Gemini: {type(e).__name__}")
+        return None
+    for name in order:
+        for attempt in range(2):
+            try:
+                r = requests.post(f"{GEMINI}/models/{name}:generateContent", headers={"x-goog-api-key": key}, timeout=120, json=body)
+                if r.status_code == 200:
+                    return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
+                print(f"  {name} says {r.status_code}" + ("" if r.status_code in (429, 503) else f": {r.text[:160]}"))
+                if r.status_code == 429 and name in MODELS and len(MODELS) > 1:
+                    MODELS.remove(name)             # its free share for now is used up: go on with the other one
+                    break
+                if r.status_code < 500:
+                    break
+                time.sleep(20)
+            except (requests.RequestException, KeyError, IndexError, ValueError, TypeError) as e:
+                print(f"  {name}: {type(e).__name__}")          # never print the address: be careful with keys
+                time.sleep(5)
     return None
 
 
@@ -232,7 +246,7 @@ def choose(subject: str, country: str, pics: list[Image.Image]) -> tuple[int, li
     if len(pics) > 1:
         got = call(f"""These {len(pics)} photos are numbered from 1. Choose the best one for a tall Facebook poster about {country}.
 Subject: {subject}
-It must clearly show the subject, be sharp, bright and colorful, and make people stop scrolling. An animal should be wild-looking, with its whole head visible, and no cage or fence.
+It must clearly show the subject (the right animal species, the right place), have no other main subject, be sharp, bright and colorful, and make people stop scrolling. An animal should be wild-looking, with its whole head visible, and no cage or fence.
 Avoid maps, signs, text, black-and-white or very dark photos, and close, recognizable faces of people.
 Answer in JSON: photo (its number), x and y (where the main subject is, 0 to 100, left to right and top to bottom).""", pics,
                    {"type": "OBJECT", "properties": {k: {"type": "INTEGER"} for k in ("photo", "x", "y")}, "required": ["photo", "x", "y"]}, .2)
@@ -279,21 +293,23 @@ def build(x: dict, rnd: random.Random):
     name = short_name(a["title"])
     if not any(w.lower() in f"{a['text']} {a['about']}".lower() for w in [land["name"], *ALSO.get(x["iso"], [])]):
         return f"the article does not name {land['name']}"
-    if any(re.sub(r"\W", "", name.lower()) == re.sub(r"\W", "", s["number"].lower()) for s in robot.load("auto.json", []) + robot.load("stories.json", [])):
+    if any(re.sub(r"\W", "", name.lower()) == re.sub(r"\W", "", s["number"].lower()) for s in robot.load("auto.json", []) + robot.load("stories.json", []) if s["id"] != f"auto-{x['id']}"):
         return "already shown under another name"
     if len(a["text"]) < 150 or not a["url"]:
         return "article too short"
     if m := BAD.search(f"{a['about']} {a['text']}"):
         return f"not for this page ({m.group(0)})"
-    if len(name) > 26 or not re.search(r"[A-Za-z]", name):
+    full, name = name, re.sub(r" (National Park|National Reserve|Biosphere Reserve|Conservation Area)$", "", name) if len(name) > 18 else name
+    if len(name) > 30 or not re.search(r"[A-Za-z]", name):
         return "name too long"
-    found = photos_for(name, a["image"], land["name"])
+    found = photos_for(full, a["image"], land["name"])
     if not found:
         return "no free photo"
     small = []
     for c in found:
         small.append(robot.fetch(c["image"]))
-    got = ask(name, land["name"], x["kind"], a["text"], small)
+    facts = a["more"] or a["text"]
+    got = ask(name, land["name"], x["kind"], facts, small)
     focus, by_ai = [.5, .5], False
     if got:
         if not got.get("fit"):
@@ -303,9 +319,23 @@ def build(x: dict, rnd: random.Random):
             return "Gemini: no good photo"
         if got.get("x") is not None and got.get("y") is not None:
             focus = [min(1, max(0, int(got[k]) / 100)) for k in ("x", "y")]
-        hook, text, q = (re.sub(r"\s*[—–]\s*", ", ", re.sub(r"\s+", " ", str(got.get(k, "")))).strip() for k in ("hook", "text", "question"))
-        hook = hook.rstrip(".")
-        by_ai = 8 <= len(hook) <= 62 and 20 <= len(text) <= 240 and 5 <= len(q) <= 75 and honest(f"{hook} {text} {q}", f"{name} {land['name']} {a['text']}")
+        def clean(g):
+            return [re.sub(r"\s*[—–]\s*", ", ", re.sub(r"\s+", " ", str(g.get(k, "")))).strip() for k in ("hook", "text", "question")]
+        def wrong(hook, text, q):
+            if not (8 <= len(hook) <= 62 and 20 <= len(text) <= 240 and 5 <= len(q) <= 75):
+                return "too long or too short"
+            if m := DULL.search(f"{hook} {text} {q}"):
+                return f"dull word: {m.group(0)}"
+            return "" if honest(f"{hook} {text} {q}", f"{name} {land['name']} {facts}") else "it says something that is not in the article, or something sad"
+        hook, text, q = clean(got)
+        hook, why = hook.rstrip("."), wrong(hook.rstrip("."), text, q)
+        if why:                                  # one more chance, with the reason
+            again = ask(name, land["name"], x["kind"], facts, small[n - 1:n], f'Your last answer was refused ({why}): "{hook}" / "{text}" / "{q}". Write a better one.')
+            if again:
+                h2, t2, q2 = clean(again)
+                if not wrong(h2.rstrip("."), t2, q2):
+                    hook, text, q, why = h2.rstrip("."), t2, q2, ""
+        by_ai = not why
         if not by_ai:
             print(f"  {name}: caption failed the check, using the article's own words ({hook} | {text})"[:300])
     else:
@@ -316,7 +346,7 @@ def build(x: dict, rnd: random.Random):
         if not text:
             return "no short text"
     credit = {k: found[n - 1][k] for k in ("title", "page", "by", "license")}
-    story = {"id": f"auto-{x['id']}", "country": land["name"], "flag": land["flag"], "number": name, "number_label": "", "headline": hook, "text": text, "question": q,
+    story = {"id": f"auto-{x['id']}", "country": land["name"], "flag": land["flag"], "number": name, "full": full, "number_label": "", "headline": hook, "text": text, "question": q,
              "hello": "", "icon": ICON[x["kind"]], "source": "Wikipedia", "source_url": a["url"], "photo": {"focus": focus}, "topic": "place", "kind": x["kind"]}
     if not by_ai:
         story.update(source="Wikipedia (text CC BY-SA 4.0)", source_short="Wikipedia")
@@ -330,19 +360,22 @@ def build(x: dict, rnd: random.Random):
 def order(now: datetime, rnd: random.Random) -> list[dict]:
     """Famous places a little earlier, a new country each time, not the same kind twice in a row."""
     done = robot.load("auto.json", [])
-    when = {i: p["time"] for i, p in robot.load("posted.json", {}).items()}
-    used = {s["id"] for s in done if now - datetime.fromisoformat(when.get(s["id"], now.isoformat())) < timedelta(days=420)} | set(robot.load("rejected.json", {}))
+    bad, seen = set(robot.load("rejected.json", {})), {s["id"] for s in done}
     latest = [s["country"] for s in done[-14:]]
     kinds = [s.get("kind") for s in done[-2:]]
     lands = robot.load("countries.json", {})
     hand = [re.sub(r"\W", "", s["number"].lower()) for s in robot.load("stories.json", []) if s["topic"] == "place"]
     pool = []
     for x in places(now):
-        if f"auto-{x['id']}" in used or any(h in re.sub(r"\W", "", x["name"].lower()) for h in hand):
+        if f"auto-{x['id']}" in bad or any(h in re.sub(r"\W", "", x["name"].lower()) for h in hand):
             continue
         c = lands[x["iso"]]["name"]
         pool.append((x["links"] * rnd.uniform(.35, 1) * (.02 if c in latest else 1) * (.3 if x["kind"] in kinds else 1), x["id"], x))
-    return [x for _, _, x in sorted(pool, key=lambda p: (-p[0], p[1]))]
+    new = [x for _, _, x in sorted((p for p in pool if f"auto-{p[1]}" not in seen), key=lambda p: (-p[0], p[1]))]
+    # every place has been shown: start again with the ones shown longest ago (new photo choice, new words)
+    when = {i: p["time"] for i, p in robot.load("posted.json", {}).items()}
+    again = sorted((x for _, i, x in pool if f"auto-{i}" in seen), key=lambda x: when.get(f"auto-{x['id']}", ""))
+    return new + again
 
 
 def new_story(now: datetime | None = None, tries: int = 14):
@@ -376,6 +409,8 @@ def samples(count: int) -> None:
     """Posters to look at. They count as nothing: the places can still be posted later."""
     folder = robot.ROOT / "samples"
     folder.mkdir(exist_ok=True)
+    for old in folder.glob("*.jpg"):
+        old.unlink()
     keep, lines = robot.load("auto.json", []), []
     for n in range(count):
         got = new_story(datetime.now(timezone.utc))

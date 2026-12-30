@@ -111,6 +111,11 @@ def candidates(query: str, want: int = 6) -> list[dict]:
 INFO = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 500}
 
 
+def person(s: str) -> str:
+    s = re.sub(r"\(.*|https?://\S+|www\.\S+|\bat (German|English) Wikipedia.*|\bfrom [A-Z].*", "", s).strip(" ,;/")
+    return s[:48] or "see the link"
+
+
 def accept(p: dict) -> dict | None:
     """Only licences that allow reuse on a page like this one, and only big, normal photos."""
     i = (p.get("imageinfo") or [{}])[0]
@@ -122,18 +127,38 @@ def accept(p: dict) -> dict | None:
     if re.search(r"\b(map|logo|flag|diagram|stamp|satellite|landsat|sentinel|locator|banknote|iss0\d+)\b", p["title"], re.I):
         return None
     return {"title": p["title"], "image": i.get("thumburl") or i["url"], "page": i.get("descriptionurl", ""),
-            "by": (m.get("Artist") or m.get("Credit") or "Unknown")[:60], "license": lic}
+            "by": person(m.get("Artist") or m.get("Credit") or ""), "license": lic}
+
+
+def commons(params: dict) -> dict:
+    """Ask Commons. An answer that is only an error message counts as "try again"."""
+    for n in range(4):
+        d = wiki_get(COMMONS, params).json()
+        if "error" not in d:
+            return d
+        print(f"  Commons: {d['error'].get('code')}")
+        time.sleep(10 * (n + 1))
+    raise Busy("Wikimedia Commons does not answer: the rest waits for the next run")
+
+
+def details(titles: list[str]) -> list[dict]:
+    """Usable photos among these, in the same order."""
+    found = {}
+    for k in range(0, len(titles), 8):
+        d = commons({**INFO, "titles": "|".join(titles[k:k + 8])})
+        for p in (d.get("query") or {}).get("pages", {}).values():
+            if c := accept(p):
+                found[p["title"]] = c
+    return [found[x] for x in titles if x in found]
 
 
 def search(query: str, want: int) -> list[dict]:
-    r = wiki_get(COMMONS, {**INFO, "generator": "search", "gsrnamespace": 6, "gsrlimit": 40, "gsrsearch": f"{query} filetype:bitmap"})
-    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 999))
-    return [c for p in pages if (c := accept(p))][:want]
+    d = commons({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 24, "srprop": "", "srsearch": f"{query} filetype:bitmap"})
+    return details([h["title"] for h in (d.get("query") or {}).get("search", [])])[:want]
 
 
 def one(title: str) -> dict | None:
-    r = wiki_get(COMMONS, {**INFO, "titles": title})
-    return next((accept(p) for p in (r.json().get("query") or {}).get("pages", {}).values()), None)
+    return next(iter(details([title])), None)
 
 
 def large(title: str) -> str:
@@ -169,7 +194,7 @@ def prepare(limit: int = 999) -> int:
         sid, own = s["id"], next((p for e in ("jpg", "jpeg", "png") if (p := ROOT / "photos" / f"my-{s['id']}.{e}").exists()), None)
         if sid in posted:
             continue
-        have, key = photos.get(sid, {}), f"{s['photo']['search']}#{s.get('pick', 'auto')}"
+        have, key = photos.get(sid, {}), s["photo"].get("file") or f"{s['photo']['search']}#{s.get('pick', 'auto')}"
         target = ROOT / "photos" / f"{sid}.jpg"
         try:
             if own:
@@ -180,7 +205,7 @@ def prepare(limit: int = 999) -> int:
                 if made >= limit:
                     continue
                 made += 1
-                found = candidates(s["photo"]["search"])
+                found = [c for c in [one(s["photo"]["file"])] if c] if s["photo"].get("file") else candidates(s["photo"]["search"])
                 pick = s.get("pick", 1)
                 if len(found) < pick:
                     raise RuntimeError(f"only {len(found)} free photos found for '{s['photo']['search']}'")
@@ -191,7 +216,7 @@ def prepare(limit: int = 999) -> int:
                 focus = None
                 if "pick" not in s:
                     import auto
-                    pick, focus = auto.choose(f"{s['photo']['search']}. The poster says: {s['headline']}", s["country"], pics)
+                    pick, focus = auto.choose(f"{s['photo'].get('search') or s['headline']}. The poster says: {s['headline']}", s["country"], pics)
                 photo, credit = fetch(large(found[pick - 1]["title"])), {**found[pick - 1], "key": key, **({"focus": focus} if focus else {})}
                 photo.thumbnail((2700, 2700), Image.LANCZOS)
                 photo.save(target, quality=88)
@@ -414,7 +439,7 @@ def caption(s: dict, credit: dict) -> str:
     parts = [f"{s.get('icon') or s['flag']} {s['headline']}", short, f"{s['question']} 👇", " ".join(x for x in (s["hello"], love) if x),
              f"{tags} {TAGS[s['topic']]} #TheBetterNepal" + ("" if s["country"] == "Nepal" else " #Nepal")]
     if s.get("icon"):
-        parts[0] = f"{s['icon']} {s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
+        parts[0] = f"{s['icon']} {s.get('full') or s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
     small = f"Source: {s['source']}, {s['source_url']}"
     if credit.get("by"):
         small += f"\nPhoto: {credit['by']}" + (f", {credit['license']}, via Wikimedia Commons (cropped, text added), {credit['page']}" if credit.get("license") else "")
@@ -482,7 +507,7 @@ def post(now: datetime | None = None) -> int:
     posted[s["id"]] = {"time": now.isoformat(timespec="seconds"), "post": pid}
     save("posted.json", posted)
     if s["id"].startswith("auto-"):                     # words and photo credit only; reels use them later
-        save("auto.json", load("auto.json", []) + [{**s, "credit": credit}])
+        save("auto.json", [x for x in load("auto.json", []) if x["id"] != s["id"]] + [{**s, "credit": credit}])
     print(f"Posted {s['number']}, {s['country']} ({pid}).")
     return 0
 

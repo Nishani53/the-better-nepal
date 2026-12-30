@@ -124,9 +124,9 @@ class Automatic(unittest.TestCase):
                 r.json.return_value = {"entities": {"Q1": {"sitelinks": {"enwiki": {"title": "Blue Lake (Peru)"}}}}}
             elif url == robot.COMMONS:
                 info = {"mime": "image/jpeg", "width": 3000, "height": 2000, "url": "http://i", "thumburl": "http://i", "descriptionurl": "https://c/x", "extmetadata": {"Artist": {"value": "Ana"}, "LicenseShortName": {"value": "CC BY 4.0"}}}
-                r.json.return_value = {"query": {"pages": {"1": {"title": "File:Blue Lake Peru.jpg", "index": 1, "imageinfo": [info]}}}}
+                r.json.return_value = {"query": {"search": [{"title": "File:Blue Lake Peru.jpg"}], "pages": {"1": {"title": "File:Blue Lake Peru.jpg", "imageinfo": [info]}}}}
             elif "models?" in url:
-                r.json.return_value = {"models": [{"name": "models/gemini-3-flash-lite", "supportedGenerationMethods": ["generateContent"]}]}
+                r.json.return_value = {"models": [{"name": f"models/{n}", "supportedGenerationMethods": ["generateContent"]} for n in ("gemini-3-flash", "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-9-flash-image")]}
             else:
                 b = io.BytesIO()
                 Image.new("RGB", (1500, 1000), (20, 90, 200)).save(b, "JPEG")
@@ -154,6 +154,22 @@ class Automatic(unittest.TestCase):
             self.assertTrue(got[0]["text"].startswith("Blue Lake is a lake in Peru."))
             self.assertEqual(got[0]["headline"], auto.PLAIN["lake"])
 
+    def test_dull_captions_are_refused(self):
+        for bad in ("Home to 69,439 people", "A breathtaking island", "An airport opened here"):
+            self.assertTrue(auto.DULL.search(bad))
+        self.assertEqual(self.world({**self.GOOD, "hook": "A stunning region of lakes"})[0]["headline"], auto.PLAIN["lake"])
+        self.assertEqual(auto.MODELS, ["gemini-3.5-flash", "gemini-3.5-flash-lite"])
+
+    def test_an_error_from_commons_is_not_an_empty_answer(self):
+        bad, good = mock.Mock(), mock.Mock()
+        bad.json.return_value, good.json.return_value = {"error": {"code": "ratelimited"}}, {"query": {"search": []}}
+        with mock.patch.object(robot, "wiki_get", side_effect=[bad, good]), mock.patch.object(robot.time, "sleep"):
+            self.assertEqual(robot.search("x", 3), [])
+
+    def test_photographer_names(self):
+        self.assertEqual(robot.person("Franz Winter at German Wikipedia ( Original text: Franz"), "Franz Winter")
+        self.assertEqual(robot.person("Rute Martins of Leoa's Photography ( www.leoa.co.za )"), "Rute Martins of Leoa's Photography")
+
     def test_unsuitable_places_are_left_out(self):
         self.assertIsInstance(self.world(self.GOOD, facts=FACTS + " A battle took place here in 1880."), str)
         self.assertIsInstance(self.world({**self.GOOD, "fit": False}), str)
@@ -176,6 +192,23 @@ class Automatic(unittest.TestCase):
         busy.headers = {"Retry-After": "900"}
         with mock.patch.object(robot.requests, "get", return_value=busy), mock.patch.object(robot.time, "sleep"), self.assertRaises(robot.Busy):
             robot.wiki_get("http://x")
+
+    def test_it_never_runs_out(self):
+        """Ten years, two posts a day: when all places are used up, the oldest ones come back."""
+        few = [{"id": f"p{n}", "wd": "", "name": f"Place {n}", "article": f"Place {n}", "kind": "lake", "iso": iso, "links": 50} for n, iso in enumerate(list(robot.load("countries.json", {})) * 3)]
+        real, mem = robot.load, {"auto.json": [], "posted.json": {}, "rejected.json": {}}
+        t, gap = datetime(2027, 1, 1, tzinfo=timezone.utc), []
+        with mock.patch.object(robot, "load", lambda n, d: mem[n] if n in mem else real(n, d)), mock.patch.object(auto, "places", lambda now: few):
+            for k in range(1500):
+                x = auto.order(t, random.Random(k))[0]
+                i = f"auto-{x['id']}"
+                if i in mem["posted.json"]:
+                    gap.append((t - datetime.fromisoformat(mem["posted.json"][i]["time"])).days)
+                mem["auto.json"] = [s for s in mem["auto.json"] if s["id"] != i] + [{"id": i, "country": x["iso"], "kind": "lake", "number": x["name"]}]
+                mem["posted.json"][i] = {"time": t.isoformat()}
+                t += timedelta(hours=12)
+        self.assertGreater(len(gap), 900)
+        self.assertGreater(min(gap), len(few) / 2 * .95)          # never the same place again before all others had their turn
 
     def test_every_country_has_a_flag_and_three_clues(self):
         for iso, c in robot.load("countries.json", {}).items():
