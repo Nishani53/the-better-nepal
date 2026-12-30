@@ -1,0 +1,50 @@
+name: 4 Share the stats video
+
+# Thursday and Sunday, the day after a new video on YouTube. (Your own reels come on Monday, Wednesday and Friday.)
+# The later time is a backup: it does nothing if the video is already up.
+on:
+  schedule:
+    - cron: "53 14 * * 4,0"
+    - cron: "53 17 * * 4,0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal-share
+  cancel-in-progress: false
+
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Share
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POSTING: ${{ vars.POSTING }}
+        run: python share.py post
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f shared.json ] || exit 0
+          git add shared.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Shared a stats video"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable share.yml -R "$GITHUB_REPOSITORY"
