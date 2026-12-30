@@ -2,25 +2,11 @@ ready: nepal-tigers  (File:Royal Bengal Tiger looking at me while photographing,
 ready: place-angel-falls  (File:Salto del Angel-Canaima-Venezuela03.JPG, CC BY 3.0)
 ready: pakistan-markhor  (File:Markhor Schraubenziege Capra falconeri Zoo Augsburg-02.jpg, CC BY-SA 3.0)
 ready: place-victoria-falls  (File:Victoria Falls, Zimbabwe 01.jpg, CC BY-SA 4.0)
-  Commons: cirrussearch-too-busy-error
-Gemini models: gemini-3.8-flash, gemini-3.5-flash-lite
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: brazil-tamarin  (File:Golden lion tamarin portrait3.jpg, CC BY-SA 2.0)
 ready: egypt-malaria  (File:Felucca R04.jpg, CC BY 3.0)
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: place-everest  (File:Everest, Himalayas.jpg, CC BY 4.0)
-  Commons: cirrussearch-too-busy-error
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: bangladesh-boats  (File:Wooden Boats on the Buriganga.jpg, CC BY-SA 4.0)
 ready: place-komodo  (File:Komodo dragon (Varanus komodoensis).jpg, CC BY-SA 4.0)
-  Commons: cirrussearch-too-busy-error
-  Commons: cirrussearch-too-busy-error
-  Commons: cirrussearch-too-busy-error
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: niger-trees  (File:Niger, Barkiawal Béri (04), vue aérienne avec RN25.jpg, CC BY-SA 4.0)
 ready: tunisia-trachoma  (File:Sidi Bou Said 03.jpg, CC BY-SA 4.0)
 ready: place-rice-terraces  (File:Batad Rice Terraces 1.jpg, CC BY-SA 4.0)
@@ -32,20 +18,19 @@ ready: place-namib  (File:006 Dune 45 in Sossusvlei at sunrise Photo by Giles La
 ready: kazakhstan-saiga  (File:Saiga antelope at the Stepnoi Sanctuary.jpg, CC BY-SA 4.0)
 ready: place-cappadocia  (File:CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Turkey. Hot Air Ballooning Cappadocia.jpg, CC0)
 ready: nepal-forests  (File:Dawn's Palette at Shree Antu Hill, Ilam, Nepal.jpg, CC BY-SA 4.0)
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+Gemini models: gemini-3.8-flash, gemini-3.5-flash-lite
   gemini-3.8-flash says 503
   gemini-3.8-flash says 503
 ::warning::senegal-trachoma: no card yet. none of the photos shows the subject well
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: place-machu-picchu  (File:218 View from Inca Trail to Sun Gate Machu Picchu Peru 2486 (14977553069).jpg, CC BY 2.0)
 ready: paraguay-orchestra  (File:Recyled Orch MIM Museum Phoenix AZ 124042 (40263493352).jpg, CC BY 2.0)
 ready: place-kenya-lakes  (File:Nakuru, The Lake of 1,000,000 Flamingos (49629884077).jpg, CC BY 2.0)
-  gemini-3.8-flash says 503
-  gemini-3.8-flash says 503
 ready: vietnam-cave  (File:Son Doong Cave DB (3).jpg, CC BY-SA 4.0)
 ready: capeverde-malaria  (File:Coastline Santo Antao.JPG, CC BY 3.0)
 ready: place-tsingy  (File:Tsingy de Bemaraha, Madagascar.jpg, CC BY-SA 4.0)
-  gemini-3.8-flash says 429
 ready: costarica-forest  (File:Arenal volcano (70785p) (cropped).jpg, CC BY-SA 4.0)
 ready: place-kaziranga  (File:Indian rhinoceros (Rhinoceros unicornis) 1.jpg, CC BY-SA 4.0)
 ready: tanzania-rats  (File:Bosco the rat at APOPO.jpg, CC0)
@@ -68,42 +53,52 @@ ready: elsalvador-health  (File:Cratère du Volcan de Santa Ana, Salvador.jpg, C
 45 stories checked, 1 without a card.
   Wikidata, waterfall: JSONDecodeError 
 waterfall: 0 found
-  Wikidata, national park: JSONDecodeError 
+  Wikidata, national park: ChunkedEncodingError 
 0 places from Wikidata; 1572 in all
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
 Gemini models: gemini-3.8-flash, gemini-3.5-flash-lite
   gemini-3.8-flash: ReadTimeout
   gemini-3.8-flash says 503
-sample 1: Great Wall of China, China
-  Commons: cirrussearch-too-busy-error
+  gemini-3.5-flash-lite says 503
+  gemini-3.5-flash-lite says 503
+  gemini-3.5-flash-lite says 503
+  gemini-3.5-flash-lite says 503
+sample 1: Mulanje Massif, Malawi
+  skipped Ouro Preto: not for this page (churches)
+  gemini-3.8-flash says 503
+  gemini-3.8-flash: ReadTimeout
+  gemini-3.5-flash-lite: ValueError
+  gemini-3.5-flash-lite: ValueError
+  gemini-3.5-flash-lite: ValueError
+  gemini-3.5-flash-lite: ValueError
+sample 2: Ilha Grande, Brazil
+  gemini-3.8-flash: ReadTimeout
+  gemini-3.8-flash says 503
+sample 3: Tiger Leaping Gorge, China
+  gemini-3.8-flash says 503
   gemini-3.8-flash says 429
-sample 2: Talampaya, Argentina
-  Commons: cirrussearch-too-busy-error
-sample 3: Djerba, Tunisia
-  Commons: cirrussearch-too-busy-error
-  Commons: cirrussearch-too-busy-error
-sample 4: Kaieteur Falls, Guyana
-  Commons: cirrussearch-too-busy-error
-  skipped Máncora: no free photo
-  skipped Naqsh-e Jahan Square: not for this page (Mosque)
-  Commons: cirrussearch-too-busy-error
-  Commons: cirrussearch-too-busy-error
-  Commons: cirrussearch-too-busy-error
   gemini-3.5-flash-lite says 503
   gemini-3.5-flash-lite says 503
-sample 5: Volcanoes, Rwanda
-sample 6: Makgadikgadi Pan, Botswana
-sample 7: Lombok, Indonesia
-sample 8: Mole National Park, Ghana
-  skipped Gruta do Lago Azul: name too long
+sample 4: Garamba, DR Congo
+  skipped Cerro Chirripó: no free photo
   gemini-3.5-flash-lite says 503
-sample 9: Dudhsagar Falls, India
-  skipped Bazaruto Archipelago: no free photo
-  skipped Luang Prabang: not for this page (Buddha)
-sample 10: Ama Dablam, Nepal
+sample 5: Coron, Philippines
+  skipped Tayrona National Natural Park: no free photo
+  skipped Amber Fort: not for this page (temple)
   gemini-3.5-flash-lite says 503
+sample 6: Khone Phapheng Falls, Laos
+  skipped Etosha National Park: not for this page (killed)
+sample 7: Andasibe-Mantadia, Madagascar
   gemini-3.5-flash-lite says 503
-sample 11: Lake Van, Türkiye
-  skipped Bathsheba, Barbados: not for this page (churches)
-  skipped Salar de Uyuni: not for this page (dead)
+sample 8: Radhanagar Beach, India
+  skipped Ik Kil: no free photo
+  gemini-3.5-flash-lite: ValueError
+sample 9: Lake Saiful Muluk, Pakistan
   gemini-3.5-flash-lite says 503
-sample 12: Ambergris Caye, Belize
+sample 10: Sani Pass, Lesotho
+sample 11: Mount Hagen, Papua New Guinea
+  skipped Lake Sevan: not for this page (monastery)
+sample 12: Bambarakanda Falls, Sri Lanka
