@@ -1,14 +1,20 @@
-Gemini model: gemini-3.5-flash-lite
 ready: nepal-tigers  (File:Royal Bengal Tiger looking at me while photographing, capture at Chitwan National Park (cropped).jpg, CC BY 4.0)
 ready: place-angel-falls  (File:Salto del Angel-Canaima-Venezuela03.JPG, CC BY 3.0)
-::warning::pakistan-markhor: no card yet. only 0 free photos found for 'Markhor male horns'
-::warning::place-victoria-falls: no card yet. only 0 free photos found for 'Victoria Falls Zambezi rainbow aerial'
-ready: brazil-tamarin  (File:Leontopithecus chrysomelas - Wilhelma 01.jpg, CC BY-SA 3.0)
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+Gemini models: gemini-3.8-flash, gemini-3.5-flash-lite
+  gemini-3.8-flash: ReadTimeout
+  gemini-3.8-flash says 503
+ready: pakistan-markhor  (File:Markhor Schraubenziege Capra falconeri Zoo Augsburg-02.jpg, CC BY-SA 3.0)
+ready: place-victoria-falls  (File:Victoria Falls, Zimbabwe 01.jpg, CC BY-SA 4.0)
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+::warning::brazil-tamarin: Wikimedia Commons does not answer: the rest waits for the next run
 ready: egypt-malaria  (File:Felucca R04.jpg, CC BY 3.0)
-ready: place-everest  (File:Aerial View of Peaks of Khumbu, Ngozumpa Glacier and Gokyo Lakes.jpg, CC BY-SA 4.0)
-ready: bangladesh-boats  (File:River is dying.jpg, CC BY-SA 4.0)
 ready: place-komodo  (File:Komodo dragon (Varanus komodoensis).jpg, CC BY-SA 4.0)
-::warning::niger-trees: no card yet. only 0 free photos found for 'Niger village trees Sahel'
 ready: tunisia-trachoma  (File:Sidi Bou Said 03.jpg, CC BY-SA 4.0)
 ready: place-rice-terraces  (File:Batad Rice Terraces 1.jpg, CC BY-SA 4.0)
 ready: bolivia-cablecar  (File:Línea Roja de Mi Teleférico en La Paz, Bolivia.jpg, CC BY-SA 4.0)
@@ -19,73 +25,30 @@ ready: place-namib  (File:006 Dune 45 in Sossusvlei at sunrise Photo by Giles La
 ready: kazakhstan-saiga  (File:Saiga antelope at the Stepnoi Sanctuary.jpg, CC BY-SA 4.0)
 ready: place-cappadocia  (File:CAPPADOCIA Göreme National Park and the Rock Sites. World Heritage List. Turkey. Hot Air Ballooning Cappadocia.jpg, CC0)
 ready: nepal-forests  (File:Dawn's Palette at Shree Antu Hill, Ilam, Nepal.jpg, CC BY-SA 4.0)
-::warning::senegal-trachoma: no card yet. only 0 free photos found for 'baobab Senegal landscape'
-ready: place-machu-picchu  (File:Machu Picchu, Perú, 2015-07-30, DD 50.JPG, CC BY-SA 4.0)
 ready: paraguay-orchestra  (File:Recyled Orch MIM Museum Phoenix AZ 124042 (40263493352).jpg, CC BY 2.0)
 ready: place-kenya-lakes  (File:Nakuru, The Lake of 1,000,000 Flamingos (49629884077).jpg, CC BY 2.0)
-::warning::vietnam-cave: no card yet. only 0 free photos found for 'Hang Son Doong cave'
 ready: capeverde-malaria  (File:Coastline Santo Antao.JPG, CC BY 3.0)
 ready: place-tsingy  (File:Tsingy de Bemaraha, Madagascar.jpg, CC BY-SA 4.0)
-ready: costarica-forest  (File:Ziplining through rainforest in San Ramon, Costa Rica.jpg, CC BY-SA 4.0)
-  Gemini says 503: waiting
 ready: place-kaziranga  (File:Indian rhinoceros (Rhinoceros unicornis) 1.jpg, CC BY-SA 4.0)
 ready: tanzania-rats  (File:Bosco the rat at APOPO.jpg, CC0)
 ready: palau-pledge  (File:Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg, CC BY-SA 4.0)
 ready: place-ha-long  (File:Halong Bay in Vietnam.jpg, CC BY-SA 3.0)
-ready: oman-oryx  (File:ZooZürich - Oryx leucoryx 2.JPG, CC BY-SA 3.0)
-::warning::place-okavango: no card yet. only 0 free photos found for 'Okavango Delta aerial elephants'
 ready: india-trachoma  (File:Kerala backwaters, Houseboats, India.jpg, CC BY 4.0)
 ready: place-socotra  (File:Dragonblood tree in Socotra 2.jpg, CC BY 4.0)
-  Gemini says 503: waiting
 ready: ghana-trachoma  (File:Kakum National Park Hanging Bridge Canopy Walkway.jpg, CC BY 4.0)
 ready: jamaica-iguana  (File:Jamaican iguana on tree.jpg, CC BY 2.0)
-::warning::place-wulingyuan: no card yet. only 0 free photos found for 'Wulingyuan Zhangjiajie pillars mist'
-::warning::timorleste-malaria: no card yet. only 0 free photos found for 'Timor-Leste Jaco island beach'
 ready: bhutan-forest  (File:Phobjika Valley view, Bhutan.jpg, CC BY 2.0)
 ready: place-bwindi  (File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg, CC BY-SA 4.0)
-::warning::fiji-trachoma: no card yet. only 0 free photos found for 'Fiji island Yasawa beach'
 ready: place-galapagos  (File:Galapagos giant tortoise, head (Chelonoidis niger hoodensis).jpg, CC BY-SA 4.0)
 ready: colombia-corridors  (File:Medellín, Robledo, 2023-07 CN-05.jpg, CC BY-SA 4.0)
 ready: elsalvador-health  (File:Cratère du Volcan de Santa Ana, Salvador.jpg, CC BY-SA 4.0)
-37 stories checked, 9 without a card.
+45 stories checked, 1 without a card.
   Wikidata, waterfall: JSONDecodeError 
 waterfall: 0 found
-  Wikidata, national park: JSONDecodeError 
+  Wikidata, national park: ChunkedEncodingError 
 0 places from Wikidata; 1572 in all
-  skipped Punta del Este: not for this page (President)
-Gemini model: gemini-3.5-flash-lite
-sample 1: Coron, Philippines
-  skipped Manuel Antonio National Park: name too long
-  skipped Qinghai Lake: no free photo
-  skipped Martvili Canyon: name too long
-  skipped Península Valdés: Gemini: no good photo
-  skipped Lake Natron: no free photo
-sample 2: Gobi Desert, Mongolia
-sample 3: Cotopaxi, Ecuador
-  skipped Matobo National Park: no free photo
-sample 4: Attabad Lake, Pakistan
-  skipped Lombok: Gemini: no good photo
-  skipped Easter Island: not for this page (slave)
-sample 5: Havelock Island, India
-sample 6: Todgha Gorge, Morocco
-  skipped South Luangwa National Park: name too long
-  skipped Etosha National Park: not for this page (killed)
-  skipped Yumbilla Falls: no free photo
-sample 7: Huascarán National Park, Peru
-  skipped Kruger National Park: not for this page (government)
-  skipped Lake Nicaragua: not for this page (government)
-  skipped Jomblang Cave: no free photo
-sample 8: Pamukkale, Türkiye
-sample 9: Cango Caves, South Africa
-  skipped Carriacou: no free photo
-  Gemini says 503: waiting
-sample 10: Ko Tao, Thailand
-sample 11: Corcovado National Park, Costa Rica
-  skipped Trafalgar Falls: not for this page (Saint)
-  skipped Lake Ichkeul: the article does not name Algeria
-  skipped Cave of the Crystals: not for this page (Death)
-  skipped Langtang National Park: not for this page (Tibet)
-  skipped Kalambo Falls: not for this page (occupation)
-  skipped Pelourinho: not for this page (colonial)
-  Gemini says 503: waiting
-sample 12: Jijoca de Jericoacoara, Brazil
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Commons: cirrussearch-too-busy-error
+  Wikimedia Commons does not answer: the rest waits for the next run
