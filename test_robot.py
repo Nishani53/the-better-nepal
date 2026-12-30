@@ -139,7 +139,7 @@ class Automatic(unittest.TestCase):
                 mock.patch.dict(os.environ, {"GEMINI_API_KEY": key}):
             return auto.build({"id": "Q1", "wd": "Q1", "name": "Blue L.", "kind": "lake", "iso": "PE", "links": 20, "article": ""}, random.Random(1))
 
-    GOOD = {"fit": True, "photo": 1, "x": 40, "y": 60, "hook": "Flamingos love this blue water", "text": "This lake lies 4,100 metres above the sea.", "question": "Would you swim here?"}
+    GOOD = {"fit": True, "photo": 1, "left": 20, "top": 40, "right": 60, "bottom": 80, "hook": "Flamingos love this blue water", "text": "This lake lies 4,100 metres above the sea.", "question": "Would you swim here?"}
 
     def test_a_good_answer_becomes_a_poster(self):
         s, photo, credit = self.world(self.GOOD)
@@ -326,6 +326,23 @@ class NoSearch(unittest.TestCase):
 
     def test_automatic_places_go_on(self):
         self.assertEqual([c["title"] for c in auto.photos_for("Blue Lake", "File:Main.jpg", "Peru", "Blue Lake (Peru)")], ["File:Main.jpg", "File:Blue Lake dawn.jpg"])
+
+
+class Framing(unittest.TestCase):
+    def test_the_whole_subject_is_above_the_words(self):
+        for size, box in (((3000, 2000), (.4, .7, .6, .92)), ((3000, 2000), (.05, .3, .6, .7)), ((3000, 2000), (.8, .1, 1, .5)), ((1800, 2700), (.1, .05, .9, .3)), ((2000, 3000), (.3, .5, .7, .75)), ((2400, 2400), (.3, .3, .7, .7))):
+            im = Image.new("RGB", size, "white")
+            l, t, r, b = (int(v * size[i % 2]) for i, v in enumerate(box))
+            im.paste("red", (l, t, r, b))
+            out = robot.frame(im, box)
+            self.assertEqual(out.width, 1080)
+            seen = out.convert("RGB").split()[1].point(lambda v: 255 if v < 128 else 0).getbbox()
+            full = (r - l) / (b - t)
+            self.assertAlmostEqual((seen[2] - seen[0]) / (seen[3] - seen[1]), full, delta=full * .05, msg=str((size, box)))      # nothing is cut off
+            self.assertLess(seen[3], 860, (size, box))
+
+    def test_no_claims_about_where_humans_came_from(self):
+        self.assertFalse(auto.honest("Where humans first began to evolve", "humans first began to evolve here"))
 
 
 if __name__ == "__main__":

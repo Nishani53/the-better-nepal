@@ -41,7 +41,7 @@ BAD = re.compile(r"\b(wars?|warfare|battles?|military|army|troops|soldiers?|bomb
                  r"fatal\w*|disasters?|crash\w*|drown\w*|suicide|executed|execution|temples?|mosques?|church\w*|cathedrals?|monaster\w+|shrines?|pilgrim\w*|holy|sacred|"
                  r"goddess\w*|buddh\w+|hindu\w*|islam\w*|muslims?|christian\w*|jesus|prophet|tombs?|landslides?|earthquakes?|tsunamis?|famine|evacuat\w+|displaced|cemeter\w+|burial|polluted|pollution|poaching|"
                  r"dictator|regime|sovereignty|border dispute|kashmir|crimea|spratly|paracel|tibet\w*|xinjiang|sahara occidental|jerusalem|golan)\b", re.I)
-OUT = re.compile(r"\b(president|government|communis\w+|coloni\w+|gods?|saints?|politic\w*|protest\w*|poverty|poor|danger\w*|threat\w*|endangered|flood\w*)\b", re.I)
+OUT = re.compile(r"\b(president|government|communis\w+|coloni\w+|gods?|saints?|politic\w*|protest\w*|poverty|poor|danger\w*|threat\w*|endangered|flood\w*|armenian highlands?|humans?( \w+){0,3} (evolv\w+|evolution|originat\w+))\b", re.I)
 DULL = re.compile(r"\b(breathtaking|stunning|paradise|hidden gem|must-see|nestled|picturesque|airport|population|inhabitants|people live|home to [\d,]+ people|tentative|municipality|administrative|census|hectares|located|situated|region)\b", re.I)
 SUPER = re.compile(r"\b(\w+est|only|first|most|unique|never|always|every|best|top)\b", re.I)
 FINE = {"best", "forest", "west", "rest", "guest", "honest", "interest", "harvest", "nest", "test", "request", "rainforest", "southwest", "northwest", "midwest", "quest", "chest"}
@@ -174,15 +174,16 @@ ARTICLE (the only facts you may use):
 Answer in JSON:
 - fit: false if this place is mainly about religion, politics, war, a disputed area, a disaster or sadness, or is dull (a plain town, a company, a building nobody would travel for). Otherwise true.
 - photo: the number of the most beautiful, eye-catching photo that really shows this place. It must be sharp and colorful, and must work when cut to a tall poster. Never a map, drawing, satellite picture, sign, black-and-white picture, picture with text on it, or picture where a person's face is easy to recognize. 0 if none is good.
-- x and y: where the main subject is in that photo, from 0 to 100 (left to right, top to bottom).
+  The words cover the lower third of the poster, so prefer photos whose subject is in the upper or middle part.
+- left, top, right, bottom: a box around the whole main subject in that photo (an animal with its head, a boat, a peak, a waterfall), from 0 to 100, measured from the left and top edges.
 - hook: the most surprising true thing about it, 3 to 9 words, at most 55 characters, no full stop. It must make a stranger think "Really?". Do not repeat the name, and do not just say what kind of place it is.
   Good hooks: "A desert that drinks fog", "Its name means cotton castle", "Pink water you can float on", "The sand here sings", "Penguins live on this beach", "You can see two oceans from here".
   Bad hooks: "One of the largest islands", "A cold desert and grassland region", "A beautiful lake in Pakistan", "Famous for its nature".
 - text: one or two short sentences, at most 200 characters in total. One more fact that people would tell a friend: animals, colors, size compared with everyday things, how nature made it, what the name means, what you can do there.
   Never write about how many people live there, airports, hectares, official lists, districts, or where it is on the map. No advertising words such as "stunning", "breathtaking", "paradise" or "must-see".
 - question: a short, easy, playful question about this place that everyone can answer, at most 60 characters. Not "Would you like to visit?".
-Use a number, or a word such as "largest", "oldest", "only" or "first", only if the article says so. No hashtags, no emoji, no dashes. Never mention politics, war, religion or anything sad."""
-SCHEMA = {"type": "OBJECT", "properties": {"fit": {"type": "BOOLEAN"}, "photo": {"type": "INTEGER"}, "x": {"type": "INTEGER"}, "y": {"type": "INTEGER"},
+Use a number, or a word such as "largest", "oldest", "only" or "first", only if the article says so. If the article is not sure (may, perhaps, legend, one study), show that doubt or choose another fact. Never write about where humans came from. No hashtags, no emoji, no dashes. Never mention politics, war, religion or anything sad."""
+SCHEMA = {"type": "OBJECT", "properties": {"fit": {"type": "BOOLEAN"}, "photo": {"type": "INTEGER"}, **{k: {"type": "INTEGER"} for k in ("left", "top", "right", "bottom")},
                                            "hook": {"type": "STRING"}, "text": {"type": "STRING"}, "question": {"type": "STRING"}},
           "required": ["fit", "photo", "hook", "text", "question"]}
 MODELS: list[str] = []
@@ -223,7 +224,7 @@ def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> d
         print(f"  Gemini: {type(e).__name__}")
         return None
     for name in order:
-        for attempt in range(2):
+        for attempt in range(4 if name == order[-1] else 2):
             try:
                 r = requests.post(f"{GEMINI}/models/{name}:generateContent", headers={"x-goog-api-key": key}, timeout=120, json=body)
                 if r.status_code == 200:
@@ -234,7 +235,7 @@ def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> d
                     break
                 if r.status_code < 500:
                     break
-                time.sleep(20)
+                time.sleep(20 * (attempt + 1))
             except (requests.RequestException, KeyError, IndexError, ValueError, TypeError) as e:
                 print(f"  {name}: {type(e).__name__}")          # never print the address: be careful with keys
                 time.sleep(5)
@@ -250,7 +251,7 @@ Subject: {subject}
 It must clearly show the subject (the right animal species, the right place), have no other main subject, be sharp, bright and colorful, and make people stop scrolling. An animal should be wild-looking, with its whole head visible, and no cage or fence.
 Avoid maps, signs, text, black-and-white or very dark photos, and close, recognizable faces of people.
 If no photo truly shows the subject, answer photo 0. Never choose another animal or another place.
-Answer in JSON: photo (its number, or 0), x and y (where the main subject is, 0 to 100, left to right and top to bottom).""", pics,
+Answer in JSON: photo (its number, or 0), x and y (where the main subject is, for an animal its head, 0 to 100, left to right and top to bottom).""", pics,
                    {"type": "OBJECT", "properties": {k: {"type": "INTEGER"} for k in ("photo", "x", "y")}, "required": ["photo", "x", "y"]}, .2)
         if got and got.get("photo") == 0:
             return 0, None
@@ -309,7 +310,7 @@ def build(x: dict, rnd: random.Random):
         return "article too short"
     if m := BAD.search(f"{a['about']} {a['text']}"):
         return f"not for this page ({m.group(0)})"
-    full, name = name, re.sub(r" (National Park|National Reserve|Biosphere Reserve|Conservation Area)$", "", name) if len(name) > 18 else name
+    full, name = name, re.sub(r" (National Park|National Reserve|Biosphere Reserve|Conservation Area)$", "", name) if len(name) > 18 and not re.match(r"(Volcanoes|Lakes?|Mountains?|Glaciers?|Islands?|Coastal|Central|Northern|Southern|Eastern|Western) National", name) else name
     if len(name) > 30 or not re.search(r"[A-Za-z]", name):
         return "name too long"
     found = photos_for(full, a["image"], land["name"], a["title"])
@@ -320,15 +321,19 @@ def build(x: dict, rnd: random.Random):
         small.append(robot.fetch(c["image"]))
     facts = a["more"] or a["text"]
     got = ask(name, land["name"], x["kind"], facts, small)
-    focus, by_ai = [.5, .5], False
+    focus, box, by_ai = [.5, .5], None, False
     if got:
         if not got.get("fit"):
             return "Gemini: not a good fit"
         n = int(got.get("photo") or 0)
         if not 1 <= n <= len(found):
             return "Gemini: no good photo"
-        if got.get("x") is not None and got.get("y") is not None:
-            focus = [min(1, max(0, int(got[k]) / 100)) for k in ("x", "y")]
+        try:
+            l, t, r, b = (min(1, max(0, int(got[k]) / 100)) for k in ("left", "top", "right", "bottom"))
+            if r - l > .03 and b - t > .03:
+                box, focus = [l, t, r, b], [round((l + r) / 2, 3), round((t + b) / 2, 3)]
+        except (KeyError, TypeError, ValueError):
+            pass
         def clean(g):
             return [re.sub(r"\s*[—–]\s*", ", ", re.sub(r"\s+", " ", str(g.get(k, "")))).strip() for k in ("hook", "text", "question")]
         def wrong(hook, text, q):
@@ -357,7 +362,7 @@ def build(x: dict, rnd: random.Random):
             return "no short text"
     credit = {k: found[n - 1][k] for k in ("title", "page", "by", "license")}
     story = {"id": f"auto-{x['id']}", "country": land["name"], "flag": land["flag"], "number": name, "full": full, "number_label": "", "headline": hook, "text": text, "question": q,
-             "hello": "", "icon": ICON[x["kind"]], "source": "Wikipedia", "source_url": a["url"], "photo": {"focus": focus}, "topic": "place", "kind": x["kind"]}
+             "hello": "", "icon": ICON[x["kind"]], "source": "Wikipedia", "source_url": a["url"], "photo": {"focus": focus, **({"box": box} if box else {})}, "topic": "place", "kind": x["kind"]}
     if not by_ai:
         story.update(source="Wikipedia (text CC BY-SA 4.0)", source_short="Wikipedia")
     photo = robot.fetch(robot.large(credit["title"]))

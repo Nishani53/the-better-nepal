@@ -86,7 +86,11 @@
   "photo": {
    "search": "Leontopithecus rosalia",
    "must": "golden lion tamarin|rosalia|mico-le[aã]o-dourado",
-   "article": "Golden lion tamarin"
+   "article": "Golden lion tamarin",
+   "focus": [
+    0.4,
+    0.0
+   ]
   },
   "topic": "nature"
  },

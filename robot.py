@@ -411,18 +411,38 @@ def footer(im, s, credit, bright):
     d.text((W - 56, y), note, font=small, fill="#dfe6ee", anchor="rs")
 
 
+def frame(photo: Image.Image, box) -> Image.Image:
+    """Cut the photo so that the whole subject is seen above the words. box: left, top, right, bottom (0 to 1)."""
+    l, t, r, b = box
+    w, h = photo.size
+    tall = H
+    if w > h:                                   # a wide photo may be shown less tall: more of it is seen, and it sits higher
+        tall = int(max(860, min(H, 800 / max(b, .1), W * h / w / max(min(1, (r - l) * 1.12), .1))))
+    k = max(W / w, tall / h)
+    big = photo.resize((max(W, round(w * k)), max(tall, round(h * k))), Image.LANCZOS)
+    x = min(big.width - W, max(0, (l + r) / 2 * big.width - W / 2))
+    y = t * big.height - 170                    # the top of the subject stays under the flag
+    if (b - t) * big.height < 700:
+        y = min(y, (t + b) / 2 * big.height - 520)
+    tall = min(tall, max(860, int(big.height - y)))
+    y = min(big.height - tall, max(0, y))
+    return big.crop((int(x), int(y), int(x) + W, int(y) + tall))
+
+
 def card(s: dict, photo: Image.Image, credit: dict, n: int = 0) -> Image.Image:
     deep, bright = LOOK[s["topic"]]
     focus = tuple(s["photo"].get("focus") or credit.get("focus") or (.5, .5))
     place = s["topic"] == "place"
     im = Image.new("RGB", (W, H), deep)
     tall = H if place else 960
-    im.paste(lively(ImageOps.fit(photo, (W, tall), Image.LANCZOS, centering=focus)), (0, 0))
+    box = s["photo"].get("box") if place else None
+    pic = frame(photo, box) if box else ImageOps.fit(photo, (W, tall), Image.LANCZOS, centering=focus)
+    im.paste(lively(pic), (0, 0))
     shade(im, "#000000", 330, 0, .62)
     d = ImageDraw.Draw(im)
 
     if place:                                   # a travel poster: the photo is the hero
-        shade(im, deep, 760, 1190)
+        shade(im, deep, min(760, pic.height - 300), min(1190, pic.height - 8))
         f = fit(d, s["number"].upper(), "anton", 330, W - 112)
         hf = font("baloo-2-700", 60)
         lines = even(d, s["headline"], hf, W - 112)
@@ -515,7 +535,10 @@ def next_post(stories, posted, photos, now):
         return s, b.getvalue(), credit
     if hand and last.startswith("auto-") or hand and not last:
         return chosen()
-    return fresh() or (chosen() if hand else None)
+    new = fresh()
+    if hand and (not new or new[0].get("source_short")):       # Gemini was busy, so the words are plain: a ready story is better
+        return chosen()
+    return new
 
 
 def post(now: datetime | None = None) -> int:
