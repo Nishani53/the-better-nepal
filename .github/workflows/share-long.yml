@@ -1,0 +1,52 @@
+name: 5 Share the long video
+
+# Looks once a day, about 7:20 pm in Nepal: shares the long video of 21st Century Stats two days after it is on YouTube (three a month).
+# The later time is a backup: it does nothing if the video is already up.
+# "Run workflow" shares the next one now, without waiting two days.
+on:
+  schedule:
+    - cron: "37 13 * * *"
+    - cron: "37 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal-share-long
+  cancel-in-progress: false
+
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Share
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POSTING: ${{ vars.POSTING }}
+          PYTHONUNBUFFERED: 1
+        run: python share_long.py ${{ github.event_name == 'workflow_dispatch' && 'now' || 'post' }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f shared-long.json ] || exit 0
+          git add shared-long.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Shared a long video"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable share-long.yml -R "$GITHUB_REPOSITORY"
