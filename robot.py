@@ -132,7 +132,7 @@ def accept(p: dict) -> dict | None:
         return None
     if re.search(r"\b(map|logo|flag|diagram|stamp|satellite|landsat|sentinel|locator|banknote|iss0\d+)\b", p["title"], re.I):
         return None
-    return {"title": p["title"], "image": i.get("thumburl") or i["url"], "page": i.get("descriptionurl", ""),
+    return {"title": p["title"], "image": i.get("thumburl") or i["url"], "page": i.get("descriptionurl", ""), "id": p.get("pageid"),
             "by": person(m.get("Artist") or m.get("Credit") or ""), "license": lic}
 
 
@@ -486,24 +486,41 @@ TAGS = {"nature": "#Wildlife #Nature #GoodNews", "health": "#GoodNews #Health #H
         "ideas": "#GoodNews #GoodIdeas #Inspiration", "place": "#Travel #BeautifulPlaces #Nature"}
 
 
+def photo_line(credit: dict) -> str:
+    """The licences ask for a name, the licence and a link. This is the shortest honest way: one line."""
+    if not credit.get("by"):
+        return ""
+    if not credit.get("license"):
+        return f"📷 {credit['by']}"
+    link = f"https://commons.wikimedia.org/?curid={credit['id']}" if credit.get("id") else credit["page"]
+    return f"📷 {credit['by']}, {credit['license']} (edited) {link}"
+
+
+def with_id(credit: dict) -> dict:
+    """Older photos were saved without the number that makes the short link."""
+    if credit.get("license") and not credit.get("id"):
+        try:
+            d = commons({"action": "query", "format": "json", "titles": credit["title"]})
+            n = next(iter((d.get("query") or {}).get("pages", {}).values()), {}).get("pageid")
+            return {**credit, "id": n} if n else credit
+        except (Busy, requests.RequestException, ValueError, KeyError):
+            pass
+    return credit
+
+
 def caption(s: dict, credit: dict) -> str:
-    """Short and sweet: what people see before "See more" comes first, the small print last."""
-    short = ""
-    for part in s["text"].split("\n\n"):
-        if short and len(short) + len(part) > 250:
-            break
-        short = f"{short}\n\n{part}".strip()
+    """Short and sweet. The poster itself shows the source too."""
+    first, *more = s["text"].split("\n\n")
+    if more and len(first) + len(more[0]) <= 190:
+        first += " " + more[0]
     lands = re.split(r" and ", s["country"]) if len(flags_of(s)) > 1 else [s["country"]]
     tags = " ".join("#" + "".join(w[:1].upper() + w[1:] for w in re.split(r"[^\w]+", c)) for c in lands)
-    love = "" if s["country"] == "Nepal" else "With love from Nepal 🇳🇵"
-    parts = [f"{s.get('icon') or s['flag']} {s['headline']}", short, f"{s['question']} 👇", " ".join(x for x in (s["hello"], love) if x),
-             f"{tags} {TAGS[s['topic']]} #TheBetterNepal" + ("" if s["country"] == "Nepal" else " #Nepal")]
+    love = "" if s["country"] == "Nepal" else "With love from Nepal 🇳🇵\n"
+    head = f"{s.get('icon') or s['flag']} {s['headline']}"
     if s.get("icon"):
-        parts[0] = f"{s['icon']} {s.get('full') or s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
-    small = f"Source: {s['source']}, {s['source_url']}"
-    if credit.get("by"):
-        small += f"\nPhoto: {credit['by']}" + (f", {credit['license']}, via Wikimedia Commons (cropped, text added), {credit['page']}" if credit.get("license") else "")
-    return "\n\n".join([p for p in parts if p] + [small])
+        head = f"{s['icon']} {s.get('full') or s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
+    source = f"Source: {s.get('source_short') or s['source'].split(',')[0]}"
+    return "\n\n".join([head, first, f"{s['question']} 👇", f"{love}{tags} {' '.join(TAGS[s['topic']].split()[:2])} #TheBetterNepal", "\n".join(x for x in (source, photo_line(credit)) if x)])
 
 
 AGAIN = timedelta(days=180)     # a good-news story may come back after this long
@@ -593,6 +610,7 @@ def publish(now: datetime) -> int:
         print("::error::Nothing could be prepared this time. The next run tries again.")
         return 1
     s, picture, credit = got
+    credit = with_id(credit)
     r = requests.post(f"{GRAPH}/{page}/photos", timeout=120, files={"source": ("card.jpg", picture, "image/jpeg")},
                       data={"message": caption(s, credit), "alt_text_custom": f"{s['country']}: {s['headline']}. {s['number'].replace(' → ', ' to ')} {s['number_label']}".strip(), "access_token": token})
     try:

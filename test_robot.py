@@ -16,15 +16,16 @@ import reel
 import robot
 import share
 
-TOKEN_DAYS = robot.token_days
+TOKEN_DAYS, WITH_ID = robot.token_days, robot.with_id
 
 
 def setUpModule():
-    robot.token_days = lambda token, now: None          # the other tests never ask Facebook
+    robot.token_days = lambda token, now: None          # the other tests never ask Facebook or Wikimedia
+    robot.with_id = lambda credit: credit
 
 
 def tearDownModule():
-    robot.token_days = TOKEN_DAYS
+    robot.token_days, robot.with_id = TOKEN_DAYS, WITH_ID
 
 
 STORIES = json.loads((Path(__file__).parent / "stories.json").read_text(encoding="utf-8"))
@@ -158,9 +159,9 @@ class Automatic(unittest.TestCase):
         self.assertEqual((s["number"], s["headline"], s["country"], s["photo"]["focus"]), ("Blue Lake", "Flamingos love this blue water", "Peru", [.4, .6]))
         self.assertEqual(robot.card(s, photo, credit).size, (1080, 1350))
         c = robot.caption(s, credit)
-        for part in ("#Peru", "#Travel", "Source: Wikipedia", "Photo: Ana, CC BY 4.0"):
+        for part in ("#Peru", "#Travel", "Source: Wikipedia", "📷 Ana, CC BY 4.0"):
             self.assertIn(part, c)
-        self.assertLess(len(c.split("Source:")[0]), 480)
+        self.assertLess(len(c), 420)
 
     def test_a_lie_or_a_missing_key_falls_back_to_the_article(self):
         for got in (self.world({**self.GOOD, "text": "It is 9,999 metres deep."}), self.world(self.GOOD, key="")):
@@ -432,6 +433,24 @@ class TwoADay(unittest.TestCase):
         n = datetime(2027, 1, 2, 11, 0, tzinfo=timezone.utc)
         self.assertEqual(robot.slot(n, 1), datetime(2027, 1, 1, 12, tzinfo=timezone.utc))
         self.assertEqual(robot.slot(n, 2), datetime(2027, 1, 2, 1, tzinfo=timezone.utc))
+
+
+class ShortCaptions(unittest.TestCase):
+    def test_every_story_is_short_and_credits_the_photo(self):
+        credit = {"title": "File:A.jpg", "by": "Ana Maria Lopez", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:A.jpg", "id": 123456789}
+        for s in robot.load("stories.json", []):
+            c = robot.caption(s, credit)
+            self.assertLess(len(c), 520, s["id"])
+            self.assertIn("📷 Ana Maria Lopez, CC BY-SA 4.0 (edited) https://commons.wikimedia.org/?curid=123456789", c)
+            self.assertIn("Source: ", c)
+            self.assertEqual(c.count("http"), 1)
+
+    def test_short_link_or_the_long_one(self):
+        old = {"title": "File:A.jpg", "by": "Ana", "license": "CC0", "page": "https://long"}
+        with mock.patch.object(robot, "commons", return_value={"query": {"pages": {"7": {"pageid": 7}}}}):
+            self.assertIn("curid=7", robot.photo_line(WITH_ID(old)))
+        with mock.patch.object(robot, "commons", side_effect=robot.Busy("x")):
+            self.assertIn("https://long", robot.photo_line(WITH_ID(old)))
 
 if __name__ == "__main__":
     unittest.main()

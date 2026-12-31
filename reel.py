@@ -528,15 +528,14 @@ def caption(reel: dict) -> str:
     S = stories()
     if reel["kind"] == "guess":                 # the answer stays out of the text
         head = "🤔 Can you guess the country from 3 clues?\n\nWrite your answer before the countdown ends. Be honest! 😄\n\nWhich country should we do next? 👇"
-        tags = "#GuessTheCountry #Quiz #Travel #Geography #TheBetterNepal"
+        tags = "#GuessTheCountry #Quiz #Travel #TheBetterNepal"
     else:
         head = f"🌍 {reel['title']}\n\n" + "\n".join(f"{n}. {S[i]['number']}, {S[i]['country']} {S[i]['flag']}" for n, i in enumerate(reel["stories"], 1)) + "\n\nWhich one would you visit first? 1, 2 or 3?"
-        tags = "#Travel #BeautifulPlaces #Nature #BucketList #TheBetterNepal #Nepal"
+        tags = "#Travel #BeautifulPlaces #BucketList #TheBetterNepal"
     if reel["kind"] == "guess":                 # source and photo credit are in the film: links here would give the answer away
-        return "\n\n".join([head, "With love from Nepal 🇳🇵", tags])
-    srcs = "\n".join(dict.fromkeys(S[i]["source_url"] for i in ids(reel)))
-    ph = [f"{c['by']}, {c['license']}, {c['page']}" for i in ids(reel) if (c := credit_of(S[i])).get("license")]
-    return "\n\n".join([head, "With love from Nepal 🇳🇵", "Source:\n" + srcs] + (["Photos via Wikimedia Commons (cropped, text added):\n" + "\n".join(ph)] if ph else []) + [tags])
+        return "\n\n".join([head, "With love from Nepal 🇳🇵\n" + tags])
+    ph = [robot.photo_line(robot.with_id(c)) for i in ids(reel) if (c := credit_of(S[i])).get("license")]
+    return "\n\n".join([head, "With love from Nepal 🇳🇵\n" + tags] + (["\n".join(ph)] if ph else []))
 
 
 def usable(reel):
