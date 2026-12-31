@@ -1,0 +1,31 @@
+[
+ {
+  "id": "auto-living-root-bridge",
+  "country": "India",
+  "flag": "🇮🇳",
+  "number": "Living root bridge",
+  "full": "Living root bridge",
+  "number_label": "",
+  "headline": "Bridges made from living growing roots",
+  "text": "Some of these bridges have two parallel spans and can hold over fifty people at once.",
+  "question": "Could you walk across a living tree?",
+  "hello": "",
+  "icon": "🌍",
+  "source": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+  "photo": {
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "topic": "place",
+  "kind": "world heritage",
+  "credit": {
+   "title": "File:Living root bridges, Nongriat village, Meghalaya2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg",
+   "by": "Arshiya Urveeja Bose",
+   "license": "CC BY 2.0"
+  }
+ }
+]
