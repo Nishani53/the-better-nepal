@@ -95,15 +95,15 @@ class Posting(unittest.TestCase):
 
     def test_they_take_turns(self):
         for k in range(5):
-            self.go(self.now + timedelta(hours=12 * k))
+            self.go(self.now + timedelta(hours=24 * (k // 2) + 13 * (k % 2)))
         self.assertEqual([i.startswith("auto-") for i, _ in self.posted()], [False, True, False, True, False])
 
     def test_if_no_new_place_is_found_a_story_steps_in(self):
         self.works = False
         for k in range(3):
-            self.assertEqual(self.go(self.now + timedelta(hours=12 * k)), (0, 1))
+            self.assertEqual(self.go(self.now + timedelta(hours=24 * (k // 2) + 13 * (k % 2))), (0, 1))
         self.assertEqual([i for i, _ in self.posted()], self.hand)
-        self.assertEqual(self.go(self.now + timedelta(hours=36)), (1, 0))       # red X: GitHub sends an email
+        self.assertEqual(self.go(self.now + timedelta(hours=37)), (1, 0))       # red X: GitHub sends an email
         self.assertEqual(self.go(self.now + timedelta(days=190)), (0, 1))       # after six months old stories return
 
     def test_one_a_day_if_chosen(self):
@@ -413,6 +413,25 @@ class Share(unittest.TestCase):
             self.run_once(listed, {"old", "new"}, self.NOW + timedelta(hours=3)).assert_not_called()          # never twice
             self.assertEqual(self.run_once(listed, {"old", "new"}, self.NOW + timedelta(days=4)).call_args.args[3], "Text old")
             self.run_once(listed, {"old", "new"}, self.NOW + timedelta(days=7)).assert_not_called()           # nothing new: silence
+
+
+class TwoADay(unittest.TestCase):
+    def test_hourly_looks_give_exactly_two_posts_a_day(self):
+        for late in (0, 2, 5):                         # GitHub starts the robot this many hours late
+            times, now = [], datetime(2027, 1, 1, 0, 23, tzinfo=timezone.utc)
+            for h in range(24 * 10):
+                if late and h % 24 < late:
+                    continue
+                t = now + timedelta(hours=h)
+                if not times or not (t - times[-1] < robot.GAPS[2] or times[-1] >= robot.slot(t, 2)):
+                    times.append(t)
+            self.assertIn(len(times), (19, 20, 21), late)
+            self.assertLessEqual(max(b - a for a, b in zip(times, times[1:])), timedelta(hours=18))
+
+    def test_one_a_day(self):
+        n = datetime(2027, 1, 2, 11, 0, tzinfo=timezone.utc)
+        self.assertEqual(robot.slot(n, 1), datetime(2027, 1, 1, 12, tzinfo=timezone.utc))
+        self.assertEqual(robot.slot(n, 2), datetime(2027, 1, 2, 1, tzinfo=timezone.utc))
 
 if __name__ == "__main__":
     unittest.main()

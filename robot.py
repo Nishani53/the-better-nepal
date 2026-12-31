@@ -570,11 +570,18 @@ def post(now: datetime | None = None) -> int:
     return done
 
 
+def slot(now: datetime, a_day: int) -> datetime:
+    """When did the present half of the day begin? There is one post in each half, however late GitHub starts the robot."""
+    hours = (1, 12) if a_day == 2 else (12,)           # UTC: morning and evening in Nepal
+    day = now.replace(minute=0, second=0, microsecond=0)
+    return max(t for d in (0, 1) for h in hours if (t := day.replace(hour=h) - timedelta(days=d)) <= now)
+
+
 def publish(now: datetime) -> int:
     stories, posted, photos = load("stories.json", []), load("posted.json", {}), load("photos.json", {})
     last = max((datetime.fromisoformat(p["time"]) for p in posted.values()), default=None)
     a_day = 1 if os.environ.get("POSTS_A_DAY", "").strip() == "1" else 2
-    if last and now - last < GAPS[a_day]:
+    if last and (now - last < GAPS[a_day] or last >= slot(now, a_day)):
         print(f"Already posted at {last:%Y-%m-%d %H:%M} UTC. Nothing to do.")
         return 0
     page, token = os.environ.get("FB_PAGE_ID", "").strip(), os.environ.get("FB_PAGE_TOKEN", "").strip()
