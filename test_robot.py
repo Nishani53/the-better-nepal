@@ -452,5 +452,43 @@ class ShortCaptions(unittest.TestCase):
         with mock.patch.object(robot, "commons", side_effect=robot.Busy("x")):
             self.assertIn("https://long", robot.photo_line(WITH_ID(old)))
 
+
+class Buildings(unittest.TestCase):
+    FACTS = "The temple was built in the 12th century from sandstone. Hindu pilgrims pray to Vishnu. Its five towers rise 65 metres. The mosque has 82 domes. It is holy."
+
+    def test_only_the_building(self):
+        for good in ("Five towers rise above this temple", "Its towers rise 65 metres", "This mosque wears 82 domes"):
+            self.assertTrue(auto.honest(good, self.FACTS, True), good)
+        for bad in ("Hindu pilgrims come here", "People pray in this temple", "A holy place", "Built for Vishnu", "The mosque was a church, then converted", "Monks live here", "Five gods look down"):
+            self.assertFalse(auto.honest(bad, self.FACTS + " " + bad, True), bad)
+        self.assertFalse(auto.honest("This temple has five towers", self.FACTS), "for other places these words stay out")
+
+    def test_the_mix_over_two_years(self):
+        lands = robot.load("countries.json", {})
+        name = {c["name"]: c for c in lands.values()}
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for f in ("seeds.json", "countries.json"):
+                (root / f).write_text((robot.ROOT / f).read_text(encoding="utf-8"), encoding="utf-8")
+            (root / "rejected.json").write_text(json.dumps({"auto-angkor-wat": "not for this page (temple)", "auto-uluru": "no free photo"}))
+            done, where = [], {}
+            with mock.patch.object(robot, "ROOT", root):
+                first = {x["id"] for x in auto.order(datetime(2027, 1, 1, tzinfo=timezone.utc), random.Random(1))}
+                self.assertTrue("angkor-wat" in first and "uluru" not in first)       # refused under the old rule: welcome now
+                for n in range(700):
+                    x = auto.order(datetime(2027, 1, 1, tzinfo=timezone.utc), random.Random(n))[0]
+                    done.append({"id": f"auto-{x['id']}", "country": lands[x["iso"]]["name"], "kind": x["kind"], "number": x["name"]})
+                    where[x["id"]] = x
+                    (root / "auto.json").write_text(json.dumps(done))
+        faith = [n for n, s in enumerate(done) if s["kind"] in auto.FAITH]
+        self.assertTrue(all(b - a >= 12 for a, b in zip(faith, faith[1:])))
+        self.assertTrue(all(done[a]["kind"] != done[b]["kind"] for a, b in zip(faith, faith[1:])))
+        rich = sum(bool(name[s["country"]].get("rich")) for s in done)
+
+        self.assertLess(rich, 700 * .21)
+        self.assertEqual(len({s["id"] for s in done}), 700)
+        self.assertGreater(rich, 700 * .12)
+        self.assertTrue("uluru" not in where)
+
 if __name__ == "__main__":
     unittest.main()

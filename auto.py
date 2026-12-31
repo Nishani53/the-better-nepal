@@ -34,13 +34,17 @@ WIKI = "https://en.wikipedia.org/w/api.php"
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 KINDS = {"waterfall": "Q34038", "national park": "Q46169", "lake": "Q23397", "island": "Q23442", "group of islands": "Q33837", "desert": "Q8514",
          "canyon": "Q150784", "volcano": "Q8072", "mountain": "Q8502", "beach": "Q40080", "cave": "Q35509", "bay": "Q39594", "world heritage": None}
+FAITH = ("temple", "church", "mosque")          # shown only as beautiful buildings
 ICON = {"waterfall": "💦", "national park": "🌿", "lake": "💙", "island": "🏝️", "group of islands": "🏝️", "desert": "🏜️", "canyon": "🏞️", "volcano": "🌋",
-        "mountain": "⛰️", "beach": "🏖️", "cave": "🔦", "bay": "🌊", "world heritage": "🌍"}
+        "mountain": "⛰️", "beach": "🏖️", "cave": "🔦", "bay": "🌊", "world heritage": "🌍", "temple": "🛕", "church": "⛪", "mosque": "🕌"}
 BAD = re.compile(r"\b(wars?|warfare|battles?|military|army|troops|soldiers?|bomb\w*|nuclear|missiles?|massacres?|genocide|slaves?|slavery|prisons?|prisoners?|"
                  r"concentration|disput\w+|claimed by|occupied|occupation|annex\w+|militants?|terror\w*|insurgen\w+|rebels?|coup|refugees?|kill\w*|murder\w*|deaths?|died|dead|deadly|"
                  r"fatal\w*|disasters?|crash\w*|drown\w*|suicide|executed|execution|temples?|mosques?|church\w*|cathedrals?|monaster\w+|shrines?|pilgrim\w*|holy|sacred|"
                  r"goddess\w*|buddh\w+|hindu\w*|islam\w*|muslims?|christian\w*|jesus|prophet|tombs?|landslides?|earthquakes?|tsunamis?|famine|evacuat\w+|displaced|cemeter\w+|burial|polluted|pollution|poaching|"
                  r"dictator|regime|sovereignty|border dispute|kashmir|crimea|spratly|paracel|tibet\w*|xinjiang|sahara occidental|jerusalem|golan)\b", re.I)
+HOLY = re.compile(r"^(temples?|mosques?|church\w*|cathedrals?|monaster\w+|shrines?|pilgrim\w*|holy|sacred|goddess\w*|buddh\w+|hindu\w*|islam\w*|muslims?|christian\w*|jesus|prophet|tombs?|burial|cemeter\w+)$", re.I)
+BUILDING = re.compile(r"\b(temples?|mosques?|church(es)?|cathedrals?|shrines?|pagodas?)\b", re.I)          # these words may be used for such a building, and no others
+BELIEF = re.compile(r"\b(pray\w*|worship\w*|faiths?|faithful|religio\w*|relics?|deit\w+|divine|bless\w*|ritual\w*|priests?|monks?|imams?|bishops?|popes?|allah|quran\w*|bible|biblical|shiva|vishnu|krishna|virgin|baptis\w+|sect|enlighten\w*|nirvana|heaven\w*|spiritual\w*|soul|mecca|destroyed|demolish\w*|convert\w*)\b", re.I)
 OUT = re.compile(r"\b(president|government|communis\w+|coloni\w+|gods?|saints?|politic\w*|protest\w*|poverty|poor|danger\w*|threat\w*|endangered|flood\w*|armenian highlands?|humans?( \w+){0,3} (evolv\w+|evolution|originat\w+))\b", re.I)
 DULL = re.compile(r"\b(breathtaking|stunning|paradise|hidden gem|must-see|nestled|picturesque|airport|population|inhabitants|people live|home to [\d,]+ people|tentative|municipality|administrative|census|hectares|located|situated|region)\b", re.I)
 SUPER = re.compile(r"\b(\w+est|only|first|most|unique|never|always|every|best|top)\b", re.I)
@@ -88,7 +92,7 @@ def refresh(now: datetime) -> list[dict]:
 def places(now: datetime) -> list[dict]:
     """The shipped list, plus whatever Wikidata added."""
     out = [{"id": s.get("wd") or re.sub(r"\W+", "-", s["name"].lower()).strip("-"), "kind": s["kind"], "iso": s["iso"], "links": s["rank"],
-            "article": "" if s.get("wd") else s["name"], "name": s["name"], "wd": s.get("wd", "")} for s in robot.load("seeds.json", [])]
+            "article": "" if s.get("wd") else s["name"], "name": s["name"], "wd": s.get("wd", ""), "ok": s.get("ok", False)} for s in robot.load("seeds.json", [])]
     out = list({x["id"]: x for x in reversed(out)}.values())[::-1]
     have = {re.sub(r"\W", "", x["name"].lower()) for x in out} | {x["wd"] for x in out}
     for x in robot.load("places.json", {}).get("places", []):
@@ -132,8 +136,12 @@ def numbers(s: str) -> set:
     return {n.replace(",", "").rstrip(".") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", s)}
 
 
-def honest(words: str, facts: str) -> bool:
+def honest(words: str, facts: str, building: bool = False) -> bool:
     """Nothing that the article does not say: no new numbers, no new 'largest', nothing forbidden."""
+    if BELIEF.search(words):
+        return False
+    if building:                                           # "this temple" is fine; what people believe is not our subject
+        words = BUILDING.sub("building", words)
     if BAD.search(words) or OUT.search(words) or "http" in words or "#" in words:
         return False
     if not numbers(words) <= numbers(facts):
@@ -157,7 +165,7 @@ def sentences(facts: str, room: int = 230) -> str:
 ASK = ["Would you go there?", "Is it on your list now?", "Who would you take with you?", "Have you ever seen a place like this?", "Who is here from {c}? {f}"]
 PLAIN = {"waterfall": "A waterfall worth a long trip", "national park": "Wild, green and beautiful", "lake": "Water, sky and silence", "island": "An island to dream about",
          "group of islands": "Islands to dream about", "desert": "Sand as far as you can see", "canyon": "Carved by time", "volcano": "A mountain made by fire", "mountain": "High, quiet and beautiful",
-         "beach": "Sand, sun and sea", "cave": "Another world under the ground", "bay": "Where the land hugs the sea", "world heritage": "A treasure for the whole world"}
+         "beach": "Sand, sun and sea", "cave": "Another world under the ground", "bay": "Where the land hugs the sea", "world heritage": "A treasure for the whole world", "temple": "Built by hand, long ago", "church": "Look up and be amazed", "mosque": "Color, light and patterns"}
 
 
 # ---------- Gemini ----------
@@ -172,7 +180,7 @@ ARTICLE (the only facts you may use):
 {n} photos follow, numbered from 1.
 
 Answer in JSON:
-- fit: false if this place is mainly about religion, politics, war, a disputed area, a disaster or sadness, or is dull (a plain town, a company, a building nobody would travel for). Otherwise true.
+{special}- fit: false if this place is mainly about religion, politics, war, a disputed area, a disaster or sadness, or is dull (a plain town, a company, a building nobody would travel for). Otherwise true.
 - photo: the number of the most beautiful, eye-catching photo that really shows this place. It must be sharp and colorful, and must work when cut to a tall poster. Never a map, drawing, satellite picture, sign, black-and-white picture, picture with text on it, or picture where a person's face is easy to recognize. 0 if none is good.
   The words cover the lower third of the poster, so prefer photos whose subject is in the upper or middle part.
 - left, top, right, bottom: a box around the whole main subject in that photo (an animal with its head, a boat, a peak, a waterfall), from 0 to 100, measured from the left and top edges.
@@ -183,6 +191,12 @@ Answer in JSON:
   Never write about how many people live there, airports, hectares, official lists, districts, or where it is on the map. No advertising words such as "stunning", "breathtaking", "paradise" or "must-see".
 - question: a short, easy, playful question about this place that everyone can answer, at most 60 characters. Not "Would you like to visit?".
 Use a number, or a word such as "largest", "oldest", "only" or "first", only if the article says so. If the article is not sure (may, perhaps, legend, one study), show that doubt or choose another fact. Never write about where humans came from. No hashtags, no emoji, no dashes. Never mention politics, war, religion or anything sad."""
+SPECIAL = """THIS PLACE IS SHOWN ONLY AS A BEAUTIFUL BUILDING. "fit" is true if the photos are beautiful, even though the building belongs to a religion.
+Write only about how it looks, how and when it was built, its size, materials, colors, light, or a surprising detail of the architecture.
+Never write about gods, prayer, worship, beliefs, holy people, ceremonies, rulers' wars, or whose place it was before. Do not name any religion.
+Choose a photo of the building from outside or of its architecture, never people praying, statues being worshipped or a ceremony.
+
+"""
 SCHEMA = {"type": "OBJECT", "properties": {"fit": {"type": "BOOLEAN"}, "photo": {"type": "INTEGER"}, **{k: {"type": "INTEGER"} for k in ("left", "top", "right", "bottom")},
                                            "hook": {"type": "STRING"}, "text": {"type": "STRING"}, "question": {"type": "STRING"}},
           "required": ["fit", "photo", "hook", "text", "question"]}
@@ -205,7 +219,7 @@ def models(key: str) -> list[str]:
 
 
 def ask(name: str, country: str, kind: str, facts: str, pics: list[Image.Image], note: str = "") -> dict | None:
-    return call(PROMPT.format(name=name, country=country, kind=kind, facts=facts[:9000], n=len(pics)) + ("\n\n" + note if note else ""), pics, SCHEMA, .8)
+    return call(PROMPT.format(name=name, country=country, kind=kind, facts=facts[:9000], n=len(pics), special=SPECIAL if kind in FAITH else "") + ("\n\n" + note if note else ""), pics, SCHEMA, .8)
 
 
 def call(prompt: str, pics: list[Image.Image], schema: dict, warmth: float) -> dict | None:
@@ -308,7 +322,8 @@ def build(x: dict, rnd: random.Random):
         return "already shown under another name"
     if len(a["text"]) < 150 or not a["url"]:
         return "article too short"
-    if m := BAD.search(f"{a['about']} {a['text']}"):
+    bad = [] if x.get("ok") else [m for m in BAD.finditer(f"{a['about']} {a['text']}") if not HOLY.match(m.group(0))]       # an old town may have a church
+    if m := next(iter(bad), None):
         return f"not for this page ({m.group(0)})"
     full, name = name, re.sub(r" (National Park|National Reserve|Biosphere Reserve|Conservation Area)$", "", name) if len(name) > 18 and not re.match(r"(Volcanoes|Lakes?|Mountains?|Glaciers?|Islands?|Coastal|Central|Northern|Southern|Eastern|Western) National", name) else name
     if len(name) > 30 or not re.search(r"[A-Za-z]", name):
@@ -341,7 +356,7 @@ def build(x: dict, rnd: random.Random):
                 return "too long or too short"
             if m := DULL.search(f"{hook} {text} {q}"):
                 return f"dull word: {m.group(0)}"
-            return "" if honest(f"{hook} {text} {q}", f"{name} {land['name']} {facts}") else "it says something that is not in the article, or something sad"
+            return "" if honest(f"{hook} {text} {q}", f"{name} {land['name']} {facts}", x["kind"] in FAITH) else "it says something that is not in the article, or something sad"
         hook, text, q = clean(got)
         hook, why = hook.rstrip("."), wrong(hook.rstrip("."), text, q)
         if why:                                  # one more chance, with the reason
@@ -355,6 +370,8 @@ def build(x: dict, rnd: random.Random):
             print(f"  {name}: caption failed the check, using the article's own words ({hook} | {text})"[:300])
     else:
         n = max(range(len(small)), key=lambda i: colorful(small[i])) + 1
+    if not by_ai and x.get("ok"):
+        raise RuntimeError("no good words today")          # never the article's own words for these: it stays in the list
     if not by_ai:
         hook, text = PLAIN[x["kind"]], sentences(a["text"])
         q = rnd.choice(ASK).format(c=land["name"], f=land["flag"])
@@ -375,13 +392,20 @@ def build(x: dict, rnd: random.Random):
 def order(now: datetime, rnd: random.Random) -> list[dict]:
     """Famous places a little earlier, a new country each time, not the same kind twice in a row."""
     done = robot.load("auto.json", [])
-    bad, seen = set(robot.load("rejected.json", {})), {s["id"] for s in done}
+    old = re.compile(r"\((temples?|mosques?|church\w*|cathedrals?|monaster\w+|shrines?|buddh\w+|hindu\w*)\)", re.I)
+    bad = {i for i, why in robot.load("rejected.json", {}).items() if not old.search(why)}            # refused under the old rule: try again
+    seen = {s["id"] for s in done}
     latest = [s["country"] for s in done[-14:]]
     kinds = [s.get("kind") for s in done[-2:]]
     lands = robot.load("countries.json", {})
     hand = [re.sub(r"\W", "", s["number"].lower()) for s in robot.load("stories.json", []) if s["topic"] == "place"]
+    faith = [s.get("kind") for s in done if s.get("kind") in FAITH]
+    rest = any(k in FAITH for k in [s.get("kind") for s in done[-11:]])          # at most one such building in twelve places
+    rich = any(c.get("rich") for c in lands.values() if c["name"] in latest[-4:])   # at most one rich country in five
     pool = []
     for x in places(now):
+        if x["kind"] in FAITH and (rest or x["kind"] == (faith or [""])[-1]) or rich and lands[x["iso"]].get("rich"):
+            continue
         if f"auto-{x['id']}" in bad or any(h in re.sub(r"\W", "", x["name"].lower()) for h in hand):
             continue
         c = lands[x["iso"]]["name"]
@@ -405,7 +429,7 @@ def new_story(now: datetime | None = None, tries: int = 14):
             print(f"  {e}")
             break
         except Exception as e:  # noqa: BLE001  (network trouble: not the place's fault, so it stays in the list)
-            print(f"  {x['name']}: {type(e).__name__}")
+            print(f"  {x['name']}: {type(e).__name__}" + (f" ({e})" if isinstance(e, RuntimeError) else ""))
             trouble += 1
             if trouble > 4:
                 break

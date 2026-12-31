@@ -1,2367 +1,3071 @@
 {
-"AF": {
-"name": "Afghanistan",
-"flag": "🇦🇫",
-"region": "South Asia",
-"capital": "Kabul",
-"languages": [
-"Dari",
-"Pashto",
-"Turkmen"
-],
-"landlocked": true,
-"area": 652230,
-"neighbors": [
-"Iran",
-"Pakistan",
-"Turkmenistan",
-"Uzbekistan",
-"Tajikistan",
-"China"
-]
-},
-"AO": {
-"name": "Angola",
-"flag": "🇦🇴",
-"region": "Central Africa",
-"capital": "Luanda",
-"languages": [
-"Portuguese"
-],
-"landlocked": false,
-"area": 1246700,
-"neighbors": [
-"Congo",
-"DR Congo",
-"Zambia",
-"Namibia"
-]
-},
-"AE": {
-"name": "United Arab Emirates",
-"flag": "🇦🇪",
-"region": "Western Asia",
-"capital": "Abu Dhabi",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 83600,
-"neighbors": [
-"Oman",
-"Saudi Arabia"
-]
-},
-"AR": {
-"name": "Argentina",
-"flag": "🇦🇷",
-"region": "South America",
-"capital": "Buenos Aires",
-"languages": [
-"Guaraní",
-"Spanish"
-],
-"landlocked": false,
-"area": 2780400,
-"neighbors": [
-"Bolivia",
-"Brazil",
-"Chile",
-"Paraguay",
-"Uruguay"
-]
-},
-"AM": {
-"name": "Armenia",
-"flag": "🇦🇲",
-"region": "Western Asia",
-"capital": "Yerevan",
-"languages": [
-"Armenian"
-],
-"landlocked": true,
-"area": 29743,
-"neighbors": [
-"Azerbaijan",
-"Georgia",
-"Iran",
-"Türkiye"
-]
-},
-"AG": {
-"name": "Antigua and Barbuda",
-"flag": "🇦🇬",
-"region": "the Caribbean",
-"capital": "Saint John's",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 442,
-"neighbors": []
-},
-"AZ": {
-"name": "Azerbaijan",
-"flag": "🇦🇿",
-"region": "Western Asia",
-"capital": "Baku",
-"languages": [
-"Azerbaijani",
-"Russian"
-],
-"landlocked": true,
-"area": 86600,
-"neighbors": [
-"Armenia",
-"Georgia",
-"Iran",
-"Russia",
-"Türkiye"
-]
-},
-"BI": {
-"name": "Burundi",
-"flag": "🇧🇮",
-"region": "East Africa",
-"capital": "Gitega",
-"languages": [
-"French",
-"Kirundi"
-],
-"landlocked": true,
-"area": 27834,
-"neighbors": [
-"DR Congo",
-"Rwanda",
-"Tanzania"
-]
-},
-"BJ": {
-"name": "Benin",
-"flag": "🇧🇯",
-"region": "West Africa",
-"capital": "Porto-Novo",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 112622,
-"neighbors": [
-"Burkina Faso",
-"Niger",
-"Nigeria",
-"Togo"
-]
-},
-"BF": {
-"name": "Burkina Faso",
-"flag": "🇧🇫",
-"region": "West Africa",
-"capital": "Ouagadougou",
-"languages": [
-"French"
-],
-"landlocked": true,
-"area": 272967,
-"neighbors": [
-"Benin",
-"Ivory Coast",
-"Ghana",
-"Mali",
-"Niger",
-"Togo"
-]
-},
-"BD": {
-"name": "Bangladesh",
-"flag": "🇧🇩",
-"region": "South Asia",
-"capital": "Dhaka",
-"languages": [
-"Bengali"
-],
-"landlocked": false,
-"area": 147570,
-"neighbors": [
-"Myanmar",
-"India"
-]
-},
-"BH": {
-"name": "Bahrain",
-"flag": "🇧🇭",
-"region": "Western Asia",
-"capital": "Manama",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 765,
-"neighbors": []
-},
-"BS": {
-"name": "Bahamas",
-"flag": "🇧🇸",
-"region": "the Caribbean",
-"capital": "Nassau",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 13943,
-"neighbors": []
-},
-"BZ": {
-"name": "Belize",
-"flag": "🇧🇿",
-"region": "Central America",
-"capital": "Belmopan",
-"languages": [
-"Belizean Creole",
-"English",
-"Spanish"
-],
-"landlocked": false,
-"area": 22966,
-"neighbors": [
-"Guatemala",
-"Mexico"
-]
-},
-"BO": {
-"name": "Bolivia",
-"flag": "🇧🇴",
-"region": "South America",
-"capital": "",
-"languages": [
-"Aymara",
-"Guaraní",
-"Quechua",
-"Spanish"
-],
-"landlocked": true,
-"area": 1098581,
-"neighbors": [
-"Argentina",
-"Brazil",
-"Chile",
-"Paraguay",
-"Peru"
-]
-},
-"BR": {
-"name": "Brazil",
-"flag": "🇧🇷",
-"region": "South America",
-"capital": "Brasília",
-"languages": [
-"Portuguese"
-],
-"landlocked": false,
-"area": 8515767,
-"neighbors": [
-"Argentina",
-"Bolivia",
-"Colombia",
-"Guyana",
-"Paraguay",
-"Peru",
-"Suriname",
-"Uruguay",
-"Venezuela"
-]
-},
-"BB": {
-"name": "Barbados",
-"flag": "🇧🇧",
-"region": "the Caribbean",
-"capital": "Bridgetown",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 430,
-"neighbors": []
-},
-"BN": {
-"name": "Brunei",
-"flag": "🇧🇳",
-"region": "Southeast Asia",
-"capital": "Bandar Seri Begawan",
-"languages": [
-"Malay"
-],
-"landlocked": false,
-"area": 5765,
-"neighbors": [
-"Malaysia"
-]
-},
-"BT": {
-"name": "Bhutan",
-"flag": "🇧🇹",
-"region": "South Asia",
-"capital": "Thimphu",
-"languages": [
-"Dzongkha"
-],
-"landlocked": true,
-"area": 38394,
-"neighbors": [
-"China",
-"India"
-]
-},
-"BW": {
-"name": "Botswana",
-"flag": "🇧🇼",
-"region": "Southern Africa",
-"capital": "Gaborone",
-"languages": [
-"English",
-"Tswana"
-],
-"landlocked": true,
-"area": 582000,
-"neighbors": [
-"Namibia",
-"South Africa",
-"Zambia",
-"Zimbabwe"
-]
-},
-"CF": {
-"name": "Central African Republic",
-"flag": "🇨🇫",
-"region": "Central Africa",
-"capital": "Bangui",
-"languages": [
-"French",
-"Sango"
-],
-"landlocked": true,
-"area": 622984,
-"neighbors": [
-"Cameroon",
-"Chad",
-"DR Congo",
-"Congo",
-"South Sudan",
-"Sudan"
-]
-},
-"CL": {
-"name": "Chile",
-"flag": "🇨🇱",
-"region": "South America",
-"capital": "Santiago",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 756102,
-"neighbors": [
-"Argentina",
-"Bolivia",
-"Peru"
-]
-},
-"CN": {
-"name": "China",
-"flag": "🇨🇳",
-"region": "East Asia",
-"capital": "Beijing",
-"languages": [
-"Chinese"
-],
-"landlocked": false,
-"area": 9706961,
-"neighbors": [
-"Afghanistan",
-"Bhutan",
-"Myanmar",
-"India",
-"Kazakhstan",
-"Nepal",
-"Kyrgyzstan",
-"Laos",
-"Mongolia",
-"Pakistan",
-"Russia",
-"Tajikistan",
-"Vietnam"
-]
-},
-"CI": {
-"name": "Ivory Coast",
-"flag": "🇨🇮",
-"region": "West Africa",
-"capital": "Yamoussoukro",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 322463,
-"neighbors": [
-"Burkina Faso",
-"Ghana",
-"Guinea",
-"Liberia",
-"Mali"
-]
-},
-"CM": {
-"name": "Cameroon",
-"flag": "🇨🇲",
-"region": "Central Africa",
-"capital": "Yaoundé",
-"languages": [
-"English",
-"French"
-],
-"landlocked": false,
-"area": 475442,
-"neighbors": [
-"Central African Republic",
-"Chad",
-"Congo",
-"Equatorial Guinea",
-"Gabon",
-"Nigeria"
-]
-},
-"CD": {
-"name": "DR Congo",
-"flag": "🇨🇩",
-"region": "Central Africa",
-"capital": "Kinshasa",
-"languages": [
-"French",
-"Kikongo",
-"Lingala",
-"Tshiluba",
-"Swahili"
-],
-"landlocked": false,
-"area": 2344858,
-"neighbors": [
-"Angola",
-"Burundi",
-"Central African Republic",
-"Congo",
-"Rwanda",
-"South Sudan",
-"Tanzania",
-"Uganda",
-"Zambia"
-]
-},
-"CG": {
-"name": "Congo",
-"flag": "🇨🇬",
-"region": "Central Africa",
-"capital": "Brazzaville",
-"languages": [
-"French",
-"Kikongo",
-"Lingala"
-],
-"landlocked": false,
-"area": 342000,
-"neighbors": [
-"Angola",
-"Cameroon",
-"Central African Republic",
-"DR Congo",
-"Gabon"
-]
-},
-"CO": {
-"name": "Colombia",
-"flag": "🇨🇴",
-"region": "South America",
-"capital": "Bogotá",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 1141748,
-"neighbors": [
-"Brazil",
-"Ecuador",
-"Panama",
-"Peru",
-"Venezuela"
-]
-},
-"KM": {
-"name": "Comoros",
-"flag": "🇰🇲",
-"region": "East Africa",
-"capital": "Moroni",
-"languages": [
-"Arabic",
-"French",
-"Comorian"
-],
-"landlocked": false,
-"area": 1862,
-"neighbors": []
-},
-"CV": {
-"name": "Cabo Verde",
-"flag": "🇨🇻",
-"region": "West Africa",
-"capital": "Praia",
-"languages": [
-"Portuguese"
-],
-"landlocked": false,
-"area": 4033,
-"neighbors": []
-},
-"CR": {
-"name": "Costa Rica",
-"flag": "🇨🇷",
-"region": "Central America",
-"capital": "San José",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 51100,
-"neighbors": [
-"Nicaragua",
-"Panama"
-]
-},
-"CU": {
-"name": "Cuba",
-"flag": "🇨🇺",
-"region": "the Caribbean",
-"capital": "Havana",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 109884,
-"neighbors": []
-},
-"DJ": {
-"name": "Djibouti",
-"flag": "🇩🇯",
-"region": "East Africa",
-"capital": "Djibouti",
-"languages": [
-"Arabic",
-"French"
-],
-"landlocked": false,
-"area": 23200,
-"neighbors": [
-"Eritrea",
-"Ethiopia",
-"Somalia"
-]
-},
-"DM": {
-"name": "Dominica",
-"flag": "🇩🇲",
-"region": "the Caribbean",
-"capital": "Roseau",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 751,
-"neighbors": []
-},
-"DO": {
-"name": "Dominican Republic",
-"flag": "🇩🇴",
-"region": "the Caribbean",
-"capital": "Santo Domingo",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 48671,
-"neighbors": [
-"Haiti"
-]
-},
-"DZ": {
-"name": "Algeria",
-"flag": "🇩🇿",
-"region": "North Africa",
-"capital": "Algiers",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 2381741,
-"neighbors": [
-"Tunisia",
-"Libya",
-"Niger",
-"Mauritania",
-"Mali",
-"Morocco"
-]
-},
-"EC": {
-"name": "Ecuador",
-"flag": "🇪🇨",
-"region": "South America",
-"capital": "Quito",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 276841,
-"neighbors": [
-"Colombia",
-"Peru"
-]
-},
-"EG": {
-"name": "Egypt",
-"flag": "🇪🇬",
-"region": "North Africa",
-"capital": "Cairo",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 1002450,
-"neighbors": [
-"Libya",
-"Sudan"
-]
-},
-"ER": {
-"name": "Eritrea",
-"flag": "🇪🇷",
-"region": "East Africa",
-"capital": "Asmara",
-"languages": [
-"Arabic",
-"English",
-"Tigrinya"
-],
-"landlocked": false,
-"area": 117600,
-"neighbors": [
-"Djibouti",
-"Ethiopia",
-"Sudan"
-]
-},
-"ET": {
-"name": "Ethiopia",
-"flag": "🇪🇹",
-"region": "East Africa",
-"capital": "Addis Ababa",
-"languages": [
-"Amharic"
-],
-"landlocked": true,
-"area": 1104300,
-"neighbors": [
-"Djibouti",
-"Eritrea",
-"Kenya",
-"Somalia",
-"South Sudan",
-"Sudan"
-]
-},
-"FJ": {
-"name": "Fiji",
-"flag": "🇫🇯",
-"region": "the Pacific Ocean",
-"capital": "Suva",
-"languages": [
-"English",
-"Fijian",
-"Fiji Hindi"
-],
-"landlocked": false,
-"area": 18272,
-"neighbors": []
-},
-"FM": {
-"name": "Micronesia",
-"flag": "🇫🇲",
-"region": "the Pacific Ocean",
-"capital": "Palikir",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 702,
-"neighbors": []
-},
-"GA": {
-"name": "Gabon",
-"flag": "🇬🇦",
-"region": "Central Africa",
-"capital": "Libreville",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 267668,
-"neighbors": [
-"Cameroon",
-"Congo",
-"Equatorial Guinea"
-]
-},
-"GE": {
-"name": "Georgia",
-"flag": "🇬🇪",
-"region": "Western Asia",
-"capital": "Tbilisi",
-"languages": [
-"Georgian"
-],
-"landlocked": false,
-"area": 69700,
-"neighbors": [
-"Armenia",
-"Azerbaijan",
-"Russia",
-"Türkiye"
-]
-},
-"GH": {
-"name": "Ghana",
-"flag": "🇬🇭",
-"region": "West Africa",
-"capital": "Accra",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 238533,
-"neighbors": [
-"Burkina Faso",
-"Ivory Coast",
-"Togo"
-]
-},
-"GN": {
-"name": "Guinea",
-"flag": "🇬🇳",
-"region": "West Africa",
-"capital": "Conakry",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 245857,
-"neighbors": [
-"Ivory Coast",
-"Guinea-Bissau",
-"Liberia",
-"Mali",
-"Senegal",
-"Sierra Leone"
-]
-},
-"GM": {
-"name": "Gambia",
-"flag": "🇬🇲",
-"region": "West Africa",
-"capital": "Banjul",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 10689,
-"neighbors": [
-"Senegal"
-]
-},
-"GW": {
-"name": "Guinea-Bissau",
-"flag": "🇬🇼",
-"region": "West Africa",
-"capital": "Bissau",
-"languages": [
-"Portuguese",
-"Upper Guinea Creole"
-],
-"landlocked": false,
-"area": 36125,
-"neighbors": [
-"Guinea",
-"Senegal"
-]
-},
-"GQ": {
-"name": "Equatorial Guinea",
-"flag": "🇬🇶",
-"region": "Central Africa",
-"capital": "Malabo",
-"languages": [
-"French",
-"Portuguese",
-"Spanish"
-],
-"landlocked": false,
-"area": 28051,
-"neighbors": [
-"Cameroon",
-"Gabon"
-]
-},
-"GD": {
-"name": "Grenada",
-"flag": "🇬🇩",
-"region": "the Caribbean",
-"capital": "St. George's",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 344,
-"neighbors": []
-},
-"GT": {
-"name": "Guatemala",
-"flag": "🇬🇹",
-"region": "Central America",
-"capital": "Guatemala City",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 108889,
-"neighbors": [
-"Belize",
-"El Salvador",
-"Honduras",
-"Mexico"
-]
-},
-"GY": {
-"name": "Guyana",
-"flag": "🇬🇾",
-"region": "South America",
-"capital": "Georgetown",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 214969,
-"neighbors": [
-"Brazil",
-"Suriname",
-"Venezuela"
-]
-},
-"HN": {
-"name": "Honduras",
-"flag": "🇭🇳",
-"region": "Central America",
-"capital": "Tegucigalpa",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 112492,
-"neighbors": [
-"Guatemala",
-"El Salvador",
-"Nicaragua"
-]
-},
-"HT": {
-"name": "Haiti",
-"flag": "🇭🇹",
-"region": "the Caribbean",
-"capital": "Port-au-Prince",
-"languages": [
-"French",
-"Haitian Creole"
-],
-"landlocked": false,
-"area": 27750,
-"neighbors": [
-"Dominican Republic"
-]
-},
-"ID": {
-"name": "Indonesia",
-"flag": "🇮🇩",
-"region": "Southeast Asia",
-"capital": "Jakarta",
-"languages": [
-"Indonesian"
-],
-"landlocked": false,
-"area": 1904569,
-"neighbors": [
-"Timor-Leste",
-"Malaysia",
-"Papua New Guinea"
-]
-},
-"IN": {
-"name": "India",
-"flag": "🇮🇳",
-"region": "South Asia",
-"capital": "New Delhi",
-"languages": [
-"English",
-"Hindi",
-"Tamil"
-],
-"landlocked": false,
-"area": 3287590,
-"neighbors": [
-"Bangladesh",
-"Bhutan",
-"Myanmar",
-"China",
-"Nepal",
-"Pakistan"
-]
-},
-"IR": {
-"name": "Iran",
-"flag": "🇮🇷",
-"region": "South Asia",
-"capital": "Tehran",
-"languages": [
-"Persian (Farsi)"
-],
-"landlocked": false,
-"area": 1648195,
-"neighbors": [
-"Afghanistan",
-"Armenia",
-"Azerbaijan",
-"Iraq",
-"Pakistan",
-"Türkiye",
-"Turkmenistan"
-]
-},
-"IQ": {
-"name": "Iraq",
-"flag": "🇮🇶",
-"region": "Western Asia",
-"capital": "Baghdad",
-"languages": [
-"Arabic",
-"Aramaic",
-"Sorani"
-],
-"landlocked": false,
-"area": 438317,
-"neighbors": [
-"Iran",
-"Jordan",
-"Kuwait",
-"Saudi Arabia",
-"Syria",
-"Türkiye"
-]
-},
-"JM": {
-"name": "Jamaica",
-"flag": "🇯🇲",
-"region": "the Caribbean",
-"capital": "Kingston",
-"languages": [
-"English",
-"Jamaican Patois"
-],
-"landlocked": false,
-"area": 10991,
-"neighbors": []
-},
-"JO": {
-"name": "Jordan",
-"flag": "🇯🇴",
-"region": "Western Asia",
-"capital": "Amman",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 89342,
-"neighbors": [
-"Iraq",
-"Saudi Arabia",
-"Syria"
-]
-},
-"JP": {
-"name": "Japan",
-"flag": "🇯🇵",
-"region": "East Asia",
-"capital": "Tokyo",
-"languages": [
-"Japanese"
-],
-"landlocked": false,
-"area": 377930,
-"neighbors": []
-},
-"KZ": {
-"name": "Kazakhstan",
-"flag": "🇰🇿",
-"region": "Central Asia",
-"capital": "Astana",
-"languages": [
-"Kazakh",
-"Russian"
-],
-"landlocked": true,
-"area": 2724900,
-"neighbors": [
-"China",
-"Kyrgyzstan",
-"Russia",
-"Turkmenistan",
-"Uzbekistan"
-]
-},
-"KE": {
-"name": "Kenya",
-"flag": "🇰🇪",
-"region": "East Africa",
-"capital": "Nairobi",
-"languages": [
-"English",
-"Swahili"
-],
-"landlocked": false,
-"area": 580367,
-"neighbors": [
-"Ethiopia",
-"Somalia",
-"South Sudan",
-"Tanzania",
-"Uganda"
-]
-},
-"KG": {
-"name": "Kyrgyzstan",
-"flag": "🇰🇬",
-"region": "Central Asia",
-"capital": "Bishkek",
-"languages": [
-"Kyrgyz",
-"Russian"
-],
-"landlocked": true,
-"area": 199951,
-"neighbors": [
-"China",
-"Kazakhstan",
-"Tajikistan",
-"Uzbekistan"
-]
-},
-"KH": {
-"name": "Cambodia",
-"flag": "🇰🇭",
-"region": "Southeast Asia",
-"capital": "Phnom Penh",
-"languages": [
-"Khmer"
-],
-"landlocked": false,
-"area": 181035,
-"neighbors": [
-"Laos",
-"Thailand",
-"Vietnam"
-]
-},
-"KI": {
-"name": "Kiribati",
-"flag": "🇰🇮",
-"region": "the Pacific Ocean",
-"capital": "South Tarawa",
-"languages": [
-"English",
-"Gilbertese"
-],
-"landlocked": false,
-"area": 811,
-"neighbors": []
-},
-"KN": {
-"name": "Saint Kitts and Nevis",
-"flag": "🇰🇳",
-"region": "the Caribbean",
-"capital": "Basseterre",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 261,
-"neighbors": []
-},
-"KR": {
-"name": "South Korea",
-"flag": "🇰🇷",
-"region": "East Asia",
-"capital": "Seoul",
-"languages": [
-"Korean"
-],
-"landlocked": false,
-"area": 100210,
-"neighbors": []
-},
-"KW": {
-"name": "Kuwait",
-"flag": "🇰🇼",
-"region": "Western Asia",
-"capital": "Kuwait City",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 17818,
-"neighbors": [
-"Iraq",
-"Saudi Arabia"
-]
-},
-"LA": {
-"name": "Laos",
-"flag": "🇱🇦",
-"region": "Southeast Asia",
-"capital": "Vientiane",
-"languages": [
-"Lao"
-],
-"landlocked": true,
-"area": 236800,
-"neighbors": [
-"Myanmar",
-"Cambodia",
-"China",
-"Thailand",
-"Vietnam"
-]
-},
-"LB": {
-"name": "Lebanon",
-"flag": "🇱🇧",
-"region": "Western Asia",
-"capital": "Beirut",
-"languages": [
-"Arabic",
-"French"
-],
-"landlocked": false,
-"area": 10452,
-"neighbors": [
-"Syria"
-]
-},
-"LR": {
-"name": "Liberia",
-"flag": "🇱🇷",
-"region": "West Africa",
-"capital": "Monrovia",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 111369,
-"neighbors": [
-"Guinea",
-"Ivory Coast",
-"Sierra Leone"
-]
-},
-"LY": {
-"name": "Libya",
-"flag": "🇱🇾",
-"region": "North Africa",
-"capital": "Tripoli",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 1759540,
-"neighbors": [
-"Algeria",
-"Chad",
-"Egypt",
-"Niger",
-"Sudan",
-"Tunisia"
-]
-},
-"LC": {
-"name": "Saint Lucia",
-"flag": "🇱🇨",
-"region": "the Caribbean",
-"capital": "Castries",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 616,
-"neighbors": []
-},
-"LK": {
-"name": "Sri Lanka",
-"flag": "🇱🇰",
-"region": "South Asia",
-"capital": "",
-"languages": [
-"Sinhala",
-"Tamil"
-],
-"landlocked": false,
-"area": 65610,
-"neighbors": [
-"India"
-]
-},
-"LS": {
-"name": "Lesotho",
-"flag": "🇱🇸",
-"region": "Southern Africa",
-"capital": "Maseru",
-"languages": [
-"English",
-"Sotho"
-],
-"landlocked": true,
-"area": 30355,
-"neighbors": [
-"South Africa"
-]
-},
-"MA": {
-"name": "Morocco",
-"flag": "🇲🇦",
-"region": "North Africa",
-"capital": "Rabat",
-"languages": [
-"Arabic",
-"Berber"
-],
-"landlocked": false,
-"area": 446550,
-"neighbors": [
-"Algeria",
-"Spain"
-]
-},
-"MG": {
-"name": "Madagascar",
-"flag": "🇲🇬",
-"region": "East Africa",
-"capital": "Antananarivo",
-"languages": [
-"French",
-"Malagasy"
-],
-"landlocked": false,
-"area": 587041,
-"neighbors": []
-},
-"MV": {
-"name": "Maldives",
-"flag": "🇲🇻",
-"region": "South Asia",
-"capital": "Malé",
-"languages": [
-"Maldivian"
-],
-"landlocked": false,
-"area": 300,
-"neighbors": []
-},
-"MX": {
-"name": "Mexico",
-"flag": "🇲🇽",
-"region": "North America",
-"capital": "Mexico City",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 1964375,
-"neighbors": [
-"Belize",
-"Guatemala",
-"United States"
-]
-},
-"MH": {
-"name": "Marshall Islands",
-"flag": "🇲🇭",
-"region": "the Pacific Ocean",
-"capital": "Majuro",
-"languages": [
-"English",
-"Marshallese"
-],
-"landlocked": false,
-"area": 181,
-"neighbors": []
-},
-"ML": {
-"name": "Mali",
-"flag": "🇲🇱",
-"region": "West Africa",
-"capital": "Bamako",
-"languages": [
-"French"
-],
-"landlocked": true,
-"area": 1240192,
-"neighbors": [
-"Algeria",
-"Burkina Faso",
-"Guinea",
-"Ivory Coast",
-"Mauritania",
-"Niger",
-"Senegal"
-]
-},
-"MM": {
-"name": "Myanmar",
-"flag": "🇲🇲",
-"region": "Southeast Asia",
-"capital": "Naypyidaw",
-"languages": [
-"Burmese"
-],
-"landlocked": false,
-"area": 676578,
-"neighbors": [
-"Bangladesh",
-"China",
-"India",
-"Laos",
-"Thailand"
-]
-},
-"MN": {
-"name": "Mongolia",
-"flag": "🇲🇳",
-"region": "East Asia",
-"capital": "Ulan Bator",
-"languages": [
-"Mongolian"
-],
-"landlocked": true,
-"area": 1564110,
-"neighbors": [
-"China",
-"Russia"
-]
-},
-"MZ": {
-"name": "Mozambique",
-"flag": "🇲🇿",
-"region": "East Africa",
-"capital": "Maputo",
-"languages": [
-"Portuguese"
-],
-"landlocked": false,
-"area": 801590,
-"neighbors": [
-"Malawi",
-"South Africa",
-"Eswatini",
-"Tanzania",
-"Zambia",
-"Zimbabwe"
-]
-},
-"MR": {
-"name": "Mauritania",
-"flag": "🇲🇷",
-"region": "West Africa",
-"capital": "Nouakchott",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 1030700,
-"neighbors": [
-"Algeria",
-"Mali",
-"Senegal"
-]
-},
-"MU": {
-"name": "Mauritius",
-"flag": "🇲🇺",
-"region": "East Africa",
-"capital": "Port Louis",
-"languages": [
-"English",
-"French",
-"Mauritian Creole"
-],
-"landlocked": false,
-"area": 2040,
-"neighbors": []
-},
-"MW": {
-"name": "Malawi",
-"flag": "🇲🇼",
-"region": "East Africa",
-"capital": "Lilongwe",
-"languages": [
-"English",
-"Chewa"
-],
-"landlocked": true,
-"area": 118484,
-"neighbors": [
-"Mozambique",
-"Tanzania",
-"Zambia"
-]
-},
-"MY": {
-"name": "Malaysia",
-"flag": "🇲🇾",
-"region": "Southeast Asia",
-"capital": "Kuala Lumpur",
-"languages": [
-"English",
-"Malay"
-],
-"landlocked": false,
-"area": 330803,
-"neighbors": [
-"Brunei",
-"Indonesia",
-"Thailand"
-]
-},
-"NA": {
-"name": "Namibia",
-"flag": "🇳🇦",
-"region": "Southern Africa",
-"capital": "Windhoek",
-"languages": [
-"Afrikaans",
-"German",
-"English",
-"Herero",
-"Khoekhoe",
-"Kwangali",
-"Lozi",
-"Ndonga",
-"Tswana"
-],
-"landlocked": false,
-"area": 825615,
-"neighbors": [
-"Angola",
-"Botswana",
-"South Africa",
-"Zambia"
-]
-},
-"NE": {
-"name": "Niger",
-"flag": "🇳🇪",
-"region": "West Africa",
-"capital": "Niamey",
-"languages": [
-"French"
-],
-"landlocked": true,
-"area": 1267000,
-"neighbors": [
-"Algeria",
-"Benin",
-"Burkina Faso",
-"Chad",
-"Libya",
-"Mali",
-"Nigeria"
-]
-},
-"NG": {
-"name": "Nigeria",
-"flag": "🇳🇬",
-"region": "West Africa",
-"capital": "Abuja",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 923768,
-"neighbors": [
-"Benin",
-"Cameroon",
-"Chad",
-"Niger"
-]
-},
-"NI": {
-"name": "Nicaragua",
-"flag": "🇳🇮",
-"region": "Central America",
-"capital": "Managua",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 130373,
-"neighbors": [
-"Costa Rica",
-"Honduras"
-]
-},
-"NP": {
-"name": "Nepal",
-"flag": "🇳🇵",
-"region": "South Asia",
-"capital": "Kathmandu",
-"languages": [
-"Nepali"
-],
-"landlocked": true,
-"area": 147181,
-"neighbors": [
-"China",
-"India"
-]
-},
-"NR": {
-"name": "Nauru",
-"flag": "🇳🇷",
-"region": "the Pacific Ocean",
-"capital": "Yaren",
-"languages": [
-"English",
-"Nauru"
-],
-"landlocked": false,
-"area": 21,
-"neighbors": []
-},
-"OM": {
-"name": "Oman",
-"flag": "🇴🇲",
-"region": "Western Asia",
-"capital": "Muscat",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 309500,
-"neighbors": [
-"Saudi Arabia",
-"United Arab Emirates",
-"Yemen"
-]
-},
-"PK": {
-"name": "Pakistan",
-"flag": "🇵🇰",
-"region": "South Asia",
-"capital": "Islamabad",
-"languages": [
-"English",
-"Urdu"
-],
-"landlocked": false,
-"area": 881912,
-"neighbors": [
-"Afghanistan",
-"China",
-"India",
-"Iran"
-]
-},
-"PA": {
-"name": "Panama",
-"flag": "🇵🇦",
-"region": "Central America",
-"capital": "Panama City",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 75417,
-"neighbors": [
-"Colombia",
-"Costa Rica"
-]
-},
-"PE": {
-"name": "Peru",
-"flag": "🇵🇪",
-"region": "South America",
-"capital": "Lima",
-"languages": [
-"Aymara",
-"Quechua",
-"Spanish"
-],
-"landlocked": false,
-"area": 1285216,
-"neighbors": [
-"Bolivia",
-"Brazil",
-"Chile",
-"Colombia",
-"Ecuador"
-]
-},
-"PH": {
-"name": "Philippines",
-"flag": "🇵🇭",
-"region": "Southeast Asia",
-"capital": "Manila",
-"languages": [
-"English",
-"Filipino"
-],
-"landlocked": false,
-"area": 342353,
-"neighbors": []
-},
-"PW": {
-"name": "Palau",
-"flag": "🇵🇼",
-"region": "the Pacific Ocean",
-"capital": "Ngerulmud",
-"languages": [
-"English",
-"Palauan"
-],
-"landlocked": false,
-"area": 459,
-"neighbors": []
-},
-"PG": {
-"name": "Papua New Guinea",
-"flag": "🇵🇬",
-"region": "the Pacific Ocean",
-"capital": "Port Moresby",
-"languages": [
-"English",
-"Hiri Motu",
-"Tok Pisin"
-],
-"landlocked": false,
-"area": 462840,
-"neighbors": [
-"Indonesia"
-]
-},
-"PY": {
-"name": "Paraguay",
-"flag": "🇵🇾",
-"region": "South America",
-"capital": "Asunción",
-"languages": [
-"Guaraní",
-"Spanish"
-],
-"landlocked": true,
-"area": 406752,
-"neighbors": [
-"Argentina",
-"Bolivia",
-"Brazil"
-]
-},
-"QA": {
-"name": "Qatar",
-"flag": "🇶🇦",
-"region": "Western Asia",
-"capital": "Doha",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 11586,
-"neighbors": [
-"Saudi Arabia"
-]
-},
-"RW": {
-"name": "Rwanda",
-"flag": "🇷🇼",
-"region": "East Africa",
-"capital": "Kigali",
-"languages": [
-"English",
-"French",
-"Kinyarwanda"
-],
-"landlocked": true,
-"area": 26338,
-"neighbors": [
-"Burundi",
-"DR Congo",
-"Tanzania",
-"Uganda"
-]
-},
-"SA": {
-"name": "Saudi Arabia",
-"flag": "🇸🇦",
-"region": "Western Asia",
-"capital": "Riyadh",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 2149690,
-"neighbors": [
-"Iraq",
-"Jordan",
-"Kuwait",
-"Oman",
-"Qatar",
-"United Arab Emirates",
-"Yemen"
-]
-},
-"SD": {
-"name": "Sudan",
-"flag": "🇸🇩",
-"region": "North Africa",
-"capital": "Khartoum",
-"languages": [
-"Arabic",
-"English"
-],
-"landlocked": false,
-"area": 1886068,
-"neighbors": [
-"Central African Republic",
-"Chad",
-"Egypt",
-"Eritrea",
-"Ethiopia",
-"Libya",
-"South Sudan"
-]
-},
-"SN": {
-"name": "Senegal",
-"flag": "🇸🇳",
-"region": "West Africa",
-"capital": "Dakar",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 196722,
-"neighbors": [
-"Gambia",
-"Guinea",
-"Guinea-Bissau",
-"Mali",
-"Mauritania"
-]
-},
-"SG": {
-"name": "Singapore",
-"flag": "🇸🇬",
-"region": "Southeast Asia",
-"capital": "Singapore",
-"languages": [
-"English",
-"Malay",
-"Tamil",
-"Chinese"
-],
-"landlocked": false,
-"area": 710,
-"neighbors": []
-},
-"SB": {
-"name": "Solomon Islands",
-"flag": "🇸🇧",
-"region": "the Pacific Ocean",
-"capital": "Honiara",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 28896,
-"neighbors": []
-},
-"SL": {
-"name": "Sierra Leone",
-"flag": "🇸🇱",
-"region": "West Africa",
-"capital": "Freetown",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 71740,
-"neighbors": [
-"Guinea",
-"Liberia"
-]
-},
-"SV": {
-"name": "El Salvador",
-"flag": "🇸🇻",
-"region": "Central America",
-"capital": "San Salvador",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 21041,
-"neighbors": [
-"Guatemala",
-"Honduras"
-]
-},
-"SO": {
-"name": "Somalia",
-"flag": "🇸🇴",
-"region": "East Africa",
-"capital": "Mogadishu",
-"languages": [
-"Arabic",
-"Somali"
-],
-"landlocked": false,
-"area": 637657,
-"neighbors": [
-"Djibouti",
-"Ethiopia",
-"Kenya"
-]
-},
-"SS": {
-"name": "South Sudan",
-"flag": "🇸🇸",
-"region": "Central Africa",
-"capital": "Juba",
-"languages": [
-"English"
-],
-"landlocked": true,
-"area": 619745,
-"neighbors": [
-"Central African Republic",
-"DR Congo",
-"Ethiopia",
-"Kenya",
-"Sudan",
-"Uganda"
-]
-},
-"ST": {
-"name": "São Tomé and Príncipe",
-"flag": "🇸🇹",
-"region": "Central Africa",
-"capital": "São Tomé",
-"languages": [
-"Portuguese"
-],
-"landlocked": false,
-"area": 964,
-"neighbors": []
-},
-"SR": {
-"name": "Suriname",
-"flag": "🇸🇷",
-"region": "South America",
-"capital": "Paramaribo",
-"languages": [
-"Dutch"
-],
-"landlocked": false,
-"area": 163820,
-"neighbors": [
-"Brazil",
-"Guyana"
-]
-},
-"SZ": {
-"name": "Eswatini",
-"flag": "🇸🇿",
-"region": "Southern Africa",
-"capital": "Lobamba",
-"languages": [
-"English",
-"Swazi"
-],
-"landlocked": true,
-"area": 17364,
-"neighbors": [
-"Mozambique",
-"South Africa"
-]
-},
-"SC": {
-"name": "Seychelles",
-"flag": "🇸🇨",
-"region": "East Africa",
-"capital": "Victoria",
-"languages": [
-"Seychellois Creole",
-"English",
-"French"
-],
-"landlocked": false,
-"area": 452,
-"neighbors": []
-},
-"SY": {
-"name": "Syria",
-"flag": "🇸🇾",
-"region": "Western Asia",
-"capital": "Damascus",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 185180,
-"neighbors": [
-"Iraq",
-"Jordan",
-"Lebanon",
-"Türkiye"
-]
-},
-"TD": {
-"name": "Chad",
-"flag": "🇹🇩",
-"region": "Central Africa",
-"capital": "N'Djamena",
-"languages": [
-"Arabic",
-"French"
-],
-"landlocked": true,
-"area": 1284000,
-"neighbors": [
-"Cameroon",
-"Central African Republic",
-"Libya",
-"Niger",
-"Nigeria",
-"Sudan"
-]
-},
-"TG": {
-"name": "Togo",
-"flag": "🇹🇬",
-"region": "West Africa",
-"capital": "Lomé",
-"languages": [
-"French"
-],
-"landlocked": false,
-"area": 56785,
-"neighbors": [
-"Benin",
-"Burkina Faso",
-"Ghana"
-]
-},
-"TH": {
-"name": "Thailand",
-"flag": "🇹🇭",
-"region": "Southeast Asia",
-"capital": "Bangkok",
-"languages": [
-"Thai"
-],
-"landlocked": false,
-"area": 513120,
-"neighbors": [
-"Myanmar",
-"Cambodia",
-"Laos",
-"Malaysia"
-]
-},
-"TJ": {
-"name": "Tajikistan",
-"flag": "🇹🇯",
-"region": "Central Asia",
-"capital": "Dushanbe",
-"languages": [
-"Russian",
-"Tajik"
-],
-"landlocked": true,
-"area": 143100,
-"neighbors": [
-"Afghanistan",
-"China",
-"Kyrgyzstan",
-"Uzbekistan"
-]
-},
-"TM": {
-"name": "Turkmenistan",
-"flag": "🇹🇲",
-"region": "Central Asia",
-"capital": "Ashgabat",
-"languages": [
-"Russian",
-"Turkmen"
-],
-"landlocked": true,
-"area": 488100,
-"neighbors": [
-"Afghanistan",
-"Iran",
-"Kazakhstan",
-"Uzbekistan"
-]
-},
-"TL": {
-"name": "Timor-Leste",
-"flag": "🇹🇱",
-"region": "Southeast Asia",
-"capital": "Dili",
-"languages": [
-"Portuguese",
-"Tetum"
-],
-"landlocked": false,
-"area": 14874,
-"neighbors": [
-"Indonesia"
-]
-},
-"TO": {
-"name": "Tonga",
-"flag": "🇹🇴",
-"region": "the Pacific Ocean",
-"capital": "Nuku'alofa",
-"languages": [
-"English",
-"Tongan"
-],
-"landlocked": false,
-"area": 747,
-"neighbors": []
-},
-"TT": {
-"name": "Trinidad and Tobago",
-"flag": "🇹🇹",
-"region": "the Caribbean",
-"capital": "Port of Spain",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 5130,
-"neighbors": []
-},
-"TN": {
-"name": "Tunisia",
-"flag": "🇹🇳",
-"region": "North Africa",
-"capital": "Tunis",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 163610,
-"neighbors": [
-"Algeria",
-"Libya"
-]
-},
-"TR": {
-"name": "Türkiye",
-"flag": "🇹🇷",
-"region": "Western Asia",
-"capital": "Ankara",
-"languages": [
-"Turkish"
-],
-"landlocked": false,
-"area": 783562,
-"neighbors": [
-"Armenia",
-"Azerbaijan",
-"Bulgaria",
-"Georgia",
-"Greece",
-"Iran",
-"Iraq",
-"Syria"
-]
-},
-"TV": {
-"name": "Tuvalu",
-"flag": "🇹🇻",
-"region": "the Pacific Ocean",
-"capital": "Funafuti",
-"languages": [
-"English",
-"Tuvaluan"
-],
-"landlocked": false,
-"area": 26,
-"neighbors": []
-},
-"TZ": {
-"name": "Tanzania",
-"flag": "🇹🇿",
-"region": "East Africa",
-"capital": "Dodoma",
-"languages": [
-"English",
-"Swahili"
-],
-"landlocked": false,
-"area": 945087,
-"neighbors": [
-"Burundi",
-"DR Congo",
-"Kenya",
-"Malawi",
-"Mozambique",
-"Rwanda",
-"Uganda",
-"Zambia"
-]
-},
-"UG": {
-"name": "Uganda",
-"flag": "🇺🇬",
-"region": "East Africa",
-"capital": "Kampala",
-"languages": [
-"English",
-"Swahili"
-],
-"landlocked": true,
-"area": 241550,
-"neighbors": [
-"DR Congo",
-"Kenya",
-"Rwanda",
-"South Sudan",
-"Tanzania"
-]
-},
-"UY": {
-"name": "Uruguay",
-"flag": "🇺🇾",
-"region": "South America",
-"capital": "Montevideo",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 181034,
-"neighbors": [
-"Argentina",
-"Brazil"
-]
-},
-"UZ": {
-"name": "Uzbekistan",
-"flag": "🇺🇿",
-"region": "Central Asia",
-"capital": "Tashkent",
-"languages": [
-"Russian",
-"Uzbek"
-],
-"landlocked": true,
-"area": 447400,
-"neighbors": [
-"Afghanistan",
-"Kazakhstan",
-"Kyrgyzstan",
-"Tajikistan",
-"Turkmenistan"
-]
-},
-"VC": {
-"name": "Saint Vincent and the Grenadines",
-"flag": "🇻🇨",
-"region": "the Caribbean",
-"capital": "Kingstown",
-"languages": [
-"English"
-],
-"landlocked": false,
-"area": 389,
-"neighbors": []
-},
-"VE": {
-"name": "Venezuela",
-"flag": "🇻🇪",
-"region": "South America",
-"capital": "Caracas",
-"languages": [
-"Spanish"
-],
-"landlocked": false,
-"area": 916445,
-"neighbors": [
-"Brazil",
-"Colombia",
-"Guyana"
-]
-},
-"VN": {
-"name": "Vietnam",
-"flag": "🇻🇳",
-"region": "Southeast Asia",
-"capital": "Hanoi",
-"languages": [
-"Vietnamese"
-],
-"landlocked": false,
-"area": 331212,
-"neighbors": [
-"Cambodia",
-"China",
-"Laos"
-]
-},
-"VU": {
-"name": "Vanuatu",
-"flag": "🇻🇺",
-"region": "the Pacific Ocean",
-"capital": "Port Vila",
-"languages": [
-"Bislama",
-"English",
-"French"
-],
-"landlocked": false,
-"area": 12189,
-"neighbors": []
-},
-"WS": {
-"name": "Samoa",
-"flag": "🇼🇸",
-"region": "the Pacific Ocean",
-"capital": "Apia",
-"languages": [
-"English",
-"Samoan"
-],
-"landlocked": false,
-"area": 2842,
-"neighbors": []
-},
-"YE": {
-"name": "Yemen",
-"flag": "🇾🇪",
-"region": "Western Asia",
-"capital": "Sana'a",
-"languages": [
-"Arabic"
-],
-"landlocked": false,
-"area": 527968,
-"neighbors": [
-"Oman",
-"Saudi Arabia"
-]
-},
-"ZA": {
-"name": "South Africa",
-"flag": "🇿🇦",
-"region": "Southern Africa",
-"capital": "",
-"languages": [
-"Afrikaans",
-"English",
-"Southern Ndebele",
-"Northern Sotho",
-"Southern Sotho",
-"Swazi",
-"Tswana",
-"Tsonga",
-"Venda",
-"Xhosa",
-"Zulu"
-],
-"landlocked": false,
-"area": 1221037,
-"neighbors": [
-"Botswana",
-"Lesotho",
-"Mozambique",
-"Namibia",
-"Eswatini",
-"Zimbabwe"
-]
-},
-"ZM": {
-"name": "Zambia",
-"flag": "🇿🇲",
-"region": "East Africa",
-"capital": "Lusaka",
-"languages": [
-"English"
-],
-"landlocked": true,
-"area": 752612,
-"neighbors": [
-"Angola",
-"Botswana",
-"DR Congo",
-"Malawi",
-"Mozambique",
-"Namibia",
-"Tanzania",
-"Zimbabwe"
-]
-},
-"ZW": {
-"name": "Zimbabwe",
-"flag": "🇿🇼",
-"region": "East Africa",
-"capital": "Harare",
-"languages": [
-"Chibarwe",
-"English",
-"Kalanga",
-"Khoisan",
-"Ndau",
-"Northern Ndebele",
-"Chewa",
-"Shona",
-"Sotho",
-"Tonga",
-"Tswana",
-"Tsonga",
-"Venda",
-"Xhosa",
-"Zimbabwean Sign Language"
-],
-"landlocked": true,
-"area": 390757,
-"neighbors": [
-"Botswana",
-"Mozambique",
-"South Africa",
-"Zambia"
-]
-}
+ "AF": {
+  "name": "Afghanistan",
+  "flag": "🇦🇫",
+  "region": "South Asia",
+  "capital": "Kabul",
+  "languages": [
+   "Dari",
+   "Pashto",
+   "Turkmen"
+  ],
+  "landlocked": true,
+  "area": 652230,
+  "neighbors": [
+   "Iran",
+   "Pakistan",
+   "Turkmenistan",
+   "Uzbekistan",
+   "Tajikistan",
+   "China"
+  ]
+ },
+ "AO": {
+  "name": "Angola",
+  "flag": "🇦🇴",
+  "region": "Central Africa",
+  "capital": "Luanda",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 1246700,
+  "neighbors": [
+   "Congo",
+   "DR Congo",
+   "Zambia",
+   "Namibia"
+  ]
+ },
+ "AE": {
+  "name": "United Arab Emirates",
+  "flag": "🇦🇪",
+  "region": "Western Asia",
+  "capital": "Abu Dhabi",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 83600,
+  "neighbors": [
+   "Oman",
+   "Saudi Arabia"
+  ]
+ },
+ "AR": {
+  "name": "Argentina",
+  "flag": "🇦🇷",
+  "region": "South America",
+  "capital": "Buenos Aires",
+  "languages": [
+   "Guaraní",
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 2780400,
+  "neighbors": [
+   "Bolivia",
+   "Brazil",
+   "Chile",
+   "Paraguay",
+   "Uruguay"
+  ]
+ },
+ "AM": {
+  "name": "Armenia",
+  "flag": "🇦🇲",
+  "region": "Western Asia",
+  "capital": "Yerevan",
+  "languages": [
+   "Armenian"
+  ],
+  "landlocked": true,
+  "area": 29743,
+  "neighbors": [
+   "Azerbaijan",
+   "Georgia",
+   "Iran",
+   "Türkiye"
+  ]
+ },
+ "AG": {
+  "name": "Antigua and Barbuda",
+  "flag": "🇦🇬",
+  "region": "the Caribbean",
+  "capital": "Saint John's",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 442,
+  "neighbors": []
+ },
+ "AZ": {
+  "name": "Azerbaijan",
+  "flag": "🇦🇿",
+  "region": "Western Asia",
+  "capital": "Baku",
+  "languages": [
+   "Azerbaijani",
+   "Russian"
+  ],
+  "landlocked": true,
+  "area": 86600,
+  "neighbors": [
+   "Armenia",
+   "Georgia",
+   "Iran",
+   "Russia",
+   "Türkiye"
+  ]
+ },
+ "BI": {
+  "name": "Burundi",
+  "flag": "🇧🇮",
+  "region": "East Africa",
+  "capital": "Gitega",
+  "languages": [
+   "French",
+   "Kirundi"
+  ],
+  "landlocked": true,
+  "area": 27834,
+  "neighbors": [
+   "DR Congo",
+   "Rwanda",
+   "Tanzania"
+  ]
+ },
+ "BJ": {
+  "name": "Benin",
+  "flag": "🇧🇯",
+  "region": "West Africa",
+  "capital": "Porto-Novo",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 112622,
+  "neighbors": [
+   "Burkina Faso",
+   "Niger",
+   "Nigeria",
+   "Togo"
+  ]
+ },
+ "BF": {
+  "name": "Burkina Faso",
+  "flag": "🇧🇫",
+  "region": "West Africa",
+  "capital": "Ouagadougou",
+  "languages": [
+   "French"
+  ],
+  "landlocked": true,
+  "area": 272967,
+  "neighbors": [
+   "Benin",
+   "Ivory Coast",
+   "Ghana",
+   "Mali",
+   "Niger",
+   "Togo"
+  ]
+ },
+ "BD": {
+  "name": "Bangladesh",
+  "flag": "🇧🇩",
+  "region": "South Asia",
+  "capital": "Dhaka",
+  "languages": [
+   "Bengali"
+  ],
+  "landlocked": false,
+  "area": 147570,
+  "neighbors": [
+   "Myanmar",
+   "India"
+  ]
+ },
+ "BH": {
+  "name": "Bahrain",
+  "flag": "🇧🇭",
+  "region": "Western Asia",
+  "capital": "Manama",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 765,
+  "neighbors": []
+ },
+ "BS": {
+  "name": "Bahamas",
+  "flag": "🇧🇸",
+  "region": "the Caribbean",
+  "capital": "Nassau",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 13943,
+  "neighbors": []
+ },
+ "BZ": {
+  "name": "Belize",
+  "flag": "🇧🇿",
+  "region": "Central America",
+  "capital": "Belmopan",
+  "languages": [
+   "Belizean Creole",
+   "English",
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 22966,
+  "neighbors": [
+   "Guatemala",
+   "Mexico"
+  ]
+ },
+ "BO": {
+  "name": "Bolivia",
+  "flag": "🇧🇴",
+  "region": "South America",
+  "capital": "",
+  "languages": [
+   "Aymara",
+   "Guaraní",
+   "Quechua",
+   "Spanish"
+  ],
+  "landlocked": true,
+  "area": 1098581,
+  "neighbors": [
+   "Argentina",
+   "Brazil",
+   "Chile",
+   "Paraguay",
+   "Peru"
+  ]
+ },
+ "BR": {
+  "name": "Brazil",
+  "flag": "🇧🇷",
+  "region": "South America",
+  "capital": "Brasília",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 8515767,
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Colombia",
+   "Guyana",
+   "Paraguay",
+   "Peru",
+   "Suriname",
+   "Uruguay",
+   "Venezuela"
+  ]
+ },
+ "BB": {
+  "name": "Barbados",
+  "flag": "🇧🇧",
+  "region": "the Caribbean",
+  "capital": "Bridgetown",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 430,
+  "neighbors": []
+ },
+ "BN": {
+  "name": "Brunei",
+  "flag": "🇧🇳",
+  "region": "Southeast Asia",
+  "capital": "Bandar Seri Begawan",
+  "languages": [
+   "Malay"
+  ],
+  "landlocked": false,
+  "area": 5765,
+  "neighbors": [
+   "Malaysia"
+  ]
+ },
+ "BT": {
+  "name": "Bhutan",
+  "flag": "🇧🇹",
+  "region": "South Asia",
+  "capital": "Thimphu",
+  "languages": [
+   "Dzongkha"
+  ],
+  "landlocked": true,
+  "area": 38394,
+  "neighbors": [
+   "China",
+   "India"
+  ]
+ },
+ "BW": {
+  "name": "Botswana",
+  "flag": "🇧🇼",
+  "region": "Southern Africa",
+  "capital": "Gaborone",
+  "languages": [
+   "English",
+   "Tswana"
+  ],
+  "landlocked": true,
+  "area": 582000,
+  "neighbors": [
+   "Namibia",
+   "South Africa",
+   "Zambia",
+   "Zimbabwe"
+  ]
+ },
+ "CF": {
+  "name": "Central African Republic",
+  "flag": "🇨🇫",
+  "region": "Central Africa",
+  "capital": "Bangui",
+  "languages": [
+   "French",
+   "Sango"
+  ],
+  "landlocked": true,
+  "area": 622984,
+  "neighbors": [
+   "Cameroon",
+   "Chad",
+   "DR Congo",
+   "Congo",
+   "South Sudan",
+   "Sudan"
+  ]
+ },
+ "CL": {
+  "name": "Chile",
+  "flag": "🇨🇱",
+  "region": "South America",
+  "capital": "Santiago",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 756102,
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Peru"
+  ]
+ },
+ "CN": {
+  "name": "China",
+  "flag": "🇨🇳",
+  "region": "East Asia",
+  "capital": "Beijing",
+  "languages": [
+   "Chinese"
+  ],
+  "landlocked": false,
+  "area": 9706961,
+  "neighbors": [
+   "Afghanistan",
+   "Bhutan",
+   "Myanmar",
+   "India",
+   "Kazakhstan",
+   "Nepal",
+   "Kyrgyzstan",
+   "Laos",
+   "Mongolia",
+   "Pakistan",
+   "Russia",
+   "Tajikistan",
+   "Vietnam"
+  ]
+ },
+ "CI": {
+  "name": "Ivory Coast",
+  "flag": "🇨🇮",
+  "region": "West Africa",
+  "capital": "Yamoussoukro",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 322463,
+  "neighbors": [
+   "Burkina Faso",
+   "Ghana",
+   "Guinea",
+   "Liberia",
+   "Mali"
+  ]
+ },
+ "CM": {
+  "name": "Cameroon",
+  "flag": "🇨🇲",
+  "region": "Central Africa",
+  "capital": "Yaoundé",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 475442,
+  "neighbors": [
+   "Central African Republic",
+   "Chad",
+   "Congo",
+   "Equatorial Guinea",
+   "Gabon",
+   "Nigeria"
+  ]
+ },
+ "CD": {
+  "name": "DR Congo",
+  "flag": "🇨🇩",
+  "region": "Central Africa",
+  "capital": "Kinshasa",
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala",
+   "Tshiluba",
+   "Swahili"
+  ],
+  "landlocked": false,
+  "area": 2344858,
+  "neighbors": [
+   "Angola",
+   "Burundi",
+   "Central African Republic",
+   "Congo",
+   "Rwanda",
+   "South Sudan",
+   "Tanzania",
+   "Uganda",
+   "Zambia"
+  ]
+ },
+ "CG": {
+  "name": "Congo",
+  "flag": "🇨🇬",
+  "region": "Central Africa",
+  "capital": "Brazzaville",
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala"
+  ],
+  "landlocked": false,
+  "area": 342000,
+  "neighbors": [
+   "Angola",
+   "Cameroon",
+   "Central African Republic",
+   "DR Congo",
+   "Gabon"
+  ]
+ },
+ "CO": {
+  "name": "Colombia",
+  "flag": "🇨🇴",
+  "region": "South America",
+  "capital": "Bogotá",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 1141748,
+  "neighbors": [
+   "Brazil",
+   "Ecuador",
+   "Panama",
+   "Peru",
+   "Venezuela"
+  ]
+ },
+ "KM": {
+  "name": "Comoros",
+  "flag": "🇰🇲",
+  "region": "East Africa",
+  "capital": "Moroni",
+  "languages": [
+   "Arabic",
+   "French",
+   "Comorian"
+  ],
+  "landlocked": false,
+  "area": 1862,
+  "neighbors": []
+ },
+ "CV": {
+  "name": "Cabo Verde",
+  "flag": "🇨🇻",
+  "region": "West Africa",
+  "capital": "Praia",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 4033,
+  "neighbors": []
+ },
+ "CR": {
+  "name": "Costa Rica",
+  "flag": "🇨🇷",
+  "region": "Central America",
+  "capital": "San José",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 51100,
+  "neighbors": [
+   "Nicaragua",
+   "Panama"
+  ]
+ },
+ "CU": {
+  "name": "Cuba",
+  "flag": "🇨🇺",
+  "region": "the Caribbean",
+  "capital": "Havana",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 109884,
+  "neighbors": []
+ },
+ "DJ": {
+  "name": "Djibouti",
+  "flag": "🇩🇯",
+  "region": "East Africa",
+  "capital": "Djibouti",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 23200,
+  "neighbors": [
+   "Eritrea",
+   "Ethiopia",
+   "Somalia"
+  ]
+ },
+ "DM": {
+  "name": "Dominica",
+  "flag": "🇩🇲",
+  "region": "the Caribbean",
+  "capital": "Roseau",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 751,
+  "neighbors": []
+ },
+ "DO": {
+  "name": "Dominican Republic",
+  "flag": "🇩🇴",
+  "region": "the Caribbean",
+  "capital": "Santo Domingo",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 48671,
+  "neighbors": [
+   "Haiti"
+  ]
+ },
+ "DZ": {
+  "name": "Algeria",
+  "flag": "🇩🇿",
+  "region": "North Africa",
+  "capital": "Algiers",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 2381741,
+  "neighbors": [
+   "Tunisia",
+   "Libya",
+   "Niger",
+   "Mauritania",
+   "Mali",
+   "Morocco"
+  ]
+ },
+ "EC": {
+  "name": "Ecuador",
+  "flag": "🇪🇨",
+  "region": "South America",
+  "capital": "Quito",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 276841,
+  "neighbors": [
+   "Colombia",
+   "Peru"
+  ]
+ },
+ "EG": {
+  "name": "Egypt",
+  "flag": "🇪🇬",
+  "region": "North Africa",
+  "capital": "Cairo",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 1002450,
+  "neighbors": [
+   "Libya",
+   "Sudan"
+  ]
+ },
+ "ER": {
+  "name": "Eritrea",
+  "flag": "🇪🇷",
+  "region": "East Africa",
+  "capital": "Asmara",
+  "languages": [
+   "Arabic",
+   "English",
+   "Tigrinya"
+  ],
+  "landlocked": false,
+  "area": 117600,
+  "neighbors": [
+   "Djibouti",
+   "Ethiopia",
+   "Sudan"
+  ]
+ },
+ "ET": {
+  "name": "Ethiopia",
+  "flag": "🇪🇹",
+  "region": "East Africa",
+  "capital": "Addis Ababa",
+  "languages": [
+   "Amharic"
+  ],
+  "landlocked": true,
+  "area": 1104300,
+  "neighbors": [
+   "Djibouti",
+   "Eritrea",
+   "Kenya",
+   "Somalia",
+   "South Sudan",
+   "Sudan"
+  ]
+ },
+ "FJ": {
+  "name": "Fiji",
+  "flag": "🇫🇯",
+  "region": "the Pacific Ocean",
+  "capital": "Suva",
+  "languages": [
+   "English",
+   "Fijian",
+   "Fiji Hindi"
+  ],
+  "landlocked": false,
+  "area": 18272,
+  "neighbors": []
+ },
+ "FM": {
+  "name": "Micronesia",
+  "flag": "🇫🇲",
+  "region": "the Pacific Ocean",
+  "capital": "Palikir",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 702,
+  "neighbors": []
+ },
+ "GA": {
+  "name": "Gabon",
+  "flag": "🇬🇦",
+  "region": "Central Africa",
+  "capital": "Libreville",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 267668,
+  "neighbors": [
+   "Cameroon",
+   "Congo",
+   "Equatorial Guinea"
+  ]
+ },
+ "GE": {
+  "name": "Georgia",
+  "flag": "🇬🇪",
+  "region": "Western Asia",
+  "capital": "Tbilisi",
+  "languages": [
+   "Georgian"
+  ],
+  "landlocked": false,
+  "area": 69700,
+  "neighbors": [
+   "Armenia",
+   "Azerbaijan",
+   "Russia",
+   "Türkiye"
+  ]
+ },
+ "GH": {
+  "name": "Ghana",
+  "flag": "🇬🇭",
+  "region": "West Africa",
+  "capital": "Accra",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 238533,
+  "neighbors": [
+   "Burkina Faso",
+   "Ivory Coast",
+   "Togo"
+  ]
+ },
+ "GN": {
+  "name": "Guinea",
+  "flag": "🇬🇳",
+  "region": "West Africa",
+  "capital": "Conakry",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 245857,
+  "neighbors": [
+   "Ivory Coast",
+   "Guinea-Bissau",
+   "Liberia",
+   "Mali",
+   "Senegal",
+   "Sierra Leone"
+  ]
+ },
+ "GM": {
+  "name": "Gambia",
+  "flag": "🇬🇲",
+  "region": "West Africa",
+  "capital": "Banjul",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 10689,
+  "neighbors": [
+   "Senegal"
+  ]
+ },
+ "GW": {
+  "name": "Guinea-Bissau",
+  "flag": "🇬🇼",
+  "region": "West Africa",
+  "capital": "Bissau",
+  "languages": [
+   "Portuguese",
+   "Upper Guinea Creole"
+  ],
+  "landlocked": false,
+  "area": 36125,
+  "neighbors": [
+   "Guinea",
+   "Senegal"
+  ]
+ },
+ "GQ": {
+  "name": "Equatorial Guinea",
+  "flag": "🇬🇶",
+  "region": "Central Africa",
+  "capital": "Malabo",
+  "languages": [
+   "French",
+   "Portuguese",
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 28051,
+  "neighbors": [
+   "Cameroon",
+   "Gabon"
+  ]
+ },
+ "GD": {
+  "name": "Grenada",
+  "flag": "🇬🇩",
+  "region": "the Caribbean",
+  "capital": "St. George's",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 344,
+  "neighbors": []
+ },
+ "GT": {
+  "name": "Guatemala",
+  "flag": "🇬🇹",
+  "region": "Central America",
+  "capital": "Guatemala City",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 108889,
+  "neighbors": [
+   "Belize",
+   "El Salvador",
+   "Honduras",
+   "Mexico"
+  ]
+ },
+ "GY": {
+  "name": "Guyana",
+  "flag": "🇬🇾",
+  "region": "South America",
+  "capital": "Georgetown",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 214969,
+  "neighbors": [
+   "Brazil",
+   "Suriname",
+   "Venezuela"
+  ]
+ },
+ "HN": {
+  "name": "Honduras",
+  "flag": "🇭🇳",
+  "region": "Central America",
+  "capital": "Tegucigalpa",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 112492,
+  "neighbors": [
+   "Guatemala",
+   "El Salvador",
+   "Nicaragua"
+  ]
+ },
+ "HT": {
+  "name": "Haiti",
+  "flag": "🇭🇹",
+  "region": "the Caribbean",
+  "capital": "Port-au-Prince",
+  "languages": [
+   "French",
+   "Haitian Creole"
+  ],
+  "landlocked": false,
+  "area": 27750,
+  "neighbors": [
+   "Dominican Republic"
+  ]
+ },
+ "ID": {
+  "name": "Indonesia",
+  "flag": "🇮🇩",
+  "region": "Southeast Asia",
+  "capital": "Jakarta",
+  "languages": [
+   "Indonesian"
+  ],
+  "landlocked": false,
+  "area": 1904569,
+  "neighbors": [
+   "Timor-Leste",
+   "Malaysia",
+   "Papua New Guinea"
+  ]
+ },
+ "IN": {
+  "name": "India",
+  "flag": "🇮🇳",
+  "region": "South Asia",
+  "capital": "New Delhi",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil"
+  ],
+  "landlocked": false,
+  "area": 3287590,
+  "neighbors": [
+   "Bangladesh",
+   "Bhutan",
+   "Myanmar",
+   "China",
+   "Nepal",
+   "Pakistan"
+  ]
+ },
+ "IR": {
+  "name": "Iran",
+  "flag": "🇮🇷",
+  "region": "South Asia",
+  "capital": "Tehran",
+  "languages": [
+   "Persian (Farsi)"
+  ],
+  "landlocked": false,
+  "area": 1648195,
+  "neighbors": [
+   "Afghanistan",
+   "Armenia",
+   "Azerbaijan",
+   "Iraq",
+   "Pakistan",
+   "Türkiye",
+   "Turkmenistan"
+  ]
+ },
+ "IQ": {
+  "name": "Iraq",
+  "flag": "🇮🇶",
+  "region": "Western Asia",
+  "capital": "Baghdad",
+  "languages": [
+   "Arabic",
+   "Aramaic",
+   "Sorani"
+  ],
+  "landlocked": false,
+  "area": 438317,
+  "neighbors": [
+   "Iran",
+   "Jordan",
+   "Kuwait",
+   "Saudi Arabia",
+   "Syria",
+   "Türkiye"
+  ]
+ },
+ "JM": {
+  "name": "Jamaica",
+  "flag": "🇯🇲",
+  "region": "the Caribbean",
+  "capital": "Kingston",
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "landlocked": false,
+  "area": 10991,
+  "neighbors": []
+ },
+ "JO": {
+  "name": "Jordan",
+  "flag": "🇯🇴",
+  "region": "Western Asia",
+  "capital": "Amman",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 89342,
+  "neighbors": [
+   "Iraq",
+   "Saudi Arabia",
+   "Syria"
+  ]
+ },
+ "JP": {
+  "name": "Japan",
+  "flag": "🇯🇵",
+  "region": "East Asia",
+  "capital": "Tokyo",
+  "languages": [
+   "Japanese"
+  ],
+  "landlocked": false,
+  "area": 377930,
+  "neighbors": [],
+  "rich": true
+ },
+ "KZ": {
+  "name": "Kazakhstan",
+  "flag": "🇰🇿",
+  "region": "Central Asia",
+  "capital": "Astana",
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "landlocked": true,
+  "area": 2724900,
+  "neighbors": [
+   "China",
+   "Kyrgyzstan",
+   "Russia",
+   "Turkmenistan",
+   "Uzbekistan"
+  ]
+ },
+ "KE": {
+  "name": "Kenya",
+  "flag": "🇰🇪",
+  "region": "East Africa",
+  "capital": "Nairobi",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "landlocked": false,
+  "area": 580367,
+  "neighbors": [
+   "Ethiopia",
+   "Somalia",
+   "South Sudan",
+   "Tanzania",
+   "Uganda"
+  ]
+ },
+ "KG": {
+  "name": "Kyrgyzstan",
+  "flag": "🇰🇬",
+  "region": "Central Asia",
+  "capital": "Bishkek",
+  "languages": [
+   "Kyrgyz",
+   "Russian"
+  ],
+  "landlocked": true,
+  "area": 199951,
+  "neighbors": [
+   "China",
+   "Kazakhstan",
+   "Tajikistan",
+   "Uzbekistan"
+  ]
+ },
+ "KH": {
+  "name": "Cambodia",
+  "flag": "🇰🇭",
+  "region": "Southeast Asia",
+  "capital": "Phnom Penh",
+  "languages": [
+   "Khmer"
+  ],
+  "landlocked": false,
+  "area": 181035,
+  "neighbors": [
+   "Laos",
+   "Thailand",
+   "Vietnam"
+  ]
+ },
+ "KI": {
+  "name": "Kiribati",
+  "flag": "🇰🇮",
+  "region": "the Pacific Ocean",
+  "capital": "South Tarawa",
+  "languages": [
+   "English",
+   "Gilbertese"
+  ],
+  "landlocked": false,
+  "area": 811,
+  "neighbors": []
+ },
+ "KN": {
+  "name": "Saint Kitts and Nevis",
+  "flag": "🇰🇳",
+  "region": "the Caribbean",
+  "capital": "Basseterre",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 261,
+  "neighbors": []
+ },
+ "KR": {
+  "name": "South Korea",
+  "flag": "🇰🇷",
+  "region": "East Asia",
+  "capital": "Seoul",
+  "languages": [
+   "Korean"
+  ],
+  "landlocked": false,
+  "area": 100210,
+  "neighbors": [],
+  "rich": true
+ },
+ "KW": {
+  "name": "Kuwait",
+  "flag": "🇰🇼",
+  "region": "Western Asia",
+  "capital": "Kuwait City",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 17818,
+  "neighbors": [
+   "Iraq",
+   "Saudi Arabia"
+  ]
+ },
+ "LA": {
+  "name": "Laos",
+  "flag": "🇱🇦",
+  "region": "Southeast Asia",
+  "capital": "Vientiane",
+  "languages": [
+   "Lao"
+  ],
+  "landlocked": true,
+  "area": 236800,
+  "neighbors": [
+   "Myanmar",
+   "Cambodia",
+   "China",
+   "Thailand",
+   "Vietnam"
+  ]
+ },
+ "LB": {
+  "name": "Lebanon",
+  "flag": "🇱🇧",
+  "region": "Western Asia",
+  "capital": "Beirut",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 10452,
+  "neighbors": [
+   "Syria"
+  ]
+ },
+ "LR": {
+  "name": "Liberia",
+  "flag": "🇱🇷",
+  "region": "West Africa",
+  "capital": "Monrovia",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 111369,
+  "neighbors": [
+   "Guinea",
+   "Ivory Coast",
+   "Sierra Leone"
+  ]
+ },
+ "LY": {
+  "name": "Libya",
+  "flag": "🇱🇾",
+  "region": "North Africa",
+  "capital": "Tripoli",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 1759540,
+  "neighbors": [
+   "Algeria",
+   "Chad",
+   "Egypt",
+   "Niger",
+   "Sudan",
+   "Tunisia"
+  ]
+ },
+ "LC": {
+  "name": "Saint Lucia",
+  "flag": "🇱🇨",
+  "region": "the Caribbean",
+  "capital": "Castries",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 616,
+  "neighbors": []
+ },
+ "LK": {
+  "name": "Sri Lanka",
+  "flag": "🇱🇰",
+  "region": "South Asia",
+  "capital": "",
+  "languages": [
+   "Sinhala",
+   "Tamil"
+  ],
+  "landlocked": false,
+  "area": 65610,
+  "neighbors": [
+   "India"
+  ]
+ },
+ "LS": {
+  "name": "Lesotho",
+  "flag": "🇱🇸",
+  "region": "Southern Africa",
+  "capital": "Maseru",
+  "languages": [
+   "English",
+   "Sotho"
+  ],
+  "landlocked": true,
+  "area": 30355,
+  "neighbors": [
+   "South Africa"
+  ]
+ },
+ "MA": {
+  "name": "Morocco",
+  "flag": "🇲🇦",
+  "region": "North Africa",
+  "capital": "Rabat",
+  "languages": [
+   "Arabic",
+   "Berber"
+  ],
+  "landlocked": false,
+  "area": 446550,
+  "neighbors": [
+   "Algeria",
+   "Spain"
+  ]
+ },
+ "MG": {
+  "name": "Madagascar",
+  "flag": "🇲🇬",
+  "region": "East Africa",
+  "capital": "Antananarivo",
+  "languages": [
+   "French",
+   "Malagasy"
+  ],
+  "landlocked": false,
+  "area": 587041,
+  "neighbors": []
+ },
+ "MV": {
+  "name": "Maldives",
+  "flag": "🇲🇻",
+  "region": "South Asia",
+  "capital": "Malé",
+  "languages": [
+   "Maldivian"
+  ],
+  "landlocked": false,
+  "area": 300,
+  "neighbors": []
+ },
+ "MX": {
+  "name": "Mexico",
+  "flag": "🇲🇽",
+  "region": "North America",
+  "capital": "Mexico City",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 1964375,
+  "neighbors": [
+   "Belize",
+   "Guatemala",
+   "United States"
+  ]
+ },
+ "MH": {
+  "name": "Marshall Islands",
+  "flag": "🇲🇭",
+  "region": "the Pacific Ocean",
+  "capital": "Majuro",
+  "languages": [
+   "English",
+   "Marshallese"
+  ],
+  "landlocked": false,
+  "area": 181,
+  "neighbors": []
+ },
+ "ML": {
+  "name": "Mali",
+  "flag": "🇲🇱",
+  "region": "West Africa",
+  "capital": "Bamako",
+  "languages": [
+   "French"
+  ],
+  "landlocked": true,
+  "area": 1240192,
+  "neighbors": [
+   "Algeria",
+   "Burkina Faso",
+   "Guinea",
+   "Ivory Coast",
+   "Mauritania",
+   "Niger",
+   "Senegal"
+  ]
+ },
+ "MM": {
+  "name": "Myanmar",
+  "flag": "🇲🇲",
+  "region": "Southeast Asia",
+  "capital": "Naypyidaw",
+  "languages": [
+   "Burmese"
+  ],
+  "landlocked": false,
+  "area": 676578,
+  "neighbors": [
+   "Bangladesh",
+   "China",
+   "India",
+   "Laos",
+   "Thailand"
+  ]
+ },
+ "MN": {
+  "name": "Mongolia",
+  "flag": "🇲🇳",
+  "region": "East Asia",
+  "capital": "Ulan Bator",
+  "languages": [
+   "Mongolian"
+  ],
+  "landlocked": true,
+  "area": 1564110,
+  "neighbors": [
+   "China",
+   "Russia"
+  ]
+ },
+ "MZ": {
+  "name": "Mozambique",
+  "flag": "🇲🇿",
+  "region": "East Africa",
+  "capital": "Maputo",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 801590,
+  "neighbors": [
+   "Malawi",
+   "South Africa",
+   "Eswatini",
+   "Tanzania",
+   "Zambia",
+   "Zimbabwe"
+  ]
+ },
+ "MR": {
+  "name": "Mauritania",
+  "flag": "🇲🇷",
+  "region": "West Africa",
+  "capital": "Nouakchott",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 1030700,
+  "neighbors": [
+   "Algeria",
+   "Mali",
+   "Senegal"
+  ]
+ },
+ "MU": {
+  "name": "Mauritius",
+  "flag": "🇲🇺",
+  "region": "East Africa",
+  "capital": "Port Louis",
+  "languages": [
+   "English",
+   "French",
+   "Mauritian Creole"
+  ],
+  "landlocked": false,
+  "area": 2040,
+  "neighbors": []
+ },
+ "MW": {
+  "name": "Malawi",
+  "flag": "🇲🇼",
+  "region": "East Africa",
+  "capital": "Lilongwe",
+  "languages": [
+   "English",
+   "Chewa"
+  ],
+  "landlocked": true,
+  "area": 118484,
+  "neighbors": [
+   "Mozambique",
+   "Tanzania",
+   "Zambia"
+  ]
+ },
+ "MY": {
+  "name": "Malaysia",
+  "flag": "🇲🇾",
+  "region": "Southeast Asia",
+  "capital": "Kuala Lumpur",
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "landlocked": false,
+  "area": 330803,
+  "neighbors": [
+   "Brunei",
+   "Indonesia",
+   "Thailand"
+  ]
+ },
+ "NA": {
+  "name": "Namibia",
+  "flag": "🇳🇦",
+  "region": "Southern Africa",
+  "capital": "Windhoek",
+  "languages": [
+   "Afrikaans",
+   "German",
+   "English",
+   "Herero",
+   "Khoekhoe",
+   "Kwangali",
+   "Lozi",
+   "Ndonga",
+   "Tswana"
+  ],
+  "landlocked": false,
+  "area": 825615,
+  "neighbors": [
+   "Angola",
+   "Botswana",
+   "South Africa",
+   "Zambia"
+  ]
+ },
+ "NE": {
+  "name": "Niger",
+  "flag": "🇳🇪",
+  "region": "West Africa",
+  "capital": "Niamey",
+  "languages": [
+   "French"
+  ],
+  "landlocked": true,
+  "area": 1267000,
+  "neighbors": [
+   "Algeria",
+   "Benin",
+   "Burkina Faso",
+   "Chad",
+   "Libya",
+   "Mali",
+   "Nigeria"
+  ]
+ },
+ "NG": {
+  "name": "Nigeria",
+  "flag": "🇳🇬",
+  "region": "West Africa",
+  "capital": "Abuja",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 923768,
+  "neighbors": [
+   "Benin",
+   "Cameroon",
+   "Chad",
+   "Niger"
+  ]
+ },
+ "NI": {
+  "name": "Nicaragua",
+  "flag": "🇳🇮",
+  "region": "Central America",
+  "capital": "Managua",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 130373,
+  "neighbors": [
+   "Costa Rica",
+   "Honduras"
+  ]
+ },
+ "NP": {
+  "name": "Nepal",
+  "flag": "🇳🇵",
+  "region": "South Asia",
+  "capital": "Kathmandu",
+  "languages": [
+   "Nepali"
+  ],
+  "landlocked": true,
+  "area": 147181,
+  "neighbors": [
+   "China",
+   "India"
+  ]
+ },
+ "NR": {
+  "name": "Nauru",
+  "flag": "🇳🇷",
+  "region": "the Pacific Ocean",
+  "capital": "Yaren",
+  "languages": [
+   "English",
+   "Nauru"
+  ],
+  "landlocked": false,
+  "area": 21,
+  "neighbors": []
+ },
+ "OM": {
+  "name": "Oman",
+  "flag": "🇴🇲",
+  "region": "Western Asia",
+  "capital": "Muscat",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 309500,
+  "neighbors": [
+   "Saudi Arabia",
+   "United Arab Emirates",
+   "Yemen"
+  ]
+ },
+ "PK": {
+  "name": "Pakistan",
+  "flag": "🇵🇰",
+  "region": "South Asia",
+  "capital": "Islamabad",
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "landlocked": false,
+  "area": 881912,
+  "neighbors": [
+   "Afghanistan",
+   "China",
+   "India",
+   "Iran"
+  ]
+ },
+ "PA": {
+  "name": "Panama",
+  "flag": "🇵🇦",
+  "region": "Central America",
+  "capital": "Panama City",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 75417,
+  "neighbors": [
+   "Colombia",
+   "Costa Rica"
+  ]
+ },
+ "PE": {
+  "name": "Peru",
+  "flag": "🇵🇪",
+  "region": "South America",
+  "capital": "Lima",
+  "languages": [
+   "Aymara",
+   "Quechua",
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 1285216,
+  "neighbors": [
+   "Bolivia",
+   "Brazil",
+   "Chile",
+   "Colombia",
+   "Ecuador"
+  ]
+ },
+ "PH": {
+  "name": "Philippines",
+  "flag": "🇵🇭",
+  "region": "Southeast Asia",
+  "capital": "Manila",
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "landlocked": false,
+  "area": 342353,
+  "neighbors": []
+ },
+ "PW": {
+  "name": "Palau",
+  "flag": "🇵🇼",
+  "region": "the Pacific Ocean",
+  "capital": "Ngerulmud",
+  "languages": [
+   "English",
+   "Palauan"
+  ],
+  "landlocked": false,
+  "area": 459,
+  "neighbors": []
+ },
+ "PG": {
+  "name": "Papua New Guinea",
+  "flag": "🇵🇬",
+  "region": "the Pacific Ocean",
+  "capital": "Port Moresby",
+  "languages": [
+   "English",
+   "Hiri Motu",
+   "Tok Pisin"
+  ],
+  "landlocked": false,
+  "area": 462840,
+  "neighbors": [
+   "Indonesia"
+  ]
+ },
+ "PY": {
+  "name": "Paraguay",
+  "flag": "🇵🇾",
+  "region": "South America",
+  "capital": "Asunción",
+  "languages": [
+   "Guaraní",
+   "Spanish"
+  ],
+  "landlocked": true,
+  "area": 406752,
+  "neighbors": [
+   "Argentina",
+   "Bolivia",
+   "Brazil"
+  ]
+ },
+ "QA": {
+  "name": "Qatar",
+  "flag": "🇶🇦",
+  "region": "Western Asia",
+  "capital": "Doha",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 11586,
+  "neighbors": [
+   "Saudi Arabia"
+  ]
+ },
+ "RW": {
+  "name": "Rwanda",
+  "flag": "🇷🇼",
+  "region": "East Africa",
+  "capital": "Kigali",
+  "languages": [
+   "English",
+   "French",
+   "Kinyarwanda"
+  ],
+  "landlocked": true,
+  "area": 26338,
+  "neighbors": [
+   "Burundi",
+   "DR Congo",
+   "Tanzania",
+   "Uganda"
+  ]
+ },
+ "SA": {
+  "name": "Saudi Arabia",
+  "flag": "🇸🇦",
+  "region": "Western Asia",
+  "capital": "Riyadh",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 2149690,
+  "neighbors": [
+   "Iraq",
+   "Jordan",
+   "Kuwait",
+   "Oman",
+   "Qatar",
+   "United Arab Emirates",
+   "Yemen"
+  ]
+ },
+ "SD": {
+  "name": "Sudan",
+  "flag": "🇸🇩",
+  "region": "North Africa",
+  "capital": "Khartoum",
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "landlocked": false,
+  "area": 1886068,
+  "neighbors": [
+   "Central African Republic",
+   "Chad",
+   "Egypt",
+   "Eritrea",
+   "Ethiopia",
+   "Libya",
+   "South Sudan"
+  ]
+ },
+ "SN": {
+  "name": "Senegal",
+  "flag": "🇸🇳",
+  "region": "West Africa",
+  "capital": "Dakar",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 196722,
+  "neighbors": [
+   "Gambia",
+   "Guinea",
+   "Guinea-Bissau",
+   "Mali",
+   "Mauritania"
+  ]
+ },
+ "SG": {
+  "name": "Singapore",
+  "flag": "🇸🇬",
+  "region": "Southeast Asia",
+  "capital": "Singapore",
+  "languages": [
+   "English",
+   "Malay",
+   "Tamil",
+   "Chinese"
+  ],
+  "landlocked": false,
+  "area": 710,
+  "neighbors": [],
+  "rich": true
+ },
+ "SB": {
+  "name": "Solomon Islands",
+  "flag": "🇸🇧",
+  "region": "the Pacific Ocean",
+  "capital": "Honiara",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 28896,
+  "neighbors": []
+ },
+ "SL": {
+  "name": "Sierra Leone",
+  "flag": "🇸🇱",
+  "region": "West Africa",
+  "capital": "Freetown",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 71740,
+  "neighbors": [
+   "Guinea",
+   "Liberia"
+  ]
+ },
+ "SV": {
+  "name": "El Salvador",
+  "flag": "🇸🇻",
+  "region": "Central America",
+  "capital": "San Salvador",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 21041,
+  "neighbors": [
+   "Guatemala",
+   "Honduras"
+  ]
+ },
+ "SO": {
+  "name": "Somalia",
+  "flag": "🇸🇴",
+  "region": "East Africa",
+  "capital": "Mogadishu",
+  "languages": [
+   "Arabic",
+   "Somali"
+  ],
+  "landlocked": false,
+  "area": 637657,
+  "neighbors": [
+   "Djibouti",
+   "Ethiopia",
+   "Kenya"
+  ]
+ },
+ "SS": {
+  "name": "South Sudan",
+  "flag": "🇸🇸",
+  "region": "Central Africa",
+  "capital": "Juba",
+  "languages": [
+   "English"
+  ],
+  "landlocked": true,
+  "area": 619745,
+  "neighbors": [
+   "Central African Republic",
+   "DR Congo",
+   "Ethiopia",
+   "Kenya",
+   "Sudan",
+   "Uganda"
+  ]
+ },
+ "ST": {
+  "name": "São Tomé and Príncipe",
+  "flag": "🇸🇹",
+  "region": "Central Africa",
+  "capital": "São Tomé",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 964,
+  "neighbors": []
+ },
+ "SR": {
+  "name": "Suriname",
+  "flag": "🇸🇷",
+  "region": "South America",
+  "capital": "Paramaribo",
+  "languages": [
+   "Dutch"
+  ],
+  "landlocked": false,
+  "area": 163820,
+  "neighbors": [
+   "Brazil",
+   "Guyana"
+  ]
+ },
+ "SZ": {
+  "name": "Eswatini",
+  "flag": "🇸🇿",
+  "region": "Southern Africa",
+  "capital": "Lobamba",
+  "languages": [
+   "English",
+   "Swazi"
+  ],
+  "landlocked": true,
+  "area": 17364,
+  "neighbors": [
+   "Mozambique",
+   "South Africa"
+  ]
+ },
+ "SC": {
+  "name": "Seychelles",
+  "flag": "🇸🇨",
+  "region": "East Africa",
+  "capital": "Victoria",
+  "languages": [
+   "Seychellois Creole",
+   "English",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 452,
+  "neighbors": []
+ },
+ "SY": {
+  "name": "Syria",
+  "flag": "🇸🇾",
+  "region": "Western Asia",
+  "capital": "Damascus",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 185180,
+  "neighbors": [
+   "Iraq",
+   "Jordan",
+   "Lebanon",
+   "Türkiye"
+  ]
+ },
+ "TD": {
+  "name": "Chad",
+  "flag": "🇹🇩",
+  "region": "Central Africa",
+  "capital": "N'Djamena",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "landlocked": true,
+  "area": 1284000,
+  "neighbors": [
+   "Cameroon",
+   "Central African Republic",
+   "Libya",
+   "Niger",
+   "Nigeria",
+   "Sudan"
+  ]
+ },
+ "TG": {
+  "name": "Togo",
+  "flag": "🇹🇬",
+  "region": "West Africa",
+  "capital": "Lomé",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 56785,
+  "neighbors": [
+   "Benin",
+   "Burkina Faso",
+   "Ghana"
+  ]
+ },
+ "TH": {
+  "name": "Thailand",
+  "flag": "🇹🇭",
+  "region": "Southeast Asia",
+  "capital": "Bangkok",
+  "languages": [
+   "Thai"
+  ],
+  "landlocked": false,
+  "area": 513120,
+  "neighbors": [
+   "Myanmar",
+   "Cambodia",
+   "Laos",
+   "Malaysia"
+  ]
+ },
+ "TJ": {
+  "name": "Tajikistan",
+  "flag": "🇹🇯",
+  "region": "Central Asia",
+  "capital": "Dushanbe",
+  "languages": [
+   "Russian",
+   "Tajik"
+  ],
+  "landlocked": true,
+  "area": 143100,
+  "neighbors": [
+   "Afghanistan",
+   "China",
+   "Kyrgyzstan",
+   "Uzbekistan"
+  ]
+ },
+ "TM": {
+  "name": "Turkmenistan",
+  "flag": "🇹🇲",
+  "region": "Central Asia",
+  "capital": "Ashgabat",
+  "languages": [
+   "Russian",
+   "Turkmen"
+  ],
+  "landlocked": true,
+  "area": 488100,
+  "neighbors": [
+   "Afghanistan",
+   "Iran",
+   "Kazakhstan",
+   "Uzbekistan"
+  ]
+ },
+ "TL": {
+  "name": "Timor-Leste",
+  "flag": "🇹🇱",
+  "region": "Southeast Asia",
+  "capital": "Dili",
+  "languages": [
+   "Portuguese",
+   "Tetum"
+  ],
+  "landlocked": false,
+  "area": 14874,
+  "neighbors": [
+   "Indonesia"
+  ]
+ },
+ "TO": {
+  "name": "Tonga",
+  "flag": "🇹🇴",
+  "region": "the Pacific Ocean",
+  "capital": "Nuku'alofa",
+  "languages": [
+   "English",
+   "Tongan"
+  ],
+  "landlocked": false,
+  "area": 747,
+  "neighbors": []
+ },
+ "TT": {
+  "name": "Trinidad and Tobago",
+  "flag": "🇹🇹",
+  "region": "the Caribbean",
+  "capital": "Port of Spain",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 5130,
+  "neighbors": []
+ },
+ "TN": {
+  "name": "Tunisia",
+  "flag": "🇹🇳",
+  "region": "North Africa",
+  "capital": "Tunis",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 163610,
+  "neighbors": [
+   "Algeria",
+   "Libya"
+  ]
+ },
+ "TR": {
+  "name": "Türkiye",
+  "flag": "🇹🇷",
+  "region": "Western Asia",
+  "capital": "Ankara",
+  "languages": [
+   "Turkish"
+  ],
+  "landlocked": false,
+  "area": 783562,
+  "neighbors": [
+   "Armenia",
+   "Azerbaijan",
+   "Bulgaria",
+   "Georgia",
+   "Greece",
+   "Iran",
+   "Iraq",
+   "Syria"
+  ]
+ },
+ "TV": {
+  "name": "Tuvalu",
+  "flag": "🇹🇻",
+  "region": "the Pacific Ocean",
+  "capital": "Funafuti",
+  "languages": [
+   "English",
+   "Tuvaluan"
+  ],
+  "landlocked": false,
+  "area": 26,
+  "neighbors": []
+ },
+ "TZ": {
+  "name": "Tanzania",
+  "flag": "🇹🇿",
+  "region": "East Africa",
+  "capital": "Dodoma",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "landlocked": false,
+  "area": 945087,
+  "neighbors": [
+   "Burundi",
+   "DR Congo",
+   "Kenya",
+   "Malawi",
+   "Mozambique",
+   "Rwanda",
+   "Uganda",
+   "Zambia"
+  ]
+ },
+ "UG": {
+  "name": "Uganda",
+  "flag": "🇺🇬",
+  "region": "East Africa",
+  "capital": "Kampala",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "landlocked": true,
+  "area": 241550,
+  "neighbors": [
+   "DR Congo",
+   "Kenya",
+   "Rwanda",
+   "South Sudan",
+   "Tanzania"
+  ]
+ },
+ "UY": {
+  "name": "Uruguay",
+  "flag": "🇺🇾",
+  "region": "South America",
+  "capital": "Montevideo",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 181034,
+  "neighbors": [
+   "Argentina",
+   "Brazil"
+  ]
+ },
+ "UZ": {
+  "name": "Uzbekistan",
+  "flag": "🇺🇿",
+  "region": "Central Asia",
+  "capital": "Tashkent",
+  "languages": [
+   "Russian",
+   "Uzbek"
+  ],
+  "landlocked": true,
+  "area": 447400,
+  "neighbors": [
+   "Afghanistan",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Turkmenistan"
+  ]
+ },
+ "VC": {
+  "name": "Saint Vincent and the Grenadines",
+  "flag": "🇻🇨",
+  "region": "the Caribbean",
+  "capital": "Kingstown",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 389,
+  "neighbors": []
+ },
+ "VE": {
+  "name": "Venezuela",
+  "flag": "🇻🇪",
+  "region": "South America",
+  "capital": "Caracas",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 916445,
+  "neighbors": [
+   "Brazil",
+   "Colombia",
+   "Guyana"
+  ]
+ },
+ "VN": {
+  "name": "Vietnam",
+  "flag": "🇻🇳",
+  "region": "Southeast Asia",
+  "capital": "Hanoi",
+  "languages": [
+   "Vietnamese"
+  ],
+  "landlocked": false,
+  "area": 331212,
+  "neighbors": [
+   "Cambodia",
+   "China",
+   "Laos"
+  ]
+ },
+ "VU": {
+  "name": "Vanuatu",
+  "flag": "🇻🇺",
+  "region": "the Pacific Ocean",
+  "capital": "Port Vila",
+  "languages": [
+   "Bislama",
+   "English",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 12189,
+  "neighbors": []
+ },
+ "WS": {
+  "name": "Samoa",
+  "flag": "🇼🇸",
+  "region": "the Pacific Ocean",
+  "capital": "Apia",
+  "languages": [
+   "English",
+   "Samoan"
+  ],
+  "landlocked": false,
+  "area": 2842,
+  "neighbors": []
+ },
+ "YE": {
+  "name": "Yemen",
+  "flag": "🇾🇪",
+  "region": "Western Asia",
+  "capital": "Sana'a",
+  "languages": [
+   "Arabic"
+  ],
+  "landlocked": false,
+  "area": 527968,
+  "neighbors": [
+   "Oman",
+   "Saudi Arabia"
+  ]
+ },
+ "ZA": {
+  "name": "South Africa",
+  "flag": "🇿🇦",
+  "region": "Southern Africa",
+  "capital": "",
+  "languages": [
+   "Afrikaans",
+   "English",
+   "Southern Ndebele",
+   "Northern Sotho",
+   "Southern Sotho",
+   "Swazi",
+   "Tswana",
+   "Tsonga",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "landlocked": false,
+  "area": 1221037,
+  "neighbors": [
+   "Botswana",
+   "Lesotho",
+   "Mozambique",
+   "Namibia",
+   "Eswatini",
+   "Zimbabwe"
+  ]
+ },
+ "ZM": {
+  "name": "Zambia",
+  "flag": "🇿🇲",
+  "region": "East Africa",
+  "capital": "Lusaka",
+  "languages": [
+   "English"
+  ],
+  "landlocked": true,
+  "area": 752612,
+  "neighbors": [
+   "Angola",
+   "Botswana",
+   "DR Congo",
+   "Malawi",
+   "Mozambique",
+   "Namibia",
+   "Tanzania",
+   "Zimbabwe"
+  ]
+ },
+ "ZW": {
+  "name": "Zimbabwe",
+  "flag": "🇿🇼",
+  "region": "East Africa",
+  "capital": "Harare",
+  "languages": [
+   "Chibarwe",
+   "English",
+   "Kalanga",
+   "Khoisan",
+   "Ndau",
+   "Northern Ndebele",
+   "Chewa",
+   "Shona",
+   "Sotho",
+   "Tonga",
+   "Tswana",
+   "Tsonga",
+   "Venda",
+   "Xhosa",
+   "Zimbabwean Sign Language"
+  ],
+  "landlocked": true,
+  "area": 390757,
+  "neighbors": [
+   "Botswana",
+   "Mozambique",
+   "South Africa",
+   "Zambia"
+  ]
+ },
+ "FR": {
+  "name": "France",
+  "flag": "🇫🇷",
+  "region": "Western Europe",
+  "capital": "Paris",
+  "languages": [
+   "French"
+  ],
+  "landlocked": false,
+  "area": 551695,
+  "neighbors": [
+   "Andorra",
+   "Belgium",
+   "Germany",
+   "Italy",
+   "Luxembourg",
+   "Monaco",
+   "Spain",
+   "Switzerland"
+  ],
+  "rich": true
+ },
+ "IT": {
+  "name": "Italy",
+  "flag": "🇮🇹",
+  "region": "Southern Europe",
+  "capital": "Rome",
+  "languages": [
+   "Italian"
+  ],
+  "landlocked": false,
+  "area": 301336,
+  "neighbors": [
+   "Austria",
+   "France",
+   "San Marino",
+   "Slovenia",
+   "Switzerland",
+   "Vatican City"
+  ],
+  "rich": true
+ },
+ "ES": {
+  "name": "Spain",
+  "flag": "🇪🇸",
+  "region": "Southern Europe",
+  "capital": "Madrid",
+  "languages": [
+   "Spanish"
+  ],
+  "landlocked": false,
+  "area": 505992,
+  "neighbors": [
+   "Andorra",
+   "France",
+   "Gibraltar",
+   "Portugal",
+   "Morocco"
+  ],
+  "rich": true
+ },
+ "PT": {
+  "name": "Portugal",
+  "flag": "🇵🇹",
+  "region": "Southern Europe",
+  "capital": "Lisbon",
+  "languages": [
+   "Portuguese"
+  ],
+  "landlocked": false,
+  "area": 92090,
+  "neighbors": [
+   "Spain"
+  ],
+  "rich": true
+ },
+ "DE": {
+  "name": "Germany",
+  "flag": "🇩🇪",
+  "region": "Western Europe",
+  "capital": "Berlin",
+  "languages": [
+   "German"
+  ],
+  "landlocked": false,
+  "area": 357114,
+  "neighbors": [
+   "Austria",
+   "Belgium",
+   "Czechia",
+   "Denmark",
+   "France",
+   "Luxembourg",
+   "Netherlands",
+   "Poland",
+   "Switzerland"
+  ],
+  "rich": true
+ },
+ "AT": {
+  "name": "Austria",
+  "flag": "🇦🇹",
+  "region": "Central Europe",
+  "capital": "Vienna",
+  "languages": [
+   "Austro-Bavarian German"
+  ],
+  "landlocked": true,
+  "area": 83871,
+  "neighbors": [
+   "Czechia",
+   "Germany",
+   "Hungary",
+   "Italy",
+   "Liechtenstein",
+   "Slovakia",
+   "Slovenia",
+   "Switzerland"
+  ],
+  "rich": true
+ },
+ "CH": {
+  "name": "Switzerland",
+  "flag": "🇨🇭",
+  "region": "Western Europe",
+  "capital": "Bern",
+  "languages": [
+   "French",
+   "Swiss German",
+   "Italian",
+   "Romansh"
+  ],
+  "landlocked": true,
+  "area": 41284,
+  "neighbors": [
+   "Austria",
+   "France",
+   "Italy",
+   "Liechtenstein",
+   "Germany"
+  ],
+  "rich": true
+ },
+ "NL": {
+  "name": "Netherlands",
+  "flag": "🇳🇱",
+  "region": "Western Europe",
+  "capital": "Amsterdam",
+  "languages": [
+   "Dutch"
+  ],
+  "landlocked": false,
+  "area": 41850,
+  "neighbors": [
+   "Belgium",
+   "Germany"
+  ],
+  "rich": true
+ },
+ "BE": {
+  "name": "Belgium",
+  "flag": "🇧🇪",
+  "region": "Western Europe",
+  "capital": "Brussels",
+  "languages": [
+   "German",
+   "French",
+   "Dutch"
+  ],
+  "landlocked": false,
+  "area": 30528,
+  "neighbors": [
+   "France",
+   "Germany",
+   "Luxembourg",
+   "Netherlands"
+  ],
+  "rich": true
+ },
+ "LU": {
+  "name": "Luxembourg",
+  "flag": "🇱🇺",
+  "region": "Western Europe",
+  "capital": "Luxembourg",
+  "languages": [
+   "German",
+   "French",
+   "Luxembourgish"
+  ],
+  "landlocked": true,
+  "area": 2586,
+  "neighbors": [
+   "Belgium",
+   "France",
+   "Germany"
+  ],
+  "rich": true
+ },
+ "DK": {
+  "name": "Denmark",
+  "flag": "🇩🇰",
+  "region": "Northern Europe",
+  "capital": "Copenhagen",
+  "languages": [
+   "Danish"
+  ],
+  "landlocked": false,
+  "area": 43094,
+  "neighbors": [
+   "Germany"
+  ],
+  "rich": true
+ },
+ "SE": {
+  "name": "Sweden",
+  "flag": "🇸🇪",
+  "region": "Northern Europe",
+  "capital": "Stockholm",
+  "languages": [
+   "Swedish"
+  ],
+  "landlocked": false,
+  "area": 450295,
+  "neighbors": [
+   "Finland",
+   "Norway"
+  ],
+  "rich": true
+ },
+ "NO": {
+  "name": "Norway",
+  "flag": "🇳🇴",
+  "region": "Northern Europe",
+  "capital": "Oslo",
+  "languages": [
+   "Norwegian Nynorsk",
+   "Norwegian Bokmål",
+   "Sami"
+  ],
+  "landlocked": false,
+  "area": 323802,
+  "neighbors": [
+   "Finland",
+   "Sweden",
+   "Russia"
+  ],
+  "rich": true
+ },
+ "FI": {
+  "name": "Finland",
+  "flag": "🇫🇮",
+  "region": "Northern Europe",
+  "capital": "Helsinki",
+  "languages": [
+   "Finnish",
+   "Swedish"
+  ],
+  "landlocked": false,
+  "area": 338424,
+  "neighbors": [
+   "Norway",
+   "Sweden",
+   "Russia"
+  ],
+  "rich": true
+ },
+ "IS": {
+  "name": "Iceland",
+  "flag": "🇮🇸",
+  "region": "Northern Europe",
+  "capital": "Reykjavik",
+  "languages": [
+   "Icelandic"
+  ],
+  "landlocked": false,
+  "area": 103000,
+  "neighbors": [],
+  "rich": true
+ },
+ "IE": {
+  "name": "Ireland",
+  "flag": "🇮🇪",
+  "region": "Northern Europe",
+  "capital": "Dublin",
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "landlocked": false,
+  "area": 70273,
+  "neighbors": [
+   "United Kingdom"
+  ],
+  "rich": true
+ },
+ "GB": {
+  "name": "United Kingdom",
+  "flag": "🇬🇧",
+  "region": "Northern Europe",
+  "capital": "London",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 242900,
+  "neighbors": [
+   "Ireland"
+  ],
+  "rich": true
+ },
+ "GR": {
+  "name": "Greece",
+  "flag": "🇬🇷",
+  "region": "Southern Europe",
+  "capital": "Athens",
+  "languages": [
+   "Greek"
+  ],
+  "landlocked": false,
+  "area": 131990,
+  "neighbors": [
+   "Albania",
+   "Bulgaria",
+   "Türkiye",
+   "North Macedonia"
+  ],
+  "rich": true
+ },
+ "PL": {
+  "name": "Poland",
+  "flag": "🇵🇱",
+  "region": "Central Europe",
+  "capital": "Warsaw",
+  "languages": [
+   "Polish"
+  ],
+  "landlocked": false,
+  "area": 312679,
+  "neighbors": [
+   "Belarus",
+   "Czechia",
+   "Germany",
+   "Lithuania",
+   "Russia",
+   "Slovakia",
+   "Ukraine"
+  ],
+  "rich": true
+ },
+ "CZ": {
+  "name": "Czechia",
+  "flag": "🇨🇿",
+  "region": "Central Europe",
+  "capital": "Prague",
+  "languages": [
+   "Czech",
+   "Slovak"
+  ],
+  "landlocked": true,
+  "area": 78865,
+  "neighbors": [
+   "Austria",
+   "Germany",
+   "Poland",
+   "Slovakia"
+  ],
+  "rich": true
+ },
+ "SK": {
+  "name": "Slovakia",
+  "flag": "🇸🇰",
+  "region": "Central Europe",
+  "capital": "Bratislava",
+  "languages": [
+   "Slovak"
+  ],
+  "landlocked": true,
+  "area": 49037,
+  "neighbors": [
+   "Austria",
+   "Czechia",
+   "Hungary",
+   "Poland",
+   "Ukraine"
+  ],
+  "rich": true
+ },
+ "SI": {
+  "name": "Slovenia",
+  "flag": "🇸🇮",
+  "region": "Central Europe",
+  "capital": "Ljubljana",
+  "languages": [
+   "Slovene"
+  ],
+  "landlocked": false,
+  "area": 20273,
+  "neighbors": [
+   "Austria",
+   "Croatia",
+   "Italy",
+   "Hungary"
+  ],
+  "rich": true
+ },
+ "HR": {
+  "name": "Croatia",
+  "flag": "🇭🇷",
+  "region": "Southeast Europe",
+  "capital": "Zagreb",
+  "languages": [
+   "Croatian"
+  ],
+  "landlocked": false,
+  "area": 56594,
+  "neighbors": [
+   "Bosnia and Herzegovina",
+   "Hungary",
+   "Montenegro",
+   "Serbia",
+   "Slovenia"
+  ],
+  "rich": true
+ },
+ "HU": {
+  "name": "Hungary",
+  "flag": "🇭🇺",
+  "region": "Central Europe",
+  "capital": "Budapest",
+  "languages": [
+   "Hungarian"
+  ],
+  "landlocked": true,
+  "area": 93028,
+  "neighbors": [
+   "Austria",
+   "Croatia",
+   "Romania",
+   "Serbia",
+   "Slovakia",
+   "Slovenia",
+   "Ukraine"
+  ],
+  "rich": true
+ },
+ "RO": {
+  "name": "Romania",
+  "flag": "🇷🇴",
+  "region": "Southeast Europe",
+  "capital": "Bucharest",
+  "languages": [
+   "Romanian"
+  ],
+  "landlocked": false,
+  "area": 238391,
+  "neighbors": [
+   "Bulgaria",
+   "Hungary",
+   "Moldova",
+   "Serbia",
+   "Ukraine"
+  ],
+  "rich": true
+ },
+ "BG": {
+  "name": "Bulgaria",
+  "flag": "🇧🇬",
+  "region": "Southeast Europe",
+  "capital": "Sofia",
+  "languages": [
+   "Bulgarian"
+  ],
+  "landlocked": false,
+  "area": 110879,
+  "neighbors": [
+   "Greece",
+   "North Macedonia",
+   "Romania",
+   "Serbia",
+   "Türkiye"
+  ],
+  "rich": true
+ },
+ "EE": {
+  "name": "Estonia",
+  "flag": "🇪🇪",
+  "region": "Northern Europe",
+  "capital": "Tallinn",
+  "languages": [
+   "Estonian"
+  ],
+  "landlocked": false,
+  "area": 45227,
+  "neighbors": [
+   "Latvia",
+   "Russia"
+  ],
+  "rich": true
+ },
+ "LV": {
+  "name": "Latvia",
+  "flag": "🇱🇻",
+  "region": "Northern Europe",
+  "capital": "Riga",
+  "languages": [
+   "Latvian"
+  ],
+  "landlocked": false,
+  "area": 64559,
+  "neighbors": [
+   "Belarus",
+   "Estonia",
+   "Lithuania",
+   "Russia"
+  ],
+  "rich": true
+ },
+ "LT": {
+  "name": "Lithuania",
+  "flag": "🇱🇹",
+  "region": "Northern Europe",
+  "capital": "Vilnius",
+  "languages": [
+   "Lithuanian"
+  ],
+  "landlocked": false,
+  "area": 65300,
+  "neighbors": [
+   "Belarus",
+   "Latvia",
+   "Poland",
+   "Russia"
+  ],
+  "rich": true
+ },
+ "MT": {
+  "name": "Malta",
+  "flag": "🇲🇹",
+  "region": "Southern Europe",
+  "capital": "Valletta",
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "landlocked": false,
+  "area": 316,
+  "neighbors": [],
+  "rich": true
+ },
+ "US": {
+  "name": "United States",
+  "flag": "🇺🇸",
+  "region": "North America",
+  "capital": "Washington D.C.",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 9372610,
+  "neighbors": [
+   "Canada",
+   "Mexico"
+  ],
+  "rich": true
+ },
+ "CA": {
+  "name": "Canada",
+  "flag": "🇨🇦",
+  "region": "North America",
+  "capital": "Ottawa",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "landlocked": false,
+  "area": 9984670,
+  "neighbors": [
+   "United States"
+  ],
+  "rich": true
+ },
+ "AU": {
+  "name": "Australia",
+  "flag": "🇦🇺",
+  "region": "Oceania",
+  "capital": "Canberra",
+  "languages": [
+   "English"
+  ],
+  "landlocked": false,
+  "area": 7692024,
+  "neighbors": [],
+  "rich": true
+ },
+ "NZ": {
+  "name": "New Zealand",
+  "flag": "🇳🇿",
+  "region": "Oceania",
+  "capital": "Wellington",
+  "languages": [
+   "English",
+   "Māori",
+   "New Zealand Sign Language"
+  ],
+  "landlocked": false,
+  "area": 270467,
+  "neighbors": [],
+  "rich": true
+ },
+ "AL": {
+  "name": "Albania",
+  "flag": "🇦🇱",
+  "region": "Southeast Europe",
+  "capital": "Tirana",
+  "languages": [
+   "Albanian"
+  ],
+  "landlocked": false,
+  "area": 28748,
+  "neighbors": [
+   "Montenegro",
+   "Greece",
+   "North Macedonia",
+   "Kosovo"
+  ]
+ },
+ "BA": {
+  "name": "Bosnia and Herzegovina",
+  "flag": "🇧🇦",
+  "region": "Southeast Europe",
+  "capital": "Sarajevo",
+  "languages": [
+   "Bosnian",
+   "Croatian",
+   "Serbian"
+  ],
+  "landlocked": false,
+  "area": 51209,
+  "neighbors": [
+   "Croatia",
+   "Montenegro",
+   "Serbia"
+  ]
+ },
+ "ME": {
+  "name": "Montenegro",
+  "flag": "🇲🇪",
+  "region": "Southeast Europe",
+  "capital": "Podgorica",
+  "languages": [
+   "Montenegrin"
+  ],
+  "landlocked": false,
+  "area": 13812,
+  "neighbors": [
+   "Albania",
+   "Bosnia and Herzegovina",
+   "Croatia",
+   "Kosovo",
+   "Serbia"
+  ]
+ },
+ "MK": {
+  "name": "North Macedonia",
+  "flag": "🇲🇰",
+  "region": "Southeast Europe",
+  "capital": "Skopje",
+  "languages": [
+   "Macedonian"
+  ],
+  "landlocked": true,
+  "area": 25713,
+  "neighbors": [
+   "Albania",
+   "Bulgaria",
+   "Greece",
+   "Kosovo",
+   "Serbia"
+  ]
+ },
+ "RS": {
+  "name": "Serbia",
+  "flag": "🇷🇸",
+  "region": "Southeast Europe",
+  "capital": "Belgrade",
+  "languages": [
+   "Serbian"
+  ],
+  "landlocked": true,
+  "area": 88361,
+  "neighbors": [
+   "Bosnia and Herzegovina",
+   "Bulgaria",
+   "Croatia",
+   "Hungary",
+   "Kosovo",
+   "North Macedonia",
+   "Montenegro",
+   "Romania"
+  ]
+ }
 }
