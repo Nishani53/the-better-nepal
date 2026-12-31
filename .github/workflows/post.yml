@@ -1,17 +1,10 @@
 name: 2 Post the stories
 
-# Two posts a day:
-#   about 6 pm in Nepal   (afternoon in Africa, morning in Latin America)
-#   about 7 am in Nepal   (morning in Asia, evening in Latin America)
-# The other times are backups: they do nothing if that story is already up.
+# Two posts a day: one after 6 pm in Nepal, one after 7 am in Nepal.
+# The robot looks every hour, because GitHub often starts it hours late. If the post is already up, it does nothing.
 on:
   schedule:
-    - cron: "23 12 * * *"
-    - cron: "23 14 * * *"
-    - cron: "23 16 * * *"
-    - cron: "23 1 * * *"
-    - cron: "23 3 * * *"
-    - cron: "23 5 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
