@@ -1,0 +1,68 @@
+name: Happy New Year
+
+# Posts new-year.mp4 (next to this file) as a reel, once. It starts by itself when this file is uploaded.
+# "Run workflow" tries again if something went wrong before the reel was up. new-year.json remembers it.
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/new-year.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: happy-new-year
+  cancel-in-progress: false
+
+jobs:
+  wish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Post
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          PYTHONUNBUFFERED: 1
+        run: |
+          cat > "$RUNNER_TEMP/wish.py" <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          sys.path.insert(0, os.getcwd())
+          import reel
+          done, film = Path("new-year.json"), Path(".github/workflows/new-year.mp4")
+          if done.exists():
+              print("The wish is already on the page."); sys.exit(0)
+          if not film.exists():
+              sys.exit("::error::new-year.mp4 is missing. Upload it next to new-year.yml.")
+          text = "Happy New Year 2027! 🎉\nMay it be your most beautiful year yet.\n\nWhich place do you want to see this year? 👇\n\n#HappyNewYear #2027 #TheBetterNepal"
+          done.write_text(json.dumps({"facebook": "trying"}) + "\n")          # first: never the same wish twice
+          try:
+              video = reel.publish(os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip(), film, text)
+          except Exception as e:
+              if " at start" in str(e) or " at upload" in str(e):
+                  done.unlink()                                               # nothing is up yet: safe to try again
+              sys.exit(f"::error::{e}")
+          done.write_text(json.dumps({"facebook": video}) + "\n")
+          print("Posted: https://www.facebook.com/reel/" + video)
+          PY
+          python "$RUNNER_TEMP/wish.py"
+      - name: Save
+        if: always()
+        run: |
+          [ -f new-year.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add new-year.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Happy New Year"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
