@@ -27,5 +27,41 @@
    "by": "Arshiya Urveeja Bose",
    "license": "CC BY 2.0"
   }
+ },
+ {
+  "id": "auto-reynisfjara",
+  "country": "Iceland",
+  "flag": "🇮🇸",
+  "number": "Reynisfjara",
+  "full": "Reynisfjara",
+  "number_label": "",
+  "headline": "Sand made of black volcanic glass",
+  "text": "Wander along striking black shores framed by dramatic basalt sea stacks and towering natural columns.",
+  "question": "Have you ever walked on a black sand beach?",
+  "hello": "",
+  "icon": "🏖️",
+  "source": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/Reynisfjara",
+  "photo": {
+   "focus": [
+    0.64,
+    0.59
+   ],
+   "box": [
+    0.55,
+    0.34,
+    0.73,
+    0.84
+   ]
+  },
+  "topic": "place",
+  "kind": "beach",
+  "credit": {
+   "title": "File:Reynisfjara, Suðurland, Islandia, 2014-08-17, DD 164.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Reynisfjara,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_164.JPG",
+   "by": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "id": 37348796
+  }
  }
 ]
