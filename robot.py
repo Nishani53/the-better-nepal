@@ -515,12 +515,11 @@ def caption(s: dict, credit: dict) -> str:
         first += " " + more[0]
     lands = re.split(r" and ", s["country"]) if len(flags_of(s)) > 1 else [s["country"]]
     tags = " ".join("#" + "".join(w[:1].upper() + w[1:] for w in re.split(r"[^\w]+", c)) for c in lands)
-    love = "" if s["country"] == "Nepal" else "With love from Nepal 🇳🇵\n"
     head = f"{s.get('icon') or s['flag']} {s['headline']}"
     if s.get("icon"):
         head = f"{s['icon']} {s.get('full') or s['number']}, {s['country']} {s['flag']}\n{s['headline']}"
     source = f"Source: {s.get('source_short') or s['source'].split(',')[0]}"
-    return "\n\n".join([head, first, f"{s['question']} 👇", f"{love}{tags} {' '.join(TAGS[s['topic']].split()[:2])} #TheBetterNepal", "\n".join(x for x in (source, photo_line(credit)) if x)])
+    return "\n\n".join([head, first, f"{s['question']} 👇", f"{tags} {' '.join(TAGS[s['topic']].split()[:2])} #TheBetterNepal", "\n".join(x for x in (source, photo_line(credit)) if x)])
 
 
 AGAIN = timedelta(days=180)     # a good-news story may come back after this long

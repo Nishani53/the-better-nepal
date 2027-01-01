@@ -210,7 +210,7 @@ def frames_guess(reel, S, P):
     c = credit_of(s)
     small = [f"Source: {s.get('source_short') or s['source']}"] + ([f"Photo: {c['by'][:44]}"] if c.get("by") else []) + ([f"{c['license']}, Wikimedia Commons"] if c.get("license") else [])
     credit = text_sprite(small, font("mukta-600", 33), "white", align="m", gap=1.25)
-    love = text_sprite(["With love from Nepal"], font("baloo-2-800", 92), "white", align="m")
+    love = text_sprite(["The Better Nepal"], font("baloo-2-800", 92), "white", align="m")
     ask = text_sprite(["Did you get it right?"], font("baloo-2-800", 92), bright, align="m")
     np_flag = flag_sprite("np", 230)
     ys, y = [], 450
@@ -533,9 +533,9 @@ def caption(reel: dict) -> str:
         head = f"🌍 {reel['title']}\n\n" + "\n".join(f"{n}. {S[i]['number']}, {S[i]['country']} {S[i]['flag']}" for n, i in enumerate(reel["stories"], 1)) + "\n\nWhich one would you visit first? 1, 2 or 3?"
         tags = "#Travel #BeautifulPlaces #BucketList #TheBetterNepal"
     if reel["kind"] == "guess":                 # source and photo credit are in the film: links here would give the answer away
-        return "\n\n".join([head, "With love from Nepal 🇳🇵\n" + tags])
+        return "\n\n".join([head, tags])
     ph = [robot.photo_line(robot.with_id(c)) for i in ids(reel) if (c := credit_of(S[i])).get("license")]
-    return "\n\n".join([head, "With love from Nepal 🇳🇵\n" + tags] + (["\n".join(ph)] if ph else []))
+    return "\n\n".join([head, tags] + (["\n".join(ph)] if ph else []))
 
 
 def usable(reel):

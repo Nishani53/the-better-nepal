@@ -170,7 +170,7 @@ PLAIN = {"waterfall": "A waterfall worth a long trip", "national park": "Wild, g
 
 # ---------- Gemini ----------
 
-PROMPT = """You write short, happy Facebook posts for a page called The Better Nepal, which shows the beauty of the world with love from Nepal.
+PROMPT = """You write short, happy Facebook posts for a page called The Better Nepal, which shows the beauty of the world.
 Readers are ordinary people in many countries, and many are still learning English.
 
 PLACE: {name}, {country} ({kind})

@@ -267,7 +267,7 @@ class Reels(unittest.TestCase):
                 self.assertTrue(all(i in S for i in reel.ids(r)))
                 if r["kind"] == "guess":
                     self.assertEqual(len(r["clues"]), 3)
-                    said = (" ".join(r["clues"]) + reel.caption(r)).replace("With love from Nepal", "").replace("#TheBetterNepal", "").lower()
+                    said = (" ".join(r["clues"]) + reel.caption(r)).replace("#TheBetterNepal", "").lower()
                     self.assertNotIn(S[r["story"]]["country"].lower(), said)       # the answer must not slip out
                     self.assertIsNone(NEVER.search(said))
                 else:

@@ -1,6 +1,6 @@
 # The Better Nepal
 
-Good, true stories from around the world, posted on the Facebook page twice a day, with love from Nepal.
+Good, true stories from around the world, posted on the Facebook page twice a day.
 
 - `stories.json`: the stories. Every one has a source. Read and change the words here.
 - `cards/`: the finished pictures, ready to post.

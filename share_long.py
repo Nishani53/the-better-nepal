@@ -25,7 +25,7 @@ DONE = "shared-long.json"
 
 def words(v: dict) -> str:
     return (f"🌏 {v['title']}\n\nBeautiful places, and a true story told with real numbers: income, health and more.\n\n"
-            "Which country should we visit next? Tell us 👇\n\nWith love from Nepal 🇳🇵\n#TheBetterNepal #World #Data\n\n"
+            "Which country should we visit next? Tell us 👇\n\n#TheBetterNepal #World #Data\n\n"
             f"▶️ Sources and photo credits: {v['video']}\nThe voice is made by a computer.")
 
 
