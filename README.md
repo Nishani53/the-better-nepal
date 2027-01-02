@@ -16,6 +16,8 @@ Good, true stories from around the world, posted on the Facebook page twice a da
 
 **One post a day instead of two:** add a variable `POSTS_A_DAY` with the value `1`.
 
+**One 24-hour Story a day:** `daily_story.py` shares the best photo or reel from one to two weeks ago, about noon in Nepal. Turn it on with a variable `STORIES` = `on`, and off with `off`. **See one first:** Actions → 6 Daily Story → Run workflow, then download `story-preview`. `posted-stories.json` remembers what was shared. Do not edit.
+
 **Move a photo:** add `"focus": [0.5, 0.3]` next to `"search"` (left to right, top to bottom, from 0 to 1).
 
 ## How it runs by itself
