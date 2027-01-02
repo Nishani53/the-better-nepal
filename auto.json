@@ -63,5 +63,35 @@
    "license": "CC BY-SA 4.0",
    "id": 37348796
   }
+ },
+ {
+  "id": "auto-wat-phra-kaew",
+  "country": "Thailand",
+  "flag": "🇹🇭",
+  "number": "Wat Phra Kaew",
+  "full": "Wat Phra Kaew",
+  "number_label": "",
+  "headline": "Hundreds of wind-bells hang from the roof",
+  "text": "Begun in 1783, the main hall features roofs with blue, yellow, and orange tiles. Its walls and forty-eight columns are decorated with gold leaf and coloured glass mosaics.",
+  "question": "Which roof tile colour would you pick for your home?",
+  "hello": "",
+  "icon": "🛕",
+  "source": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/Wat_Phra_Kaew",
+  "photo": {
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "topic": "place",
+  "kind": "temple",
+  "credit": {
+   "title": "File:Wat Phra Kaew by Ninara TSP edit crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg",
+   "by": "Original image: Ninara",
+   "license": "CC BY 4.0",
+   "id": 61574318
+  }
  }
 ]
