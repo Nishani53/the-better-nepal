@@ -31,9 +31,7 @@ def words(v: dict) -> str:
 
 def videos(done: dict, now: datetime, wait: bool = True) -> list[dict]:
     """Long videos of the last three weeks that are not on the page yet, oldest first."""
-    r = requests.get(LIST, timeout=60)
-    r.raise_for_status()
-    out = [{**v, "vid": v["video"].rsplit("/", 1)[-1]} for v in r.json()]
+    out = [{**v, "vid": v["video"].rsplit("/", 1)[-1]} for v in share.table(LIST)]
     age = lambda v: now - datetime.fromisoformat(v["time"])
     return [v for v in out if v["vid"] not in done and age(v) < timedelta(days=21) and (not wait or age(v) >= timedelta(hours=44))]
 
@@ -99,10 +97,10 @@ def ready(token: str, vid: str):
 
 
 def get(url: str, to: Path, head: bytes, at: int) -> bool:
-    r = requests.get(url, timeout=600)
-    if r.status_code != 200 or r.content[at:at + len(head)] != head:
+    got = share.file(url)
+    if got[at:at + len(head)] != head:
         return False
-    to.write_bytes(r.content)
+    to.write_bytes(got)
     return True
 
 
