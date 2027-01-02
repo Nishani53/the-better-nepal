@@ -1,0 +1,84 @@
+name: 6 Daily Story
+
+# One 24-hour Story a day, about noon in Nepal: a photo or reel from a week ago. The later time is a backup.
+# It posts only when the variable STORIES is "on" (and POSTING too).
+# "Run workflow" makes a preview to download. Choose "post one now" to test it once on the page.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "What to do"
+        type: choice
+        options: ["preview a photo Story", "preview a reel Story", "post one now"]
+        default: "preview a photo Story"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal-daily-story
+  cancel-in-progress: false
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      POSTING: ${{ vars.POSTING }}
+      STORIES: ${{ vars.STORIES }}
+      WHAT: ${{ inputs.what }}
+      PYTHONUNBUFFERED: 1
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -b test_daily_story
+      - name: Video tool
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            pip install imageio-ffmpeg
+            mkdir -p "$HOME/bin"
+            ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"
+            echo "$HOME/bin" >> "$GITHUB_PATH"
+          fi
+      - name: Story
+        run: |
+          case "$WHAT" in
+            "preview a photo Story") python daily_story.py preview photo ;;
+            "preview a reel Story") python daily_story.py preview reel ;;
+            "post one now") python daily_story.py now ;;
+            *) python daily_story.py post ;;
+          esac
+      - name: Keep the preview for download
+        if: startsWith(inputs.what, 'preview')
+        uses: actions/upload-artifact@v6
+        with:
+          name: story-preview
+          path: story-preview.*
+          retention-days: 7
+      - name: Save
+        if: always()
+        run: |
+          [ -f posted-stories.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted-stories.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Shared a daily Story"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable daily-story.yml -R "$GITHUB_REPOSITORY"
