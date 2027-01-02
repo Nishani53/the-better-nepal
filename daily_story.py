@@ -63,7 +63,7 @@ def waiting(done: dict, now: datetime, any_age: bool = False) -> list[dict]:
     for kind, file, key in (("photo", "posted.json", "post"), ("reel", "posted-reels.json", "video")):
         for i, x in robot.load(file, {}).items():
             age = now - when(x)
-            if x.get(key) and f"{kind}:{x[key]}" not in done and (any_age or OLD <= age < TOO_OLD):
+            if x.get(key) and not i.startswith("day-") and f"{kind}:{x[key]}" not in done and (any_age or OLD <= age < TOO_OLD):
                 out.append({"kind": kind, "id": i, "fb": str(x[key]), "time": x["time"], "reel": x.get("reel")})
     return sorted(out, key=lambda x: x["time"])
 

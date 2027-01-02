@@ -5,6 +5,8 @@ Good, true stories from around the world, posted on the Facebook page twice a da
 - `stories.json`: the stories. Every one has a source. Read and change the words here.
 - `cards/`: the finished pictures, ready to post.
 - `choices/`: up to six numbered photos found for each story. To use another one, change `"pick": 1` for that story in `stories.json` and run **Prepare** again.
+- `facts.py` and `facts.json`: data stories, drawn from World Bank numbers (every second good-news post). Code fills in every number.
+- `days.json` and `days/`: special days and festivals, with a ready card for each. It takes the place of one normal post.
 - `reels.json`: the reels (Monday, Wednesday, Friday). "guess" is Guess the country; "three" is three amazing places.
 - `posted.json` and `posted-reels.json`: what has been posted. Do not edit.
 
@@ -28,6 +30,10 @@ Two posts a day take turns: a **good-news story** from `stories.json`, then a **
 - Secrets: `FB_PAGE_ID`, `FB_PAGE_TOKEN`, `GEMINI_API_KEY` (without this one it still works, with plainer captions). Variable: `POSTING` = `on`.
 - If a run fails, GitHub sends an email. One failure now and then is normal: the next run tries again. "Facebook said 400 ... access token" means the token stopped working: make a new one and update the secret.
 
-**Rules for stories:** true, positive, with a source. No politics, wars, religion or maps.
+- **7 Check supplies** runs every Monday: new numbers from the World Bank, and an email if something runs low, a festival needs its new date, or Facebook's data access is about to end.
+
+**Once a year:** add the new festival dates to `days.json` (`"dates": ["2027-10-10", "2028-..."]`). World days come back by themselves.
+
+**Rules for stories:** true, positive, with a source. No politics, wars, religion or maps. Festival cards are only warm wishes.
 
 Photos come from Wikimedia Commons under the free licence named in `photos.json` and in each post. Cards made from CC BY-SA photos are shared under the same licence. Fonts: Anton, Baloo 2 and Mukta (SIL Open Font License). Flags: flag-icons (MIT).

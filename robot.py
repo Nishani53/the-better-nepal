@@ -510,6 +510,8 @@ def with_id(credit: dict) -> dict:
 
 def caption(s: dict, credit: dict) -> str:
     """Short and sweet. The poster itself shows the source too."""
+    if s.get("words"):                          # special days bring their own words
+        return "\n\n".join(x for x in (s["words"], photo_line(credit)) if x)
     first, *more = s["text"].split("\n\n")
     if more and len(first) + len(more[0]) <= 190:
         first += " " + more[0]
@@ -534,9 +536,15 @@ def ready(stories, posted, now=None):
 
 
 def next_post(stories, posted, photos, now):
-    """Good news and new places take turns. If one side has nothing, the other steps in."""
+    """A special day comes first. Otherwise good news and new places take turns; if one side has nothing, the other steps in.
+    Good news is a handmade story one time and a data story (facts.py) the next."""
     import auto
-    last = max(posted.items(), key=lambda p: p[1]["time"], default=("", {}))[0]
+    import days
+    import facts
+    if special := extra(days.story, posted, now):
+        return special
+    line = sorted((i for i in posted if not i.startswith("day-")), key=lambda i: posted[i]["time"])
+    last, good = line[-1] if line else "", [i for i in line if not i.startswith("auto-")]
     hand = ready(stories, posted, now)
     def chosen():
         s = hand[0]
@@ -549,12 +557,24 @@ def next_post(stories, posted, photos, now):
         b = io.BytesIO()
         card(s, photo, credit).save(b, "JPEG", quality=93)
         return s, b.getvalue(), credit
+    if (not last or last.startswith("auto-")) and facts.allowed(posted, now) and (not hand or good and not good[-1].startswith("fact-")):
+        if data := extra(facts.story, posted, now):
+            return data
     if hand and last.startswith("auto-") or hand and not last:
         return chosen()
     new = fresh()
     if hand and (not new or new[0].get("source_short")):       # Gemini was busy, so the words are plain: a ready story is better
         return chosen()
-    return new
+    return new or extra(facts.story, posted, now)
+
+
+def extra(make, posted, now):
+    """Special days and data stories must never stop the normal post."""
+    try:
+        return make(posted, now)
+    except Exception as e:  # noqa: BLE001
+        print(f"Skipped {make.__module__}: {type(e).__name__}: {e}")
+        return None
 
 
 def token_days(token: str, now: datetime) -> int | None:

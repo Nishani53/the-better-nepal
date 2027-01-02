@@ -1,0 +1,254 @@
+[
+ {
+  "id": "maghi",
+  "name": "Maghi",
+  "dates": [
+   "2027-01-15"
+  ],
+  "text": "🌾 Happy Maghi! माघीको शुभकामना\n\nWarm wishes to Tharu and Magar families, and to everyone celebrating today.\n\nWhat is on your plate today? 👇",
+  "tags": "#Maghi #Nepal"
+ },
+ {
+  "id": "lhosar-sonam",
+  "name": "Sonam Lhosar",
+  "dates": [
+   "2027-02-07"
+  ],
+  "text": "🏔️ Happy Sonam Lhosar!\n\nWarm wishes to Tamang families, and to everyone celebrating a new year.\n\nHow does your family celebrate? 👇",
+  "tags": "#Lhosar #Nepal"
+ },
+ {
+  "id": "lhosar-gyalpo",
+  "name": "Gyalpo Lhosar",
+  "dates": [
+   "2027-03-09"
+  ],
+  "text": "🏔️ Happy Gyalpo Lhosar!\n\nWarm wishes to Sherpa families, and to everyone celebrating a new year.\n\nHow does your family celebrate? 👇",
+  "tags": "#Lhosar #Nepal"
+ },
+ {
+  "id": "eid",
+  "name": "Eid",
+  "dates": [
+   "2027-03-10"
+  ],
+  "text": "🌙 Eid Mubarak! ईद मुबारक\n\nJoy, good food and time with family to everyone celebrating.\n\nWhat is the best Eid dish? 👇",
+  "tags": "#EidMubarak #Nepal"
+ },
+ {
+  "id": "holi",
+  "name": "Holi",
+  "dates": [
+   "2027-03-21"
+  ],
+  "text": "🎨 Happy Holi! शुभ होली\n\nMay your life be as full of color as your clothes today.\n\nWhich color wins? 👇",
+  "tags": "#Holi #Nepal"
+ },
+ {
+  "id": "new-year",
+  "name": "Nepali New Year",
+  "dates": [
+   "2027-04-14"
+  ],
+  "text": "🌅 Happy Nepali New Year! नयाँ वर्षको शुभकामना\n\nA fresh start, with health and happiness for you and your family.\n\nWhat is your wish for this year? 👇",
+  "tags": "#NepaliNewYear #Nepal"
+ },
+ {
+  "id": "buddha",
+  "name": "Buddha Jayanti",
+  "dates": [
+   "2027-05-20"
+  ],
+  "text": "🪷 Happy Buddha Jayanti! बुद्ध जयन्तीको शुभकामना\n\nPeace in every home, kindness in every heart.\n\nWho showed you kindness this week? 👇",
+  "tags": "#BuddhaJayanti #Nepal"
+ },
+ {
+  "id": "dashain",
+  "name": "Dashain",
+  "dates": [
+   "2027-10-10"
+  ],
+  "text": "🪁 Happy Dashain! शुभ दशैं\n\nGood food, high swings and the whole family together.\n\nWhere are you celebrating this year? 👇",
+  "tags": "#Dashain #Nepal"
+ },
+ {
+  "id": "tihar",
+  "name": "Tihar",
+  "dates": [
+   "2027-10-29"
+  ],
+  "text": "🪔 Happy Tihar! शुभ तिहार\n\nMay your home be full of light.\n\nShow us your lights in the comments 👇",
+  "tags": "#Tihar #Nepal"
+ },
+ {
+  "id": "chhath",
+  "name": "Chhath",
+  "dates": [
+   "2027-11-04"
+  ],
+  "text": "🌅 Happy Chhath! शुभ छठ\n\nThank you, sun, for light and life. Warm wishes to everyone celebrating.\n\nWhere are you watching the sun today? 👇",
+  "tags": "#Chhath #Nepal"
+ },
+ {
+  "id": "lhosar-tamu",
+  "name": "Tamu Lhosar",
+  "dates": [
+   "2027-12-30"
+  ],
+  "text": "🏔️ Happy Tamu Lhosar!\n\nWarm wishes to Gurung families, and to everyone celebrating a new year.\n\nHow does your family celebrate? 👇",
+  "tags": "#Lhosar #Nepal"
+ },
+ {
+  "id": "christmas",
+  "name": "Christmas",
+  "date": "12-25",
+  "text": "🎄 Merry Christmas!\n\nWarmth and joy for every family celebrating today.\n\nWho are you spending the day with? 👇",
+  "tags": "#MerryChristmas #Nepal"
+ },
+ {
+  "id": "wetlands",
+  "name": "World Wetlands Day",
+  "date": "02-02",
+  "text": "💧 World Wetlands Day\n\nThe Okavango in Botswana is a river that never reaches the sea. It spreads out and fills the land with life.\n\nIs there a lake or wetland near you? 👇",
+  "tags": "#WorldWetlandsDay #Nature",
+  "photo_of": "place-okavango",
+  "show_source": true
+ },
+ {
+  "id": "wildlife",
+  "name": "World Wildlife Day",
+  "date": "03-03",
+  "text": "🦌 World Wildlife Day\n\nThe saiga antelope was almost gone. Kazakhstan counted 4.6 million of them in 2026.\n\nWhich animal do you want to see in the wild? 👇",
+  "tags": "#WorldWildlifeDay #Wildlife",
+  "photo_of": "kazakhstan-saiga",
+  "show_source": true
+ },
+ {
+  "id": "happiness",
+  "name": "International Day of Happiness",
+  "date": "03-20",
+  "text": "😊 Today is the International Day of Happiness\n\nA small thing is enough: a call, a joke, a cup of tea.\n\nWhat made you smile today? 👇",
+  "tags": "#DayOfHappiness #Kindness"
+ },
+ {
+  "id": "forests",
+  "name": "International Day of Forests",
+  "date": "03-21",
+  "text": "🌳 International Day of Forests\n\nForest covered 26% of Nepal in 1992 and 45% in 2016. Villages did this together.\n\nHave you ever planted a tree? 👇",
+  "tags": "#DayOfForests #Nepal",
+  "photo_of": "nepal-forests",
+  "show_source": true
+ },
+ {
+  "id": "water",
+  "name": "World Water Day",
+  "date": "03-22",
+  "text": "💦 World Water Day\n\nFrom the biggest waterfall to one glass at home, every drop counts.\n\nHow do you save water? 👇",
+  "tags": "#WorldWaterDay #Water",
+  "photo_of": "place-victoria-falls"
+ },
+ {
+  "id": "health",
+  "name": "World Health Day",
+  "date": "04-07",
+  "text": "❤️ World Health Day\n\nThank you to every nurse, doctor, midwife and health volunteer.\n\nWrite the name of one who helped you 👇",
+  "tags": "#WorldHealthDay #ThankYou"
+ },
+ {
+  "id": "earth",
+  "name": "Earth Day",
+  "date": "04-22",
+  "text": "🌍 Happy Earth Day\n\nThis is Lençóis in Brazil, where blue lakes lie between white dunes. What a beautiful home we all share.\n\nWhich place on Earth do you love most? 👇",
+  "tags": "#EarthDay #Nature",
+  "photo_of": "place-lencois"
+ },
+ {
+  "id": "bees",
+  "name": "World Bee Day",
+  "date": "05-20",
+  "text": "🐝 World Bee Day\n\nSmall wings, big work: bees help many of our fruits and vegetables grow.\n\nHoney in tea: yes or no? 👇",
+  "tags": "#WorldBeeDay #Nature"
+ },
+ {
+  "id": "biodiversity",
+  "name": "International Day for Biological Diversity",
+  "date": "05-22",
+  "text": "🐢 International Day for Biological Diversity\n\nGalápagos is full of animals found nowhere else on Earth.\n\nWhat is the most unusual animal you have seen? 👇",
+  "tags": "#BiodiversityDay #Wildlife",
+  "photo_of": "place-galapagos",
+  "show_source": true
+ },
+ {
+  "id": "everest",
+  "name": "International Everest Day",
+  "date": "05-29",
+  "text": "🏔️ International Everest Day\n\nOn 29 May 1953, Tenzing Norgay and Edmund Hillary reached the top of the world. Thank you to every Sherpa who helps others climb.\n\nWould you climb it? 👇",
+  "tags": "#EverestDay #Nepal",
+  "photo_of": "place-everest"
+ },
+ {
+  "id": "environment",
+  "name": "World Environment Day",
+  "date": "06-05",
+  "text": "🌿 World Environment Day\n\nBhutan promised in its constitution to keep at least 60% of its land under forest.\n\nWhat is one small thing you do for nature? 👇",
+  "tags": "#WorldEnvironmentDay #Nature",
+  "photo_of": "bhutan-forest",
+  "show_source": true
+ },
+ {
+  "id": "oceans",
+  "name": "World Oceans Day",
+  "date": "06-08",
+  "text": "🌊 World Oceans Day\n\nEvery visitor to Palau signs a promise to protect its nature.\n\nHave you seen the sea? Tell us where 👇",
+  "tags": "#WorldOceansDay #Nature",
+  "photo_of": "palau-pledge",
+  "show_source": true
+ },
+ {
+  "id": "tigers",
+  "name": "Global Tiger Day",
+  "date": "07-29",
+  "text": "🐯 Global Tiger Day\n\nNepal had 121 wild tigers in 2009. The 2026 census found 429. Thank you to everyone who protects them.\n\nHave you ever seen a tiger in the wild? 👇",
+  "tags": "#GlobalTigerDay #Nepal",
+  "photo_of": "nepal-tigers",
+  "show_source": true
+ },
+ {
+  "id": "tourism",
+  "name": "World Tourism Day",
+  "date": "09-27",
+  "text": "🎈 World Tourism Day\n\nBalloons over Cappadocia, Türkiye.\n\nYou have one free ticket. Where do you go? 👇",
+  "tags": "#WorldTourismDay #Travel",
+  "photo_of": "place-cappadocia"
+ },
+ {
+  "id": "teachers",
+  "name": "World Teachers' Day",
+  "date": "10-05",
+  "text": "📚 World Teachers' Day\n\nSomeone taught you to read this. Thank you, teachers!\n\nWrite your favorite teacher's name 👇",
+  "tags": "#WorldTeachersDay #ThankYou"
+ },
+ {
+  "id": "food",
+  "name": "World Food Day",
+  "date": "10-16",
+  "text": "🍛 World Food Day\n\nThank you to the farmers, and to everyone who cooks for us.\n\nDal bhat, or something else? 👇",
+  "tags": "#WorldFoodDay #Nepal"
+ },
+ {
+  "id": "children",
+  "name": "World Children's Day",
+  "date": "11-20",
+  "text": "🪁 World Children's Day\n\nFor every child: time to play, learn and dream.\n\nWhat did you love to play as a child? 👇",
+  "tags": "#WorldChildrensDay #Hope"
+ },
+ {
+  "id": "mountains",
+  "name": "International Mountain Day",
+  "date": "12-11",
+  "text": "⛰️ International Mountain Day\n\nMachu Picchu in Peru: a city built among the clouds.\n\nMountains or sea? 👇",
+  "tags": "#MountainDay #Nature",
+  "photo_of": "place-machu-picchu",
+  "show_source": true
+ }
+]
