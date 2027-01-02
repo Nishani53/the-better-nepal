@@ -7,6 +7,12 @@ on:
     - cron: "53 14 * * 4,0"
     - cron: "53 17 * * 4,0"
   workflow_dispatch:
+    inputs:
+      what:
+        description: "What should I do? (check shares nothing)"
+        type: choice
+        options: [check, post]
+        default: check
 
 permissions:
   contents: write
@@ -31,7 +37,8 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           POSTING: ${{ vars.POSTING }}
-        run: python share.py post
+          STATS_KEY: ${{ secrets.STATS_KEY }}
+        run: python share.py ${{ github.event_name == 'workflow_dispatch' && inputs.what || 'post' }}
       - name: Save
         if: always()
         run: |
