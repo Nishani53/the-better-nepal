@@ -104,7 +104,7 @@ def post(now: datetime | None = None) -> int:
             if not download(v["vid"], mp4):
                 print(f"No file for {v['title']}: skipped")
                 continue
-            got = reel.publish(page, token, mp4, v["text"])
+            got = reel.publish(page, token, mp4, v["text"].replace("With love from Nepal 🇳🇵\n", ""))
             done[v["vid"]] = {"time": now.isoformat(timespec="seconds"), "title": v["title"], "reel": got}
             robot.save("shared.json", done)
             print(f"Shared: {v['title']} ({got})")
