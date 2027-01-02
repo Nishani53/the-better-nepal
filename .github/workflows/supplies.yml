@@ -1,0 +1,52 @@
+name: 7 Check supplies
+
+# Every Monday: new numbers from the World Bank, and a look at what is left.
+# A red run means something needs you (GitHub sends an email). Open the run to read what.
+on:
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: better-nepal-supplies
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -b test_facts
+      - name: Check
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          PYTHONUNBUFFERED: 1
+        run: python supplies.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add facts.json
+          [ -f choices/token-check.txt ] && git add choices/token-check.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "New numbers"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase || true; sleep 10; done
+          exit 1
+      - name: Keep the schedule alive
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable supplies.yml -R "$GITHUB_REPOSITORY"
